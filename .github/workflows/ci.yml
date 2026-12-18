@@ -116,6 +116,7 @@ jobs:
       - name: Validate fixtures with official KiCad 9 CLI
         run: |
           docker run --rm \
+            --user "$(id -u):$(id -g)" \
             -e HOME=/tmp \
             -v "$PWD/tmp/kicad-fixtures:/work" \
             -w /work \
