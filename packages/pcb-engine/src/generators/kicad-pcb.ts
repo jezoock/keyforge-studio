@@ -283,6 +283,27 @@ export function generateKicadPcb(project: KeyboardProject, design: PcbDesign): s
     lines.push(emitKeepoutZone(kz, project.slug));
   }
 
+  if (design.tracks && design.tracks.length > 0) {
+    for (const seg of design.tracks) {
+      const dx = seg.end.x - seg.start.x;
+      const dy = seg.end.y - seg.start.y;
+      if (dx * dx + dy * dy < 1e-8) continue;
+      const segUuid = uuidFromSeed(`${project.slug}:pcb:seg:${seg.id}`);
+      lines.push(
+        `\t(segment (start ${fmtNum(seg.start.x)} ${fmtNum(seg.start.y)}) (end ${fmtNum(seg.end.x)} ${fmtNum(seg.end.y)}) (width ${fmtNum(seg.widthMm)}) (layer ${quoteStr(seg.layer)}) (net ${seg.netId}) (uuid ${quoteStr(segUuid)}))`,
+      );
+    }
+  }
+
+  if (design.vias && design.vias.length > 0) {
+    for (const via of design.vias) {
+      const viaUuid = uuidFromSeed(`${project.slug}:pcb:via:${via.id}`);
+      lines.push(
+        `\t(via (at ${fmtNum(via.x)} ${fmtNum(via.y)}) (size ${fmtNum(via.diameterMm)}) (drill ${fmtNum(via.drillMm)}) (layers ${quoteStr(via.layers[0])} ${quoteStr(via.layers[1])}) (net ${via.netId}) (uuid ${quoteStr(viaUuid)}))`,
+      );
+    }
+  }
+
   for (const zone of design.copperZones) {
     lines.push(emitCopperZone(zone, project.slug));
   }

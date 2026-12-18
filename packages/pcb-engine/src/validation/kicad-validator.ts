@@ -141,6 +141,8 @@ export function validateKicadProjectFiles(files: KiCadProjectFiles): KiCadValida
     pcbEdgeCutSegments: 0,
     pcbKeepoutZones: 0,
     pcbCopperZones: 0,
+    pcbTracks: 0,
+    pcbVias: 0,
   };
 
   // --- 1. Validate `.kicad_pro` JSON ---
@@ -542,6 +544,55 @@ export function validateKicadProjectFiles(files: KiCadProjectFiles): KiCadValida
               message: `Pad on "${ref}" declares net ${netId} as "${nameAtom.value}", table has "${declaredName}".`,
             });
           }
+        }
+      }
+
+      // Routed tracks (segments) and vias validation.
+      const validCopperLayers = new Set(['F.Cu', 'B.Cu', 'In1.Cu', 'In2.Cu']);
+      for (const seg of findChildLists(root, 'segment')) {
+        summary.pcbTracks += 1;
+        const layer = getChildAtomValue(seg, 'layer');
+        if (!layer || !validCopperLayers.has(layer)) {
+          errors.push({
+            code: 'PCB_INVALID_TRACK_LAYER',
+            file: 'pcb',
+            message: `Segment references invalid copper layer "${layer ?? 'missing'}".`,
+          });
+        }
+        const netVal = getChildAtomValue(seg, 'net');
+        const netId = netVal !== undefined ? Number.parseInt(netVal, 10) : Number.NaN;
+        if (!Number.isInteger(netId) || !declaredNets.has(netId)) {
+          errors.push({
+            code: 'PCB_UNDECLARED_NET',
+            file: 'pcb',
+            message: `Segment references undeclared net ID "${netVal ?? 'missing'}".`,
+          });
+        }
+      }
+
+      for (const via of findChildLists(root, 'via')) {
+        summary.pcbVias += 1;
+        const layersNode = findChildList(via, 'layers');
+        if (layersNode) {
+          for (let i = 1; i < layersNode.items.length; i++) {
+            const lNode = layersNode.items[i];
+            if (isAtom(lNode) && !validCopperLayers.has(lNode.value)) {
+              errors.push({
+                code: 'PCB_INVALID_VIA_LAYER',
+                file: 'pcb',
+                message: `Via references invalid copper layer "${lNode.value}".`,
+              });
+            }
+          }
+        }
+        const netVal = getChildAtomValue(via, 'net');
+        const netId = netVal !== undefined ? Number.parseInt(netVal, 10) : Number.NaN;
+        if (!Number.isInteger(netId) || !declaredNets.has(netId)) {
+          errors.push({
+            code: 'PCB_UNDECLARED_NET',
+            file: 'pcb',
+            message: `Via references undeclared net ID "${netVal ?? 'missing'}".`,
+          });
         }
       }
 

@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@keyforge/core-model": "workspace:*",
+    "@keyforge/pcb-engine": "workspace:*",
     "@keyforge/plate-engine": "workspace:*",
     "@keyforge/platform": "workspace:*",
     "@stencil/core": "^4.45.2",

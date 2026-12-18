@@ -61,6 +61,28 @@ describe('@keyforge/platform', () => {
         freerouting: null,
         fastroute: null,
       });
+      await expect(adapter.runLocalKicadErc?.('a.kicad_sch', 'erc.json')).resolves.toMatchObject({
+        ok: false,
+        tool: 'kicad-cli',
+        exitCode: null,
+      });
+      await expect(adapter.runLocalKicadDrc?.('a.kicad_pcb', 'drc.json')).resolves.toMatchObject({
+        ok: false,
+        tool: 'kicad-cli',
+        exitCode: null,
+      });
+      await expect(adapter.runLocalKicadGerbers?.('a.kicad_pcb', 'out')).resolves.toMatchObject({
+        ok: false,
+        tool: 'kicad-cli',
+        exitCode: null,
+      });
+      await expect(
+        adapter.runLocalAutorouter?.('fastroute', 'a.dsn', 'a.ses'),
+      ).resolves.toMatchObject({
+        ok: false,
+        tool: 'fastroute',
+        exitCode: null,
+      });
     });
 
     it('saves string and binary files via Blob anchor download', async () => {
@@ -301,6 +323,49 @@ describe('@keyforge/platform', () => {
         fastroute: null,
       });
       expect(deps.invoke).toHaveBeenCalledWith('detect_local_tools');
+
+      const mockExec = {
+        ok: true,
+        tool: 'kicad-cli',
+        exitCode: 0,
+        stdout: 'ok',
+        stderr: '',
+        outputPath: '/tmp/out',
+      };
+      deps.invoke.mockResolvedValue(mockExec);
+
+      await expect(
+        adapter.runLocalKicadErc?.('/tmp/a.kicad_sch', '/tmp/erc.json'),
+      ).resolves.toEqual(mockExec);
+      expect(deps.invoke).toHaveBeenCalledWith('run_local_kicad_erc', {
+        schematicPath: '/tmp/a.kicad_sch',
+        outputJsonPath: '/tmp/erc.json',
+      });
+
+      await expect(
+        adapter.runLocalKicadDrc?.('/tmp/a.kicad_pcb', '/tmp/drc.json'),
+      ).resolves.toEqual(mockExec);
+      expect(deps.invoke).toHaveBeenCalledWith('run_local_kicad_drc', {
+        pcbPath: '/tmp/a.kicad_pcb',
+        outputJsonPath: '/tmp/drc.json',
+      });
+
+      await expect(
+        adapter.runLocalKicadGerbers?.('/tmp/a.kicad_pcb', '/tmp/gerbers'),
+      ).resolves.toEqual(mockExec);
+      expect(deps.invoke).toHaveBeenCalledWith('run_local_kicad_gerbers', {
+        pcbPath: '/tmp/a.kicad_pcb',
+        outputDir: '/tmp/gerbers',
+      });
+
+      await expect(
+        adapter.runLocalAutorouter?.('freerouting', '/tmp/a.dsn', '/tmp/a.ses'),
+      ).resolves.toEqual(mockExec);
+      expect(deps.invoke).toHaveBeenCalledWith('run_local_autorouter', {
+        engine: 'freerouting',
+        dsnPath: '/tmp/a.dsn',
+        sesPath: '/tmp/a.ses',
+      });
     });
   });
 

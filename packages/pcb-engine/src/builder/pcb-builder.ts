@@ -615,9 +615,10 @@ export function buildPcbDesign(project: KeyboardProject): PcbDesign {
       }),
     );
 
-    // Diode offset (0, +5.4 mm) in key-local frame.
+    // Diode offset in key-local frame (shifted south to +7.8 mm when per-key RGB occupies +4.85 mm).
+    const diodeYOffset = project.hardware.peripherals.rgbPerKey ? 7.8 : 5.4;
     const diodePos = rotatePointMm(
-      { x: geom.centerMm.x, y: geom.centerMm.y + 5.4 },
+      { x: geom.centerMm.x, y: geom.centerMm.y + diodeYOffset },
       geom.centerMm,
       key.rotationAngle,
     );
@@ -680,8 +681,10 @@ export function buildPcbDesign(project: KeyboardProject): PcbDesign {
       const doutNet = isLast ? '' : `RGB_${rgbCounter}_OUT`;
       prevRgbOutNet = doutNet || null;
 
+      // South-facing SK6812 MINI-E offset (0, +4.85 mm) on B.Cu keeps full clearance from
+      // Kailh MX hotswap north NPTH pin holes (-2.54 / -5.08 mm) and the center Ø4 mm hole.
       const ledPos = rotatePointMm(
-        { x: geom.centerMm.x, y: geom.centerMm.y - 5.0 },
+        { x: geom.centerMm.x, y: geom.centerMm.y + 4.85 },
         geom.centerMm,
         key.rotationAngle,
       );

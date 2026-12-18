@@ -87,3 +87,104 @@ jobs:
 
       - name: Run Cargo check
         run: cargo check --manifest-path apps/desktop/src-tauri/Cargo.toml
+
+  kicad-validation:
+    name: Real KiCad 9 ERC, DRC & Export Validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build packages
+        run: pnpm build:packages
+
+      - name: Generate routed KiCad CI fixtures
+        run: node scripts/generate-kicad-ci-fixtures.mjs
+
+      - name: Validate fixtures with official KiCad 9 CLI
+        run: |
+          docker run --rm \
+            -e HOME=/tmp \
+            -v "$PWD/tmp/kicad-fixtures:/work" \
+            -w /work \
+            kicad/kicad:9.0 \
+            sh -eu -c '
+              kicad-cli version
+              for name in macropad-3x3-encoder cyberdeck-wireless-stress; do
+                echo "=== Validating ${name} ==="
+                mkdir -p "/work/${name}/gerbers"
+                kicad-cli sch erc \
+                  --format json \
+                  --severity-error \
+                  -o "/work/${name}/erc.json" \
+                  "/work/${name}/${name}.kicad_sch"
+                kicad-cli pcb drc \
+                  --format json \
+                  --severity-error \
+                  --refill-zones \
+                  -o "/work/${name}/drc.json" \
+                  "/work/${name}/${name}.kicad_pcb"
+                kicad-cli pcb export gerbers \
+                  -o "/work/${name}/gerbers/" \
+                  "/work/${name}/${name}.kicad_pcb"
+                kicad-cli pcb export drill \
+                  -o "/work/${name}/gerbers/" \
+                  --format excellon \
+                  --excellon-units mm \
+                  "/work/${name}/${name}.kicad_pcb"
+                kicad-cli pcb export pos \
+                  --format csv \
+                  --units mm \
+                  --side both \
+                  -o "/work/${name}/pos.csv" \
+                  "/work/${name}/${name}.kicad_pcb"
+              done
+            '
+
+      - name: Inspect KiCad 9 ERC/DRC reports and verify non-empty exports
+        run: |
+          node --input-type=module -e '
+            import fs from "node:fs";
+            import path from "node:path";
+            let failed = false;
+            for (const name of ["macropad-3x3-encoder", "cyberdeck-wireless-stress"]) {
+              const dir = path.join("tmp", "kicad-fixtures", name);
+              const erc = JSON.parse(fs.readFileSync(path.join(dir, "erc.json"), "utf8"));
+              const ercErrors = (erc.sheets ?? []).flatMap((s) => (s.violations ?? []).filter((v) => v.severity === "error"));
+              const drc = JSON.parse(fs.readFileSync(path.join(dir, "drc.json"), "utf8"));
+              const drcErrors = (drc.violations ?? []).filter((v) => v.severity === "error");
+              const drcWarnings = (drc.violations ?? []).filter((v) => v.severity === "warning");
+              const unconnected = drc.unconnected_items ?? [];
+              const gerberFiles = fs.readdirSync(path.join(dir, "gerbers")).filter((f) => {
+                const stat = fs.statSync(path.join(dir, "gerbers", f));
+                return stat.size > 0 && (f.endsWith(".gbr") || f.endsWith(".gbl") || f.endsWith(".gtl") || f.endsWith(".drl") || f.endsWith(".gm1"));
+              });
+              const posSize = fs.statSync(path.join(dir, "pos.csv")).size;
+              console.log(`[kicad9] ${name}: ercErrors=${ercErrors.length}, drcErrors=${drcErrors.length}, drcWarnings=${drcWarnings.length}, unconnected=${unconnected.length}, gerberFiles=${gerberFiles.length}, posBytes=${posSize}`);
+              if (ercErrors.length > 0) {
+                console.error(`[kicad9] ERC errors for ${name}:`, JSON.stringify(ercErrors, null, 2));
+                failed = true;
+              }
+              if (drcErrors.length > 0) {
+                console.error(`[kicad9] DRC errors for ${name}:`, JSON.stringify(drcErrors, null, 2));
+                failed = true;
+              }
+              if (gerberFiles.length === 0 || posSize === 0) {
+                console.error(`[kicad9] Missing or empty fabrication exports for ${name}`);
+                failed = true;
+              }
+            }
+            if (failed) process.exit(1);
+          '

@@ -172,6 +172,80 @@ export interface PcbStats {
   boardAreaMm2: number;
 }
 
+export type PcbCopperLayer = 'F.Cu' | 'B.Cu' | 'In1.Cu' | 'In2.Cu';
+
+export interface PcbTrack {
+  id: string;
+  netId: number;
+  netName: string;
+  layer: PcbCopperLayer;
+  widthMm: number;
+  start: Point2D;
+  end: Point2D;
+}
+
+export interface PcbVia {
+  id: string;
+  netId: number;
+  netName: string;
+  x: number;
+  y: number;
+  diameterMm: number;
+  drillMm: number;
+  layers: [PcbCopperLayer, PcbCopperLayer];
+}
+
+export interface PcbDrcViolation {
+  code: string;
+  severity: 'error' | 'warning';
+  message: string;
+  layer?: string;
+  x?: number;
+  y?: number;
+  netNames?: string[];
+}
+
+export interface PcbDrcReport {
+  passed: boolean;
+  errorCount: number;
+  warningCount: number;
+  violations: PcbDrcViolation[];
+  routedEdgeCount: number;
+  unroutedEdgeCount: number;
+  completionPct: number;
+}
+
+export interface RoutingProgress {
+  completedEdges: number;
+  totalEdges: number;
+  currentNet: string;
+  routedCount: number;
+  failedCount: number;
+}
+
+export interface RoutingOptions {
+  gridStepMm?: number;
+  maxIterationsPerEdge?: number;
+  routeGround?: boolean;
+  onProgress?: (progress: RoutingProgress) => void;
+}
+
+export interface RoutingStats {
+  trackCount: number;
+  viaCount: number;
+  totalLengthMm: number;
+  completionPct: number;
+  durationMs: number;
+}
+
+export interface RoutingResult {
+  tracks: PcbTrack[];
+  vias: PcbVia[];
+  unroutedEdges: PcbRatsnestEdge[];
+  drc: PcbDrcReport;
+  stats: RoutingStats;
+}
+
 export interface PcbDesign {
   projectId: string;
   projectSlug: string;
@@ -192,6 +266,10 @@ export interface PcbDesign {
   powerRails: string[];
   warnings: PcbWarning[];
   stats: PcbStats;
+  /** Routed copper track segments (attached by autorouter or Specctra SES import). */
+  tracks?: PcbTrack[];
+  /** Routed plated through vias (attached by autorouter or Specctra SES import). */
+  vias?: PcbVia[];
 }
 
 export interface KiCadProjectFiles {
@@ -220,5 +298,7 @@ export interface KiCadValidationReport {
     pcbEdgeCutSegments: number;
     pcbKeepoutZones: number;
     pcbCopperZones: number;
+    pcbTracks: number;
+    pcbVias: number;
   };
 }
