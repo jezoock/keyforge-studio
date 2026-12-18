@@ -99,8 +99,9 @@ export const cyberdeck65Rpi5Preset = buildPresetProject({
     [{ x: 6.25, y: 0.5, w: 3.5, h: 2.5, c: '#0f172a', t: '#22d3ee', a: 7 }, 'Azoteq TPS65'],
   ],
   annotations: [{ matchLabel: 'Azoteq TPS65', role: 'trackpad', moduleId: 'trackpad-1' }],
-  matrixCols: 9,
+  matrixCols: 6,
   matrixMode: 'compact',
+  matrixTopology: 'duplex',
   pinPool: RP2040_PROMICRO_PINS,
   configure: (layout, matrix) => {
     const trackpadKey = layout.keys.find((k) => k.moduleId === 'trackpad-1');

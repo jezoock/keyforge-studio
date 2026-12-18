@@ -23,8 +23,9 @@ export const ergo65TrackpadPreset = buildPresetProject({
     ],
   ],
   annotations: [{ matchLabel: 'TPS43', role: 'trackpad', moduleId: 'trackpad-1' }],
-  matrixCols: 8,
+  matrixCols: 6,
   matrixMode: 'compact',
+  matrixTopology: 'duplex',
   pinPool: RP2040_PROMICRO_PINS,
   configure: (layout, matrix) => {
     const trackpadKey = layout.keys.find((k) => k.moduleId === 'trackpad-1');

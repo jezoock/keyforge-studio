@@ -3,6 +3,8 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { state as appState, resetAppStore } from './app-store';
 import { deleteKeys, moveKeys } from './layout-actions';
 import {
+  applyDiagnosticQuickFix,
+  applySolvedMatrix,
   clearSelection,
   cloneLayoutSnapshot,
   commitHistorySnapshot,
@@ -20,12 +22,19 @@ import {
   selectKey,
   selectKeys,
   setGridStep,
+  setKeyMatrixCoord,
+  setMatrixMode,
+  setMatrixTopology,
   setOverlayFlag,
   setPan,
   setProjectName,
   setRawPanelOpen,
   setZoom,
   undo,
+  updateHardware,
+  updatePeripheralsConfig,
+  updatePowerConfig,
+  updateSbcConfig,
 } from './project-store';
 
 describe('project-store', () => {
@@ -231,5 +240,85 @@ describe('project-store', () => {
     expect(jsonExport.startsWith('[')).toBe(true);
     expect(importKleRaw(jsonExport)).toEqual({ ok: true });
     expect(projectState.project.layout.keys).toHaveLength(originalCount);
+  });
+
+  it('mutates hardware, power, peripherals, and SBC configs and toggles showMatrixOverlay', () => {
+    expect(projectState.showMatrixOverlay).toBe(false);
+    setOverlayFlag('showMatrixOverlay', true);
+    expect(projectState.showMatrixOverlay).toBe(true);
+
+    updateHardware({ connectivity: 'wired', controller: 'promicro-rp2040', diodePackage: 'do-35' });
+    expect(projectState.activePresetId).toBe('custom');
+    expect(projectState.project.hardware.controller).toBe('promicro-rp2040');
+    expect(projectState.project.hardware.diodePackage).toBe('do-35');
+
+    updatePowerConfig({ enabled: true, batteryModel: 'lipo-603048-1000', bmsProtection: true });
+    expect(projectState.project.hardware.power.batteryModel).toBe('lipo-603048-1000');
+
+    updatePeripheralsConfig({ rgbPerKey: false, rgbUnderglow: 12 });
+    expect(projectState.project.hardware.peripherals.rgbPerKey).toBe(false);
+    expect(projectState.project.hardware.peripherals.rgbUnderglow).toBe(12);
+
+    updateSbcConfig({ enabled: true, model: 'rpi-5', cooling: 'passive-heatsink' });
+    expect(projectState.project.hardware.sbc.enabled).toBe(true);
+    expect(projectState.project.hardware.sbc.model).toBe('rpi-5');
+  });
+
+  it('re-solves matrix modes/topologies, swaps manual coordinates, and applies diagnostic quick fixes', () => {
+    loadPreset('ansi-60');
+    setMatrixMode('geometric');
+    expect(projectState.project.hardware.matrix.mode).toBe('geometric');
+    expect(projectState.project.hardware.matrix.rows).toBe(5);
+    expect(projectState.project.hardware.matrix.cols).toBe(14);
+
+    // Quick-fix switches geometric overflow back to compact
+    expect(applyDiagnosticQuickFix('switch-compact-matrix')).toBe(true);
+    expect(projectState.project.hardware.matrix.mode).toBe('compact');
+    expect(projectState.project.hardware.matrix.rows).toBe(8);
+    expect(projectState.project.hardware.matrix.cols).toBe(8);
+
+    // Manual coordinate editing swaps occupied slot cleanly
+    const k0 = projectState.project.layout.keys[0]?.id as string;
+    const k1 = projectState.project.layout.keys[1]?.id as string;
+    const prev0 = { ...projectState.project.hardware.matrix.keyMap[k0] };
+    const prev1 = { ...projectState.project.hardware.matrix.keyMap[k1] };
+
+    setKeyMatrixCoord(k1, prev0.row as number, prev0.col as number);
+    expect(projectState.project.hardware.matrix.mode).toBe('manual');
+    expect(projectState.project.hardware.matrix.keyMap[k1]).toEqual({
+      row: prev0.row,
+      col: prev0.col,
+    });
+    expect(projectState.project.hardware.matrix.keyMap[k0]).toEqual({
+      row: prev1.row,
+      col: prev1.col,
+    });
+    expect(projectState.project.layout.keys[1]?.matrix).toEqual({
+      row: prev0.row,
+      col: prev0.col,
+    });
+
+    setMatrixTopology('duplex');
+    expect(projectState.project.hardware.matrix.topology).toBe('duplex');
+    expect(projectState.project.hardware.matrix.rows).toBe(8);
+
+    setMatrixMode('compact');
+    applySolvedMatrix();
+    expect(projectState.project.hardware.matrix.rows).toBe(6);
+    expect(projectState.project.hardware.matrix.cols).toBe(6);
+
+    // Other quick fixes
+    expect(applyDiagnosticQuickFix('switch-nicenano')).toBe(true);
+    expect(projectState.project.hardware.controller).toBe('nicenano-v2');
+    expect(applyDiagnosticQuickFix('switch-mcp73831')).toBe(true);
+    expect(projectState.project.hardware.power.chargerCircuit).toBe('mcp73831-onboard');
+    expect(applyDiagnosticQuickFix('switch-ups-5v')).toBe(true);
+    expect(projectState.project.hardware.power.chargerCircuit).toBe('ups-5v-3a-sbc');
+    expect(applyDiagnosticQuickFix('enable-fan-30mm')).toBe(true);
+    expect(projectState.project.hardware.sbc.cooling).toBe('fan-30mm');
+    expect(applyDiagnosticQuickFix('disable-rgb')).toBe(true);
+    expect(projectState.project.hardware.peripherals.rgbPerKey).toBe(false);
+    expect(projectState.project.hardware.peripherals.rgbUnderglow).toBe(0);
+    expect(applyDiagnosticQuickFix('unknown-fix')).toBe(false);
   });
 });

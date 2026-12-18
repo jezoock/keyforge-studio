@@ -10,6 +10,8 @@ export { WorkshopId } from "./global/app-store";
 export namespace Components {
     interface KfApp {
     }
+    interface KfFeaturesPanel {
+    }
     interface KfKeyCanvas {
         "fitToView": () => Promise<void>;
     }
@@ -32,6 +34,12 @@ declare global {
     var HTMLKfAppElement: {
         prototype: HTMLKfAppElement;
         new (): HTMLKfAppElement;
+    };
+    interface HTMLKfFeaturesPanelElement extends Components.KfFeaturesPanel, HTMLStencilElement {
+    }
+    var HTMLKfFeaturesPanelElement: {
+        prototype: HTMLKfFeaturesPanelElement;
+        new (): HTMLKfFeaturesPanelElement;
     };
     interface HTMLKfKeyCanvasElement extends Components.KfKeyCanvas, HTMLStencilElement {
     }
@@ -65,6 +73,7 @@ declare global {
     };
     interface HTMLElementTagNameMap {
         "kf-app": HTMLKfAppElement;
+        "kf-features-panel": HTMLKfFeaturesPanelElement;
         "kf-key-canvas": HTMLKfKeyCanvasElement;
         "kf-key-inspector": HTMLKfKeyInspectorElement;
         "kf-kle-raw-panel": HTMLKfKleRawPanelElement;
@@ -74,6 +83,8 @@ declare global {
 }
 declare namespace LocalJSX {
     interface KfApp {
+    }
+    interface KfFeaturesPanel {
     }
     interface KfKeyCanvas {
     }
@@ -96,6 +107,7 @@ declare namespace LocalJSX {
 
     interface IntrinsicElements {
         "kf-app": KfApp;
+        "kf-features-panel": KfFeaturesPanel;
         "kf-key-canvas": KfKeyCanvas;
         "kf-key-inspector": KfKeyInspector;
         "kf-kle-raw-panel": KfKleRawPanel;
@@ -108,6 +120,7 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "kf-app": LocalJSX.IntrinsicElements["kf-app"] & JSXBase.HTMLAttributes<HTMLKfAppElement>;
+            "kf-features-panel": LocalJSX.IntrinsicElements["kf-features-panel"] & JSXBase.HTMLAttributes<HTMLKfFeaturesPanelElement>;
             "kf-key-canvas": LocalJSX.IntrinsicElements["kf-key-canvas"] & JSXBase.HTMLAttributes<HTMLKfKeyCanvasElement>;
             "kf-key-inspector": LocalJSX.IntrinsicElements["kf-key-inspector"] & JSXBase.HTMLAttributes<HTMLKfKeyInspectorElement>;
             "kf-kle-raw-panel": LocalJSX.IntrinsicElements["kf-kle-raw-panel"] & JSXBase.HTMLAttributes<HTMLKfKleRawPanelElement>;

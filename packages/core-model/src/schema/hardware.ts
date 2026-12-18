@@ -224,8 +224,12 @@ export type SbcConfig = z.infer<typeof SbcConfigSchema>;
 export const MatrixModeSchema = z.enum(['geometric', 'compact', 'manual']);
 export type MatrixMode = z.infer<typeof MatrixModeSchema>;
 
+export const MatrixTopologySchema = z.enum(['standard', 'duplex']);
+export type MatrixTopology = z.infer<typeof MatrixTopologySchema>;
+
 export const MatrixAssignmentSchema = z.object({
   mode: MatrixModeSchema.default('geometric'),
+  topology: MatrixTopologySchema.default('standard'),
   rows: z.number().int().min(0).default(0),
   cols: z.number().int().min(0).default(0),
   rowPins: z.array(z.string().min(1)).default([]),

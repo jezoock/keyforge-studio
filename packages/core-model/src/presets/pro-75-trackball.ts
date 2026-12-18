@@ -117,8 +117,9 @@ export const pro75TrackballPreset = buildPresetProject({
     [{ x: 16.5, y: -3, w: 2, h: 2, c: '#7f1d1d', t: '#fef2f2', a: 5 }, 'PMW3360\n34mm'],
   ],
   annotations: [{ matchLabel: 'PMW3360', role: 'trackball', moduleId: 'trackball-1' }],
-  matrixCols: 10,
+  matrixCols: 6,
   matrixMode: 'compact',
+  matrixTopology: 'duplex',
   pinPool: RP2040_PROMICRO_PINS,
   configure: (layout, matrix) => {
     const trackballKey = layout.keys.find((k) => k.moduleId === 'trackball-1');

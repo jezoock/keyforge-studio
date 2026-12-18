@@ -26,6 +26,7 @@ export type StabilizerSpec = z.infer<typeof StabilizerSpecSchema>;
 export const KeyMatrixCoordSchema = z.object({
   row: z.number().int().min(0),
   col: z.number().int().min(0),
+  duplexHalf: z.union([z.literal(0), z.literal(1)]).optional(),
 });
 export type KeyMatrixCoord = z.infer<typeof KeyMatrixCoordSchema>;
 

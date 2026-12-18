@@ -54,7 +54,10 @@ describe('Project schema & 8 hardware presets', () => {
           expect(key.matrix.row).toBeLessThan(matrix.rows);
           expect(key.matrix.col).toBeGreaterThanOrEqual(0);
           expect(key.matrix.col).toBeLessThan(matrix.cols);
-          const coordKey = `${key.matrix.row}:${key.matrix.col}`;
+          const coordKey =
+            matrix.topology === 'duplex'
+              ? `${key.matrix.row}:${key.matrix.col}:${key.matrix.duplexHalf ?? 0}`
+              : `${key.matrix.row}:${key.matrix.col}`;
           expect(seenCoords.has(coordKey)).toBe(false);
           seenCoords.add(coordKey);
         }
