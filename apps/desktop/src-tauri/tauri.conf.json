@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "identifier": "dev.jezoock.keyforge-studio",
   "build": {
-    "beforeDevCommand": "pnpm --filter @keyforge/web dev",
+    "beforeDevCommand": "pnpm -w dev",
     "devUrl": "http://localhost:3333",
-    "beforeBuildCommand": "pnpm build:web",
+    "beforeBuildCommand": "pnpm -w build:web",
     "frontendDist": "../../web/www"
   },
   "app": {
