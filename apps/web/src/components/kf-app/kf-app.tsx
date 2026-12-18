@@ -76,12 +76,14 @@ export class KfApp {
     const activeWorkshop = getWorkshopDefinition(state.activeWorkshop);
     const isTauriRuntime = state.runtime === 'tauri';
     const isLayoutEditor = state.activeWorkshop === 'layout';
+    const isFeaturesPanel = state.activeWorkshop === 'features';
+    const isFullbleed = isLayoutEditor || isFeaturesPanel;
 
     return (
       <Host
         class={{
           'kf-app': true,
-          '--fullbleed-mode': isLayoutEditor,
+          '--fullbleed-mode': isFullbleed,
         }}
       >
         <header class="kf-app__header">
@@ -94,7 +96,7 @@ export class KfApp {
                 mods="sm,stl-2,kf-mobile-trigger"
                 label="Open workshop navigation"
               >
-                <ds-icon type="menu" />
+                <ds-icon type="filter" />
               </ds-trigger>
               <div class="kf-brand-mark" aria-hidden="true">
                 KF
@@ -175,12 +177,14 @@ export class KfApp {
           <main
             class={{
               'kf-app__main': true,
-              '--fullbleed': isLayoutEditor,
+              '--fullbleed': isFullbleed,
             }}
             id="main-content"
           >
             {isLayoutEditor ? (
               <kf-layout-editor />
+            ) : isFeaturesPanel ? (
+              <kf-features-panel />
             ) : (
               <ds-block section label={activeWorkshop.label} mods="full-width,kf-workshop-block">
                 <div slot="header" class="kf-workshop-header">

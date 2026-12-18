@@ -4,6 +4,8 @@ import {
   type KeyGeometry,
   type KleLayout,
   type PhysicalKey,
+  type SolvedSwitchEntry,
+  solveHardwarePlan,
 } from '@keyforge/core-model';
 import { Component, Element, Host, h, Listen, Method, State } from '@stencil/core';
 import {
@@ -1152,6 +1154,103 @@ export class KfKeyCanvas {
     );
   }
 
+  private renderMatrixOverlay(
+    layout: KleLayout,
+    geometry: ReturnType<typeof computeLayoutGeometry>,
+  ) {
+    const plan = solveHardwarePlan(layout, projectState.project.hardware);
+    const entries = plan.matrix.entries.filter((entry) => entry.source === 'switch');
+    if (entries.length === 0) {
+      return null;
+    }
+
+    const pitch = getSwitchPitchForSwitchType(projectState.project.hardware.switchType);
+    const geomById = new Map<string, KeyGeometry>(geometry.keys.map((g) => [g.id, g]));
+    const centerPx = (entry: SolvedSwitchEntry): { x: number; y: number } => {
+      const geom = geomById.get(entry.keyId);
+      if (geom) {
+        return {
+          x: (geom.centerMm.x / pitch.x) * KEY_UNIT_PX,
+          y: (geom.centerMm.y / pitch.y) * KEY_UNIT_PX,
+        };
+      }
+      return {
+        x: entry.centerX * KEY_UNIT_PX,
+        y: entry.centerY * KEY_UNIT_PX,
+      };
+    };
+
+    const rowGroups = new Map<number, SolvedSwitchEntry[]>();
+    const colGroups = new Map<number, SolvedSwitchEntry[]>();
+    for (const entry of entries) {
+      const rList = rowGroups.get(entry.row) ?? [];
+      rList.push(entry);
+      rowGroups.set(entry.row, rList);
+      const cList = colGroups.get(entry.col) ?? [];
+      cList.push(entry);
+      colGroups.set(entry.col, cList);
+    }
+
+    return (
+      <g class="kf-matrix-overlay" pointer-events="none">
+        {Array.from(colGroups.entries()).map(([colIdx, list]) => {
+          const sorted = [...list].sort((a, b) => a.centerY - b.centerY || a.centerX - b.centerX);
+          if (sorted.length < 2) return null;
+          const d = sorted
+            .map((entry, idx) => {
+              const pt = centerPx(entry);
+              return `${idx === 0 ? 'M' : 'L'} ${pt.x} ${pt.y}`;
+            })
+            .join(' ');
+          return <path key={`mx-col-${colIdx}`} d={d} class="kf-matrix-col-line" />;
+        })}
+
+        {Array.from(rowGroups.entries()).map(([rowIdx, list]) => {
+          const sorted = [...list].sort((a, b) => a.centerX - b.centerX || a.centerY - b.centerY);
+          if (sorted.length < 2) return null;
+          const d = sorted
+            .map((entry, idx) => {
+              const pt = centerPx(entry);
+              return `${idx === 0 ? 'M' : 'L'} ${pt.x} ${pt.y}`;
+            })
+            .join(' ');
+          return <path key={`mx-row-${rowIdx}`} d={d} class="kf-matrix-row-line" />;
+        })}
+
+        {entries.map((entry) => {
+          const pt = centerPx(entry);
+          const label =
+            entry.duplexHalf !== undefined
+              ? `${entry.row},${entry.col}·${entry.duplexHalf}`
+              : `${entry.row},${entry.col}`;
+          const pillW = entry.duplexHalf !== undefined ? 34 : 26;
+          const badgeY = pt.y - 2;
+          return (
+            <g key={`mx-badge-${entry.keyId}`}>
+              <rect
+                x={pt.x - pillW / 2}
+                y={badgeY - 7}
+                width={pillW}
+                height={14}
+                rx={3.5}
+                class="kf-matrix-badge-bg"
+              />
+              <text
+                x={pt.x}
+                y={badgeY}
+                text-anchor="middle"
+                dominant-baseline="central"
+                class="kf-matrix-badge-text"
+              >
+                {label}
+              </text>
+            </g>
+          );
+        })}
+      </g>
+    );
+  }
+
   render() {
     const layout = projectState.project.layout;
     const pitch = getSwitchPitchForSwitchType(projectState.project.hardware.switchType);
@@ -1255,6 +1354,8 @@ export class KfKeyCanvas {
                 })}
               </g>
             )}
+
+            {projectState.showMatrixOverlay && this.renderMatrixOverlay(layout, geometry)}
 
             {projectState.showDimensionsMm && this.renderDimensionsOverlay(geometry, pitch)}
 

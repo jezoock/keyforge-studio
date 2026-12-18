@@ -102,8 +102,9 @@ export const wireless65KnobOledPreset = buildPresetProject({
     { matchLabel: 'EC11', role: 'encoder', moduleId: 'encoder-1' },
     { matchLabel: 'OLED 0.91"', role: 'oled', moduleId: 'display-1' },
   ],
-  matrixCols: 9,
+  matrixCols: 6,
   matrixMode: 'compact',
+  matrixTopology: 'duplex',
   pinPool: NICENANO_V2_PINS,
   configure: (layout, matrix) => {
     const encoderKey = layout.keys.find((k) => k.moduleId === 'encoder-1');

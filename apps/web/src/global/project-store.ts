@@ -1,12 +1,20 @@
 import {
   createProjectFromPreset,
+  type HardwareConfig,
   type KeyboardProject,
+  type KeyMatrixCoord,
   type KleLayout,
+  type MatrixMode,
+  type MatrixTopology,
+  type PeripheralsConfig,
+  type PowerConfig,
   type PresetId,
   parseKleRaw,
+  type SbcConfig,
   type SerializeKleOptions,
   serializeKleLayout,
   slugifyProjectName,
+  solveHardwarePlan,
 } from '@keyforge/core-model';
 import { setProjectName as syncAppProjectName } from './app-store';
 import { cloneKey } from './layout-actions';
@@ -16,7 +24,8 @@ export type GridStepU = 0.125 | 0.25 | 0.5 | 1;
 
 export type SelectionMode = 'replace' | 'toggle' | 'add';
 
-export type OverlayFlag = 'showStabilizers' | 'showDimensionsMm' | 'showRotationOrigins';
+export type OverlayFlag =
+  'showStabilizers' | 'showDimensionsMm' | 'showRotationOrigins' | 'showMatrixOverlay';
 
 export type ImportKleResult = { ok: true } | { ok: false; error: string };
 
@@ -37,6 +46,7 @@ export interface ProjectState {
   showStabilizers: boolean;
   showDimensionsMm: boolean;
   showRotationOrigins: boolean;
+  showMatrixOverlay: boolean;
   rawPanelOpen: boolean;
   zoom: number;
   panX: number;
@@ -78,6 +88,7 @@ function createInitialProjectState(): ProjectState {
     showStabilizers: true,
     showDimensionsMm: true,
     showRotationOrigins: true,
+    showMatrixOverlay: false,
     rawPanelOpen: false,
     zoom: 1,
     panX: 0,
@@ -315,6 +326,257 @@ export function exportKleRaw(options: SerializeKleOptions = {}): string {
   return serializeKleLayout(projectState.project.layout, options);
 }
 
+function cloneHardwareConfig(hardware: HardwareConfig): HardwareConfig {
+  const plainKeyMap: Record<string, KeyMatrixCoord> = {};
+  for (const [id, coord] of Object.entries(hardware.matrix.keyMap)) {
+    plainKeyMap[id] =
+      coord.duplexHalf !== undefined
+        ? { row: coord.row, col: coord.col, duplexHalf: coord.duplexHalf }
+        : { row: coord.row, col: coord.col };
+  }
+  return {
+    ...hardware,
+    power: {
+      ...hardware.power,
+      ...(hardware.power.batteryDimensionsMm
+        ? { batteryDimensionsMm: { ...hardware.power.batteryDimensionsMm } }
+        : {}),
+    },
+    peripherals: {
+      ...hardware.peripherals,
+      encoders: hardware.peripherals.encoders.map((enc) => ({ ...enc })),
+      display: hardware.peripherals.display ? { ...hardware.peripherals.display } : null,
+      trackpad: hardware.peripherals.trackpad ? { ...hardware.peripherals.trackpad } : null,
+      trackball: hardware.peripherals.trackball ? { ...hardware.peripherals.trackball } : null,
+    },
+    sbc: {
+      ...hardware.sbc,
+      ...(hardware.sbc.customDimensions
+        ? {
+            customDimensions: {
+              ...hardware.sbc.customDimensions,
+              mountingHoleSpacingMm: { ...hardware.sbc.customDimensions.mountingHoleSpacingMm },
+              ports: hardware.sbc.customDimensions.ports.map((port) => ({ ...port })),
+            },
+          }
+        : {}),
+    },
+    matrix: {
+      ...hardware.matrix,
+      rowPins: [...hardware.matrix.rowPins],
+      colPins: [...hardware.matrix.colPins],
+      keyMap: plainKeyMap,
+    },
+  };
+}
+
+function commitHardware(nextHardware: HardwareConfig, nextLayout?: KleLayout): void {
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    hardware: nextHardware,
+    ...(nextLayout ? { layout: nextLayout } : {}),
+  };
+  projectState.activePresetId = 'custom';
+}
+
+export function updateHardware(patch: Partial<HardwareConfig>): void {
+  const current = cloneHardwareConfig(projectState.project.hardware);
+  const next: HardwareConfig = {
+    ...current,
+    ...patch,
+    power: patch.power ? { ...current.power, ...patch.power } : current.power,
+    peripherals: patch.peripherals
+      ? { ...current.peripherals, ...patch.peripherals }
+      : current.peripherals,
+    sbc: patch.sbc ? { ...current.sbc, ...patch.sbc } : current.sbc,
+    matrix: patch.matrix ? { ...current.matrix, ...patch.matrix } : current.matrix,
+  };
+  commitHardware(next);
+}
+
+export function updatePowerConfig(patch: Partial<PowerConfig>): void {
+  const current = cloneHardwareConfig(projectState.project.hardware);
+  commitHardware({
+    ...current,
+    power: {
+      ...current.power,
+      ...patch,
+    },
+  });
+}
+
+export function updatePeripheralsConfig(patch: Partial<PeripheralsConfig>): void {
+  const current = cloneHardwareConfig(projectState.project.hardware);
+  commitHardware({
+    ...current,
+    peripherals: {
+      ...current.peripherals,
+      ...patch,
+    },
+  });
+}
+
+export function updateSbcConfig(patch: Partial<SbcConfig>): void {
+  const current = cloneHardwareConfig(projectState.project.hardware);
+  commitHardware({
+    ...current,
+    sbc: {
+      ...current.sbc,
+      ...patch,
+    },
+  });
+}
+
+function buildSolvedUpdate(
+  layout: KleLayout,
+  hardware: HardwareConfig,
+): { hardware: HardwareConfig; layout: KleLayout } {
+  const solved = solveHardwarePlan(layout, hardware);
+  const nextKeyMap: Record<string, KeyMatrixCoord> = {};
+  for (const [id, coord] of Object.entries(solved.matrix.keyMap)) {
+    nextKeyMap[id] =
+      coord.duplexHalf !== undefined
+        ? { row: coord.row, col: coord.col, duplexHalf: coord.duplexHalf }
+        : { row: coord.row, col: coord.col };
+  }
+
+  const nextKeys = layout.keys.map((key) => {
+    if (key.role !== 'switch' || key.decal) {
+      return { ...key, matrix: null };
+    }
+    const coord = nextKeyMap[key.id] ?? null;
+    return { ...key, matrix: coord };
+  });
+
+  return {
+    hardware: {
+      ...hardware,
+      matrix: {
+        mode: hardware.matrix.mode,
+        topology: hardware.matrix.topology,
+        rows: solved.matrix.rows,
+        cols: solved.matrix.cols,
+        rowPins: [...solved.matrix.rowPins],
+        colPins: [...solved.matrix.colPins],
+        keyMap: nextKeyMap,
+      },
+    },
+    layout: {
+      meta: {
+        ...layout.meta,
+        background: layout.meta.background ? { ...layout.meta.background } : null,
+      },
+      keys: nextKeys,
+    },
+  };
+}
+
+export function applySolvedMatrix(): void {
+  const layout = cloneLayoutSnapshot(projectState.project.layout);
+  const hardware = cloneHardwareConfig(projectState.project.hardware);
+  const updated = buildSolvedUpdate(layout, hardware);
+  commitHardware(updated.hardware, updated.layout);
+}
+
+export function setMatrixMode(mode: MatrixMode): void {
+  const layout = cloneLayoutSnapshot(projectState.project.layout);
+  const hardware = cloneHardwareConfig(projectState.project.hardware);
+  hardware.matrix.mode = mode;
+  const updated = buildSolvedUpdate(layout, hardware);
+  commitHardware(updated.hardware, updated.layout);
+}
+
+export function setMatrixTopology(topology: MatrixTopology): void {
+  const layout = cloneLayoutSnapshot(projectState.project.layout);
+  const hardware = cloneHardwareConfig(projectState.project.hardware);
+  hardware.matrix.topology = topology;
+  const updated = buildSolvedUpdate(layout, hardware);
+  commitHardware(updated.hardware, updated.layout);
+}
+
+export function setKeyMatrixCoord(
+  keyId: string,
+  row: number,
+  col: number,
+  duplexHalf?: 0 | 1,
+): void {
+  if (!Number.isInteger(row) || !Number.isInteger(col) || row < 0 || col < 0) {
+    return;
+  }
+  const layout = cloneLayoutSnapshot(projectState.project.layout);
+  const hardware = cloneHardwareConfig(projectState.project.hardware);
+  const isDuplex = hardware.matrix.topology === 'duplex';
+  const targetHalf: 0 | 1 | undefined = isDuplex ? (duplexHalf === 1 ? 1 : 0) : undefined;
+  const previousCoord = hardware.matrix.keyMap[keyId];
+  const coord: KeyMatrixCoord =
+    targetHalf !== undefined ? { row, col, duplexHalf: targetHalf } : { row, col };
+
+  // Swap cleanly if another switch already occupies the target slot
+  for (const [otherId, otherCoord] of Object.entries(hardware.matrix.keyMap)) {
+    if (otherId === keyId) continue;
+    const sameCell = otherCoord.row === row && otherCoord.col === col;
+    const sameHalf = !isDuplex || (otherCoord.duplexHalf ?? 0) === targetHalf;
+    if (sameCell && sameHalf) {
+      if (previousCoord) {
+        hardware.matrix.keyMap[otherId] = previousCoord;
+      } else {
+        delete hardware.matrix.keyMap[otherId];
+      }
+      break;
+    }
+  }
+
+  hardware.matrix.mode = 'manual';
+  hardware.matrix.keyMap[keyId] = coord;
+
+  const updated = buildSolvedUpdate(layout, hardware);
+  commitHardware(updated.hardware, updated.layout);
+}
+
+export function applyDiagnosticQuickFix(quickFixCode: string): boolean {
+  const hardware = cloneHardwareConfig(projectState.project.hardware);
+  const layout = cloneLayoutSnapshot(projectState.project.layout);
+
+  switch (quickFixCode) {
+    case 'switch-compact-matrix':
+      hardware.matrix.mode = 'compact';
+      break;
+    case 'enable-duplex-matrix':
+      hardware.matrix.topology = 'duplex';
+      hardware.matrix.mode = 'compact';
+      break;
+    case 'switch-nicenano':
+      hardware.controller = 'nicenano-v2';
+      break;
+    case 'upgrade-controller':
+      hardware.controller =
+        hardware.connectivity === 'wireless-ble' || hardware.controller === 'xiao-nrf52840'
+          ? 'nicenano-v2'
+          : 'promicro-rp2040';
+      break;
+    case 'switch-mcp73831':
+      hardware.power.chargerCircuit = 'mcp73831-onboard';
+      break;
+    case 'switch-ups-5v':
+      hardware.power.chargerCircuit = 'ups-5v-3a-sbc';
+      break;
+    case 'enable-fan-30mm':
+      hardware.sbc.cooling = 'fan-30mm';
+      break;
+    case 'disable-rgb':
+      hardware.peripherals.rgbPerKey = false;
+      hardware.peripherals.rgbUnderglow = 0;
+      break;
+    default:
+      return false;
+  }
+
+  const updated = buildSolvedUpdate(layout, hardware);
+  commitHardware(updated.hardware, updated.layout);
+  return true;
+}
+
 export function resetProjectStore(): void {
   const initial = createInitialProjectState();
   projectState.project = initial.project;
@@ -326,6 +588,7 @@ export function resetProjectStore(): void {
   projectState.showStabilizers = initial.showStabilizers;
   projectState.showDimensionsMm = initial.showDimensionsMm;
   projectState.showRotationOrigins = initial.showRotationOrigins;
+  projectState.showMatrixOverlay = initial.showMatrixOverlay;
   projectState.rawPanelOpen = initial.rawPanelOpen;
   projectState.zoom = initial.zoom;
   projectState.panX = initial.panX;

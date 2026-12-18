@@ -424,6 +424,15 @@ export class KfLayoutEditor {
                 onToggle={(e) => this.handleOverlayToggle('showRotationOrigins', e)}
               />
             </div>
+            <div class="kf-tb-toggle">
+              <span class="kf-tb-label">Matrix</span>
+              <ds-toggle
+                type="switch"
+                label="Toggle switch matrix coordinate and routing overlay"
+                checked={projectState.showMatrixOverlay}
+                onToggle={(e) => this.handleOverlayToggle('showMatrixOverlay', e)}
+              />
+            </div>
           </fieldset>
 
           <span class="kf-tb-divider" aria-hidden="true" />

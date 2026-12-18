@@ -24,10 +24,6 @@ export const RP2040_PROMICRO_PINS = [
   'GP27',
   'GP28',
   'GP29',
-  'GP10',
-  'GP11',
-  'GP12',
-  'GP13',
 ] as const;
 
 export const NICENANO_V2_PINS = [
@@ -49,9 +45,6 @@ export const NICENANO_V2_PINS = [
   'P1.11',
   'P0.10',
   'P0.09',
-  'P1.01',
-  'P1.02',
-  'P1.07',
 ] as const;
 
 export const XIAO_PINS = [
@@ -106,29 +99,38 @@ export function assignCompactMatrix(
   cols: number,
   pinPool: readonly string[],
   mode: HardwareConfig['matrix']['mode'] = 'compact',
+  topology: HardwareConfig['matrix']['topology'] = 'standard',
 ): { layout: KleLayout; matrix: MatrixAssignment } {
   const switchKeys = layout.keys.filter((k) => k.role === 'switch' && !k.decal);
-  const rows = Math.max(1, Math.ceil(switchKeys.length / cols));
+  const nodeCells = topology === 'duplex' ? Math.ceil(switchKeys.length / 2) : switchKeys.length;
+  const rows = Math.max(1, Math.ceil(nodeCells / cols));
 
   if (rows + cols > pinPool.length) {
     throw new Error(
-      `Matrix ${rows}x${cols} requires ${rows + cols} pins, but pin pool only has ${pinPool.length}.`,
+      `Matrix ${rows}x${cols} (${topology}) requires ${rows + cols} pins, but pin pool only has ${pinPool.length}.`,
     );
   }
 
   const rowPins = pinPool.slice(0, rows);
   const colPins = pinPool.slice(rows, rows + cols);
-  const keyMap: Record<string, { row: number; col: number }> = {};
+  const keyMap: Record<string, { row: number; col: number; duplexHalf?: 0 | 1 }> = {};
 
   let switchIdx = 0;
   const updatedKeys: PhysicalKey[] = layout.keys.map((key) => {
     if (key.role !== 'switch' || key.decal) {
       return { ...key, matrix: null };
     }
-    const coord = {
-      row: Math.floor(switchIdx / cols),
-      col: switchIdx % cols,
-    };
+    const coord =
+      topology === 'duplex'
+        ? {
+            row: Math.floor(Math.floor(switchIdx / 2) / cols),
+            col: Math.floor(switchIdx / 2) % cols,
+            duplexHalf: (switchIdx % 2) as 0 | 1,
+          }
+        : {
+            row: Math.floor(switchIdx / cols),
+            col: switchIdx % cols,
+          };
     switchIdx += 1;
     keyMap[key.id] = coord;
     return {
@@ -144,6 +146,7 @@ export function assignCompactMatrix(
     },
     matrix: {
       mode,
+      topology,
       rows,
       cols,
       rowPins: [...rowPins],
@@ -161,6 +164,7 @@ export function buildPresetProject(options: {
   annotations?: readonly ModuleAnnotation[];
   matrixCols: number;
   matrixMode?: HardwareConfig['matrix']['mode'];
+  matrixTopology?: HardwareConfig['matrix']['topology'];
   pinPool: readonly string[];
   configure: (
     layout: KleLayout,
@@ -179,6 +183,7 @@ export function buildPresetProject(options: {
     options.matrixCols,
     options.pinPool,
     options.matrixMode ?? 'compact',
+    options.matrixTopology ?? 'standard',
   );
 
   const rest = options.configure(layout, matrix);

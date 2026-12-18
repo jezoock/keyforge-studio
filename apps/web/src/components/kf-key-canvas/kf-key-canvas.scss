@@ -149,6 +149,33 @@
   font-family: ui-monospace, monospace;
 }
 
+/* Matrix routing & coordinate overlay */
+.kf-matrix-row-line {
+  fill: none;
+  stroke: rgb(96 165 250 / 52%);
+  stroke-width: 1.8;
+}
+
+.kf-matrix-col-line {
+  fill: none;
+  stroke: rgb(74 222 128 / 46%);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.kf-matrix-badge-bg {
+  fill: rgb(15 23 42 / 90%);
+  stroke: rgb(56 189 248 / 82%);
+  stroke-width: 1;
+}
+
+.kf-matrix-badge-text {
+  fill: #e0f2fe;
+  font-size: 8.5px;
+  font-weight: 700;
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
 /* Marquee selection box */
 .kf-marquee {
   fill: rgb(56 189 248 / 14%);
