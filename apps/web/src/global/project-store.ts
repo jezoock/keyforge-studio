@@ -7,6 +7,8 @@ import {
   type MatrixMode,
   type MatrixTopology,
   type PeripheralsConfig,
+  type PlateConfig,
+  PlateConfigSchema,
   type PowerConfig,
   type PresetId,
   parseKleRaw,
@@ -426,6 +428,85 @@ export function updateSbcConfig(patch: Partial<SbcConfig>): void {
       ...patch,
     },
   });
+}
+
+function clampFiniteMin(value: number | undefined, fallback: number, min: number): number {
+  if (value === undefined || !Number.isFinite(value)) {
+    return fallback;
+  }
+  return Math.max(min, value);
+}
+
+function clampFiniteRange(
+  value: number | undefined,
+  fallback: number,
+  min: number,
+  max: number,
+): number {
+  if (value === undefined || !Number.isFinite(value)) {
+    return fallback;
+  }
+  return Math.min(max, Math.max(min, value));
+}
+
+function clampIntRange(
+  value: number | undefined,
+  fallback: number,
+  min: number,
+  max: number,
+): number {
+  if (value === undefined || !Number.isFinite(value)) {
+    return fallback;
+  }
+  return Math.min(max, Math.max(min, Math.round(value)));
+}
+
+export function updatePlateConfig(patch: Partial<PlateConfig>): void {
+  const current: PlateConfig = { ...projectState.project.plate };
+  const nextPlate: PlateConfig = {
+    ...current,
+    ...patch,
+    thicknessMm: clampFiniteMin(patch.thicknessMm, current.thicknessMm, 0.5),
+    bottomPlateThicknessMm: clampFiniteMin(
+      patch.bottomPlateThicknessMm,
+      current.bottomPlateThicknessMm,
+      0.5,
+    ),
+    kerfCompensationMm: clampFiniteRange(
+      patch.kerfCompensationMm,
+      current.kerfCompensationMm,
+      -0.5,
+      0.5,
+    ),
+    edgeMarginMm: clampFiniteMin(patch.edgeMarginMm, current.edgeMarginMm, 0),
+    cornerRadiusMm: clampFiniteMin(patch.cornerRadiusMm, current.cornerRadiusMm, 0),
+    mountingHoleDiameterMm: clampFiniteMin(
+      patch.mountingHoleDiameterMm,
+      current.mountingHoleDiameterMm,
+      1,
+    ),
+    gasketTabCount: clampIntRange(patch.gasketTabCount, current.gasketTabCount, 0, 24),
+  };
+
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    plate: nextPlate,
+  };
+  projectState.activePresetId = 'custom';
+}
+
+export function resetPlateConfig(): void {
+  const isChoc = projectState.project.hardware.switchType.startsWith('choc');
+  const nextPlate = PlateConfigSchema.parse({
+    cutoutStandard: isChoc ? 'choc-v1' : 'mx-14mm',
+  });
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    plate: nextPlate,
+  };
+  projectState.activePresetId = 'custom';
 }
 
 function buildSolvedUpdate(

@@ -77,7 +77,8 @@ export class KfApp {
     const isTauriRuntime = state.runtime === 'tauri';
     const isLayoutEditor = state.activeWorkshop === 'layout';
     const isFeaturesPanel = state.activeWorkshop === 'features';
-    const isFullbleed = isLayoutEditor || isFeaturesPanel;
+    const isPlateStudio = state.activeWorkshop === 'plates';
+    const isFullbleed = isLayoutEditor || isFeaturesPanel || isPlateStudio;
 
     return (
       <Host
@@ -185,6 +186,8 @@ export class KfApp {
               <kf-layout-editor />
             ) : isFeaturesPanel ? (
               <kf-features-panel />
+            ) : isPlateStudio ? (
+              <kf-plate-studio />
             ) : (
               <ds-block section label={activeWorkshop.label} mods="full-width,kf-workshop-block">
                 <div slot="header" class="kf-workshop-header">
