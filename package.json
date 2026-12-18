@@ -8,12 +8,13 @@
   "scripts": {
     "dev": "pnpm --filter @keyforge/web dev",
     "dev:desktop": "pnpm --filter @keyforge/desktop dev",
-    "build": "pnpm --filter @keyforge/platform build && pnpm --filter @keyforge/web build",
-    "build:web": "pnpm --filter @keyforge/platform build && pnpm --filter @keyforge/web build",
+    "build:packages": "pnpm --filter './packages/*' build",
+    "build": "pnpm build:packages && pnpm --filter @keyforge/web build",
+    "build:web": "pnpm build:packages && pnpm --filter @keyforge/web build",
     "build:desktop": "pnpm --filter @keyforge/desktop build",
     "lint": "biome check .",
     "format": "biome format --write .",
-    "typecheck": "pnpm -r run typecheck",
+    "typecheck": "pnpm build:packages && pnpm -r run typecheck",
     "test": "vitest run",
     "test:rust": "cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml"
   },

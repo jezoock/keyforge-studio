@@ -6,7 +6,7 @@
   "build": {
     "beforeDevCommand": "pnpm --filter @keyforge/web dev",
     "devUrl": "http://localhost:3333",
-    "beforeBuildCommand": "pnpm --filter @keyforge/platform build && pnpm --filter @keyforge/web build",
+    "beforeBuildCommand": "pnpm build:web",
     "frontendDist": "../../web/www"
   },
   "app": {
