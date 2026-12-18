@@ -1,0 +1,158 @@
+.kf-key-canvas {
+  display: block;
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 280px;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--kf-bg-canvas);
+  user-select: none;
+  outline: none;
+  cursor: default;
+
+  &:focus-visible {
+    box-shadow: inset 0 0 0 1px var(--kf-accent-soft);
+  }
+
+  &.--pan-ready {
+    cursor: grab;
+  }
+
+  &.--pan-ready.--dragging {
+    cursor: grabbing;
+  }
+}
+
+.kf-canvas__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.kf-grid-line-minor {
+  stroke: rgb(148 163 184 / 8%);
+}
+
+.kf-grid-line-major {
+  stroke: rgb(148 163 184 / 16%);
+}
+
+.kf-grid-axis {
+  stroke: rgb(56 189 248 / 26%);
+}
+
+:root[data-theme="light"] {
+  .kf-grid-line-minor {
+    stroke: rgb(15 23 42 / 6%);
+  }
+
+  .kf-grid-line-major {
+    stroke: rgb(15 23 42 / 13%);
+  }
+
+  .kf-grid-axis {
+    stroke: rgb(2 132 199 / 32%);
+  }
+}
+
+.kf-key {
+  cursor: grab;
+
+  &:hover rect:first-of-type {
+    filter: brightness(1.06);
+  }
+}
+
+.kf-key-canvas.--dragging .kf-key {
+  cursor: grabbing;
+}
+
+.kf-key-legend {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  user-select: none;
+}
+
+/* Stabilizer overlay */
+.kf-stab-wire {
+  stroke: rgb(251 191 36 / 82%);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.kf-stab-housing {
+  fill: rgb(15 23 42 / 78%);
+  stroke: #fbbf24;
+  stroke-width: 1.1;
+}
+
+.kf-stab-stem {
+  fill: #fbbf24;
+}
+
+.kf-stab-center {
+  fill: none;
+  stroke: rgb(56 189 248 / 75%);
+  stroke-width: 1.2;
+}
+
+/* Dimension callout overlay */
+.kf-dim-tick {
+  stroke: var(--kf-text-muted);
+  stroke-width: 0.9;
+}
+
+.kf-dim-line {
+  stroke: var(--kf-accent);
+  stroke-width: 1.2;
+}
+
+.kf-dim-pill {
+  fill: var(--kf-bg-surface);
+  stroke: var(--kf-accent);
+  stroke-width: 1;
+}
+
+.kf-dim-text {
+  fill: var(--kf-text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+/* Rotation origin crosshair overlay */
+.kf-origin-leader {
+  stroke: rgb(245 158 11 / 70%);
+  stroke-width: 1.1;
+  stroke-dasharray: 4 3;
+}
+
+.kf-origin-ring {
+  fill: rgb(245 158 11 / 12%);
+  stroke: #f59e0b;
+  stroke-width: 1.2;
+}
+
+.kf-origin-cross {
+  stroke: #f59e0b;
+  stroke-width: 1.2;
+}
+
+.kf-origin-dot {
+  fill: #f59e0b;
+}
+
+.kf-origin-label {
+  fill: #fbbf24;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: ui-monospace, monospace;
+}
+
+/* Marquee selection box */
+.kf-marquee {
+  fill: rgb(56 189 248 / 14%);
+  stroke: #38bdf8;
+  stroke-width: 1.25;
+  stroke-dasharray: 5 3;
+}

@@ -113,3 +113,92 @@ ds-nav-item {
   --ds-nav-item-border-color: var(--kf-border);
   --ds-nav-item-sub-nav-background: var(--kf-bg-surface);
 }
+
+ds-select {
+  --ds-select-background: var(--kf-bg-elevated);
+  --ds-select-border-color: var(--kf-border-strong);
+  --ds-select-padding: 0.3rem 1.75rem 0.3rem 0.55rem;
+  --ds-select-radius: 5px;
+  color: var(--kf-text-primary);
+  font-size: 0.78rem;
+
+  .ds-select__label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+ds-field {
+  --ds-field-background: var(--kf-bg-elevated);
+  --ds-field-border-color: var(--kf-border-strong);
+  --ds-field-label-color: var(--kf-text-secondary);
+  --ds-field-hint-color: var(--kf-text-muted);
+  --ds-field-padding: 0.25rem 0.45rem;
+  --ds-field-radius: 5px;
+  --ds-field-gap: 0.25rem;
+}
+
+ds-toggle {
+  --ds-toggle-track-color: var(--kf-border-strong);
+  --ds-toggle-checked-color: var(--kf-accent);
+  --ds-toggle-knob-color: #cbd5e1;
+  --ds-toggle-knob-checked-color: #ffffff;
+  --ds-toggle-color: var(--kf-text-secondary);
+}
+
+.ds-toggle[checked]:not(.--disabled).--switch {
+  background: var(--kf-accent);
+}
+
+.ds-button.--stl-2 {
+  --ds-trigger-background: var(--kf-bg-elevated);
+  --ds-trigger-border-color: var(--kf-border-strong);
+  --ds-trigger-color: var(--kf-text-primary);
+  --ds-trigger-radius: 5px;
+}
+
+.ds-button.--stl-1 {
+  --ds-trigger-background: var(--kf-accent);
+  --ds-trigger-border-color: var(--kf-accent);
+  --ds-trigger-color: #0b0f17;
+  --ds-trigger-radius: 5px;
+}
+
+.ds-button[aria-disabled="true"],
+.ds-button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+/* Compact studio form controls inside inspector and raw panel */
+.kf-input,
+.kf-textarea {
+  box-sizing: border-box;
+  width: 100%;
+  background-color: var(--kf-bg-elevated);
+  color: var(--kf-text-primary);
+  border: 1px solid var(--kf-border-strong);
+  border-radius: 5px;
+  padding: 0.3rem 0.45rem;
+  font-size: 0.78rem;
+  font-family: inherit;
+  line-height: 1.3;
+  transition: border-color 0.12s ease;
+
+  &:focus {
+    outline: none;
+    border-color: var(--kf-accent);
+    box-shadow: 0 0 0 2px var(--kf-accent-soft);
+  }
+}
+
+.kf-input[type="number"] {
+  font-variant-numeric: tabular-nums;
+}
+
+.kf-input[type="color"] {
+  padding: 1px 2px;
+  height: 1.75rem;
+  cursor: pointer;
+}
