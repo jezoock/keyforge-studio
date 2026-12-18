@@ -68,7 +68,6 @@ export function generateBuildPcbWorkflowYaml(options: BuildPcbWorkflowOptions = 
     '          kicad-cli pcb drc \\',
     '            --format json \\',
     '            --severity-error \\',
-    '            --refill-zones \\',
     '            --exit-code-violations \\',
     '            -o "build/reports/${PROJECT_SLUG}-drc.json" \\',
     '            "pcb/${PROJECT_SLUG}.kicad_pcb"',

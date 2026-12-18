@@ -87,7 +87,6 @@ pub fn exec_kicad_drc(
         "drc",
         "--format",
         "json",
-        "--refill-zones",
         "-o",
         output_json_path,
         pcb_path,
@@ -257,7 +256,7 @@ mod tests {
         assert_eq!(drc.output_path.as_deref(), Some("/tmp/drc.json"));
         assert!(drc
             .stdout
-            .contains("ARGS:pcb drc --format json --refill-zones -o /tmp/drc.json /tmp/a.kicad_pcb"));
+            .contains("ARGS:pcb drc --format json -o /tmp/drc.json /tmp/a.kicad_pcb"));
 
         let gerbers = exec_kicad_gerbers(&mock, "/tmp/a.kicad_pcb", "/tmp/gerbers");
         assert!(gerbers.ok);

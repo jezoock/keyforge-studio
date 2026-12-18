@@ -134,7 +134,6 @@ jobs:
                 kicad-cli pcb drc \
                   --format json \
                   --severity-error \
-                  --refill-zones \
                   -o "/work/${name}/drc.json" \
                   "/work/${name}/${name}.kicad_pcb"
                 kicad-cli pcb export gerbers \
