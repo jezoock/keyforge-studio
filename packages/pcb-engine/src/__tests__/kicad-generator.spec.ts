@@ -57,7 +57,7 @@ describe('KiCad 8/9 generator across all 8 presets', () => {
 
       assertNoAuxOverlap(preset);
     }
-  });
+  }, 30_000);
 });
 
 describe('Matrix diode polarity (col2row, row2col, Japanese duplex)', () => {

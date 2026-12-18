@@ -685,7 +685,7 @@ export function runPcbDrc(
     for (const ip of nearbyPads) {
       if (ip.pad.type === 'np_thru_hole') {
         const dHole = distancePointToPadDrill(via, ip.pad);
-        if (dHole < via.drillMm / 2 + MIN_HOLE_CLEARANCE_MM - DRC_EPS_MM) {
+        if (dHole < r + MIN_HOLE_CLEARANCE_MM - DRC_EPS_MM) {
           addViolation({
             code: 'VIA_HOLE_CLEARANCE',
             severity: 'error',

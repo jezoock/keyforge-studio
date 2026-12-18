@@ -392,7 +392,7 @@ export function routePcbDesign(design: PcbDesign, options: RoutingOptions = {}):
     if (pad.type === 'np_thru_hole') {
       const holeR = (pad.drill ?? pad.width) / 2;
       const blockR = holeR + MIN_HOLE_CLEARANCE_MM + HOLE_SAFETY_MM + signalWidthMm / 2;
-      const viaBlockR = holeR + MIN_HOLE_CLEARANCE_MM + HOLE_SAFETY_MM + viaDrillMm / 2;
+      const viaBlockR = holeR + MIN_HOLE_CLEARANCE_MM + HOLE_SAFETY_MM + viaRadiusMm;
       const m = Math.max(blockR, viaBlockR);
       const gx0 = Math.max(0, Math.floor((pad.x - m - originX) / gridStep));
       const gx1 = Math.min(nx - 1, Math.ceil((pad.x + m - originX) / gridStep));
@@ -556,7 +556,7 @@ export function routePcbDesign(design: PcbDesign, options: RoutingOptions = {}):
     const pt = { x, y };
     const reqEdge = MIN_EDGE_CLEARANCE_MM + EDGE_SAFETY_MM + viaRadiusMm;
     const reqClear = clearanceMm + CLEARANCE_SAFETY_MM;
-    const reqHole = MIN_HOLE_CLEARANCE_MM + HOLE_SAFETY_MM + viaDrillMm / 2;
+    const reqHole = MIN_HOLE_CLEARANCE_MM + HOLE_SAFETY_MM + viaRadiusMm;
 
     if (!pointInPolygon(pt, outlinePoly)) return false;
     if (distancePointToPolygonBoundary(pt, outlinePoly) < reqEdge) return false;
