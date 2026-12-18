@@ -251,6 +251,22 @@ importers:
         specifier: ~5.8.3
         version: 5.8.3
 
+  packages/plate-engine:
+    dependencies:
+      '@keyforge/core-model':
+        specifier: workspace:*
+        version: link:../core-model
+      earcut:
+        specifier: ^3.0.1
+        version: 3.2.5
+    devDependencies:
+      '@types/earcut':
+        specifier: ^3.0.0
+        version: 3.0.0
+      typescript:
+        specifier: ~5.8.3
+        version: 5.8.3
+
   packages/platform:
     devDependencies:
       typescript:
@@ -914,6 +930,9 @@ packages:
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
 
+  '@types/earcut@3.0.0':
+    resolution: {integrity: sha512-k/9fOUGO39yd2sCjrbAJvGDEQvRwRnQIZlBz43roGwUZo5SHAmyVvSFyaVVZkicRVCaDXPKlbxrUcBuJoSWunQ==}
+
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
@@ -1013,6 +1032,9 @@ packages:
     peerDependenciesMeta:
       '@stencil/core':
         optional: true
+
+  earcut@3.2.5:
+    resolution: {integrity: sha512-JCdBMrEv2uwB6KF3cX8SHsJNuMEY5KGrDxwYhTnLijK0TFLg6MfigJQSHAyrOMYaQk+T7FTSvlqWvW3OQZXCcA==}
 
   entities@6.0.1:
     resolution: {integrity: sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==}
@@ -1895,6 +1917,8 @@ snapshots:
 
   '@types/deep-eql@4.0.2': {}
 
+  '@types/earcut@3.0.0': {}
+
   '@types/estree@1.0.11': {}
 
   '@types/node@22.20.8':
@@ -1991,6 +2015,8 @@ snapshots:
   dot-stash@https://github.com/jezoock/dot-stash/releases/download/v0.4.0/dot-stash-0.4.0.tgz(@stencil/core@4.45.6):
     optionalDependencies:
       '@stencil/core': 4.45.6
+
+  earcut@3.2.5: {}
 
   entities@6.0.1: {}
 
