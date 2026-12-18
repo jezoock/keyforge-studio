@@ -1138,15 +1138,22 @@ export function buildPcbDesign(project: KeyboardProject): PcbDesign {
       gapMm?: number;
     },
   ): PcbComponentMetadata => {
+    const override = project.pcb.placementOverrides?.[params.ref];
     const fp = getFootprintDef(params.footprintName);
-    const side = params.side ?? fp.defaultSide;
-    const rot = params.rotationDeg ?? 0;
+    const side = override?.side ?? params.side ?? fp.defaultSide;
+    const rot = override?.rotationDeg ?? params.rotationDeg ?? 0;
+    const preferredX = override
+      ? roundCoord(params.preferredX + (override.dxMm ?? 0))
+      : params.preferredX;
+    const preferredY = override
+      ? roundCoord(params.preferredY + (override.dyMm ?? 0))
+      : params.preferredY;
     const pos = placeInAux(
       params.footprintName,
       side,
       rot,
-      params.preferredX,
-      params.preferredY,
+      preferredX,
+      preferredY,
       params.gapMm ?? 0.8,
     );
     const comp = instantiateComponent({

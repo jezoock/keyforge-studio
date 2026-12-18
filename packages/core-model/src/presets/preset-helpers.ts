@@ -1,7 +1,11 @@
 import { parseKleRaw } from '../kle/parser.js';
 import type { HardwareConfig, MatrixAssignment } from '../schema/hardware.js';
 import type { KeyRole, KleLayout, PhysicalKey } from '../schema/kle.js';
-import { type KeyboardProject, KeyboardProjectSchema } from '../schema/project.js';
+import {
+  type KeyboardProject,
+  type KeyboardProjectInput,
+  KeyboardProjectSchema,
+} from '../schema/project.js';
 
 export const PRESET_TIMESTAMP = '2026-01-01T00:00:00.000Z';
 
@@ -170,7 +174,7 @@ export function buildPresetProject(options: {
     layout: KleLayout,
     matrix: MatrixAssignment,
   ) => Omit<
-    KeyboardProject,
+    KeyboardProjectInput,
     'schemaVersion' | 'id' | 'slug' | 'name' | 'description' | 'createdAt' | 'updatedAt' | 'layout'
   >;
 }): KeyboardProject {

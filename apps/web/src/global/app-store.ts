@@ -76,7 +76,7 @@ export const WORKSHOPS: readonly WorkshopDefinition[] = [
     id: 'pcb',
     label: 'KiCad PCB Generator',
     shortLabel: 'PCB',
-    milestone: 'PR #06 — KiCad Schematic, PCB & Autorouter Integration',
+    milestone: 'PR #09 — Interactive PCB Studio, Autorouter & KiCad Export',
     icon: 'source-code',
     summary:
       'Synthesize KiCad schematics and routed PCBs with hotswap/soldered footprints, DRC checks, and Gerber exports.',

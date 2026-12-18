@@ -42,6 +42,14 @@ export const PcbTraceRoutingSchema = z.object({
 });
 export type PcbTraceRouting = z.infer<typeof PcbTraceRoutingSchema>;
 
+export const PcbPlacementOverrideSchema = z.object({
+  dxMm: z.number().finite().default(0),
+  dyMm: z.number().finite().default(0),
+  rotationDeg: z.number().finite().optional(),
+  side: z.enum(['F.Cu', 'B.Cu']).optional(),
+});
+export type PcbPlacementOverride = z.infer<typeof PcbPlacementOverrideSchema>;
+
 export const PcbConfigSchema = z.object({
   thicknessMm: z.number().finite().positive().default(1.6),
   layers: z.union([z.literal(2), z.literal(4)]).default(2),
@@ -56,6 +64,7 @@ export const PcbConfigSchema = z.object({
   usbCutoutSide: z.enum(['top', 'left', 'right']).default('top'),
   autoRouteEngine: PcbAutoRouteEngineSchema.default('freerouting'),
   routingRules: PcbTraceRoutingSchema.default({}),
+  placementOverrides: z.record(z.string(), PcbPlacementOverrideSchema).default({}),
 });
 export type PcbConfig = z.infer<typeof PcbConfigSchema>;
 export type PcbConfigInput = z.input<typeof PcbConfigSchema>;

@@ -6,6 +6,10 @@ import {
   type KleLayout,
   type MatrixMode,
   type MatrixTopology,
+  type PcbConfig,
+  PcbConfigSchema,
+  type PcbPlacementOverride,
+  type PcbTraceRouting,
   type PeripheralsConfig,
   type PlateConfig,
   PlateConfigSchema,
@@ -507,6 +511,139 @@ export function resetPlateConfig(): void {
     plate: nextPlate,
   };
   projectState.activePresetId = 'custom';
+}
+
+function clonePcbConfig(pcb: PcbConfig): PcbConfig {
+  const placementOverrides: Record<string, PcbPlacementOverride> = {};
+  for (const [ref, ov] of Object.entries(pcb.placementOverrides ?? {})) {
+    placementOverrides[ref] = {
+      dxMm: ov.dxMm,
+      dyMm: ov.dyMm,
+      ...(ov.rotationDeg !== undefined ? { rotationDeg: ov.rotationDeg } : {}),
+      ...(ov.side !== undefined ? { side: ov.side } : {}),
+    };
+  }
+  return {
+    ...pcb,
+    routingRules: { ...pcb.routingRules },
+    placementOverrides,
+  };
+}
+
+function commitPcbConfig(nextPcb: PcbConfig): void {
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    pcb: nextPcb,
+  };
+  projectState.activePresetId = 'custom';
+}
+
+export function updatePcbConfig(patch: Partial<PcbConfig>): void {
+  const current = clonePcbConfig(projectState.project.pcb);
+  const nextPcb: PcbConfig = {
+    ...current,
+    ...patch,
+    thicknessMm: clampFiniteRange(patch.thicknessMm, current.thicknessMm, 0.4, 3.2),
+    edgeMarginMm: clampFiniteRange(patch.edgeMarginMm, current.edgeMarginMm, 0, 30),
+    cornerRadiusMm: clampFiniteRange(patch.cornerRadiusMm, current.cornerRadiusMm, 0, 20),
+    routingRules: patch.routingRules
+      ? { ...current.routingRules, ...patch.routingRules }
+      : current.routingRules,
+    placementOverrides: patch.placementOverrides
+      ? clonePcbConfig({ ...current, placementOverrides: patch.placementOverrides })
+          .placementOverrides
+      : current.placementOverrides,
+  };
+  commitPcbConfig(nextPcb);
+}
+
+export function updatePcbRoutingRules(patch: Partial<PcbTraceRouting>): void {
+  const current = clonePcbConfig(projectState.project.pcb);
+  const viaDiameterMm =
+    Math.round(
+      clampFiniteRange(patch.viaDiameterMm, current.routingRules.viaDiameterMm, 0.3, 2.0) * 1000,
+    ) / 1000;
+  const rawDrill =
+    Math.round(
+      clampFiniteRange(patch.viaDrillMm, current.routingRules.viaDrillMm, 0.15, 1.5) * 1000,
+    ) / 1000;
+  const viaDrillMm = Math.max(
+    0.15,
+    Math.round(Math.min(rawDrill, viaDiameterMm - 0.15) * 1000) / 1000,
+  );
+  const nextRules: PcbTraceRouting = {
+    signalWidthMm:
+      Math.round(
+        clampFiniteRange(patch.signalWidthMm, current.routingRules.signalWidthMm, 0.1, 2.0) * 1000,
+      ) / 1000,
+    powerWidthMm:
+      Math.round(
+        clampFiniteRange(patch.powerWidthMm, current.routingRules.powerWidthMm, 0.2, 3.0) * 1000,
+      ) / 1000,
+    clearanceMm:
+      Math.round(
+        clampFiniteRange(patch.clearanceMm, current.routingRules.clearanceMm, 0.1, 2.0) * 1000,
+      ) / 1000,
+    viaDiameterMm,
+    viaDrillMm,
+  };
+  commitPcbConfig({
+    ...current,
+    routingRules: nextRules,
+  });
+}
+
+export function setPcbPlacementOverride(ref: string, override: PcbPlacementOverride | null): void {
+  const key = ref.trim();
+  if (!key) {
+    return;
+  }
+  const current = clonePcbConfig(projectState.project.pcb);
+  const nextOverrides = { ...current.placementOverrides };
+
+  if (override === null) {
+    delete nextOverrides[key];
+    commitPcbConfig({ ...current, placementOverrides: nextOverrides });
+    return;
+  }
+
+  const dxMm = Math.round(clampFiniteRange(override.dxMm, 0, -120, 120) * 100) / 100;
+  const dyMm = Math.round(clampFiniteRange(override.dyMm, 0, -120, 120) * 100) / 100;
+  const rotationDeg =
+    override.rotationDeg !== undefined && Number.isFinite(override.rotationDeg)
+      ? Math.round((((override.rotationDeg % 360) + 360) % 360) * 100) / 100
+      : undefined;
+  const side = override.side;
+
+  if (dxMm === 0 && dyMm === 0 && rotationDeg === undefined && side === undefined) {
+    delete nextOverrides[key];
+  } else {
+    nextOverrides[key] = {
+      dxMm,
+      dyMm,
+      ...(rotationDeg !== undefined ? { rotationDeg } : {}),
+      ...(side !== undefined ? { side } : {}),
+    };
+  }
+
+  commitPcbConfig({ ...current, placementOverrides: nextOverrides });
+}
+
+export function clearPcbPlacementOverrides(): void {
+  const current = clonePcbConfig(projectState.project.pcb);
+  if (Object.keys(current.placementOverrides).length === 0) {
+    return;
+  }
+  commitPcbConfig({
+    ...current,
+    placementOverrides: {},
+  });
+}
+
+export function resetPcbConfig(): void {
+  const nextPcb = PcbConfigSchema.parse({});
+  commitPcbConfig(nextPcb);
 }
 
 function buildSolvedUpdate(

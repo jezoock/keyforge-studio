@@ -21,6 +21,8 @@ export namespace Components {
     }
     interface KfLayoutEditor {
     }
+    interface KfPcbStudio {
+    }
     interface KfPlateStudio {
     }
     interface KfWorkshopPlaceholder {
@@ -67,6 +69,12 @@ declare global {
         prototype: HTMLKfLayoutEditorElement;
         new (): HTMLKfLayoutEditorElement;
     };
+    interface HTMLKfPcbStudioElement extends Components.KfPcbStudio, HTMLStencilElement {
+    }
+    var HTMLKfPcbStudioElement: {
+        prototype: HTMLKfPcbStudioElement;
+        new (): HTMLKfPcbStudioElement;
+    };
     interface HTMLKfPlateStudioElement extends Components.KfPlateStudio, HTMLStencilElement {
     }
     var HTMLKfPlateStudioElement: {
@@ -86,6 +94,7 @@ declare global {
         "kf-key-inspector": HTMLKfKeyInspectorElement;
         "kf-kle-raw-panel": HTMLKfKleRawPanelElement;
         "kf-layout-editor": HTMLKfLayoutEditorElement;
+        "kf-pcb-studio": HTMLKfPcbStudioElement;
         "kf-plate-studio": HTMLKfPlateStudioElement;
         "kf-workshop-placeholder": HTMLKfWorkshopPlaceholderElement;
     }
@@ -102,6 +111,8 @@ declare namespace LocalJSX {
     interface KfKleRawPanel {
     }
     interface KfLayoutEditor {
+    }
+    interface KfPcbStudio {
     }
     interface KfPlateStudio {
     }
@@ -123,6 +134,7 @@ declare namespace LocalJSX {
         "kf-key-inspector": KfKeyInspector;
         "kf-kle-raw-panel": KfKleRawPanel;
         "kf-layout-editor": KfLayoutEditor;
+        "kf-pcb-studio": KfPcbStudio;
         "kf-plate-studio": KfPlateStudio;
         "kf-workshop-placeholder": Omit<KfWorkshopPlaceholder, keyof KfWorkshopPlaceholderAttributes> & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes]?: KfWorkshopPlaceholder[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `attr:${K}`]?: KfWorkshopPlaceholderAttributes[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `prop:${K}`]?: KfWorkshopPlaceholder[K] };
     }
@@ -137,6 +149,7 @@ declare module "@stencil/core" {
             "kf-key-inspector": LocalJSX.IntrinsicElements["kf-key-inspector"] & JSXBase.HTMLAttributes<HTMLKfKeyInspectorElement>;
             "kf-kle-raw-panel": LocalJSX.IntrinsicElements["kf-kle-raw-panel"] & JSXBase.HTMLAttributes<HTMLKfKleRawPanelElement>;
             "kf-layout-editor": LocalJSX.IntrinsicElements["kf-layout-editor"] & JSXBase.HTMLAttributes<HTMLKfLayoutEditorElement>;
+            "kf-pcb-studio": LocalJSX.IntrinsicElements["kf-pcb-studio"] & JSXBase.HTMLAttributes<HTMLKfPcbStudioElement>;
             "kf-plate-studio": LocalJSX.IntrinsicElements["kf-plate-studio"] & JSXBase.HTMLAttributes<HTMLKfPlateStudioElement>;
             "kf-workshop-placeholder": LocalJSX.IntrinsicElements["kf-workshop-placeholder"] & JSXBase.HTMLAttributes<HTMLKfWorkshopPlaceholderElement>;
         }
