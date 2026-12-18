@@ -17,6 +17,7 @@ import {
   mutateLayout,
   projectState,
   redo,
+  resetPlateConfig,
   resetProjectStore,
   selectAllKeys,
   selectKey,
@@ -33,6 +34,7 @@ import {
   undo,
   updateHardware,
   updatePeripheralsConfig,
+  updatePlateConfig,
   updatePowerConfig,
   updateSbcConfig,
 } from './project-store';
@@ -320,5 +322,93 @@ describe('project-store', () => {
     expect(projectState.project.hardware.peripherals.rgbPerKey).toBe(false);
     expect(projectState.project.hardware.peripherals.rgbUnderglow).toBe(0);
     expect(applyDiagnosticQuickFix('unknown-fix')).toBe(false);
+  });
+
+  it('updates plate config with finite numeric clamping and resets defaults matching switchType', () => {
+    const beforeUpdatedAt = projectState.project.updatedAt;
+
+    updatePlateConfig({
+      mountStyle: 'gasket',
+      material: 'polycarbonate',
+      thicknessMm: 0.1,
+      bottomPlateThicknessMm: -2,
+      kerfCompensationMm: 1.5,
+      edgeMarginMm: -3,
+      cornerRadiusMm: -1,
+      mountingHoleDiameterMm: 0.2,
+      gasketTabCount: 99.6,
+      acousticReliefCuts: true,
+    });
+
+    expect(projectState.activePresetId).toBe('custom');
+    expect(projectState.project.updatedAt >= beforeUpdatedAt).toBe(true);
+    expect(projectState.project.plate).toMatchObject({
+      mountStyle: 'gasket',
+      material: 'polycarbonate',
+      thicknessMm: 0.5,
+      bottomPlateThicknessMm: 0.5,
+      kerfCompensationMm: 0.5,
+      edgeMarginMm: 0,
+      cornerRadiusMm: 0,
+      mountingHoleDiameterMm: 1,
+      gasketTabCount: 24,
+      acousticReliefCuts: true,
+    });
+
+    updatePlateConfig({
+      kerfCompensationMm: -2.0,
+      gasketTabCount: -5,
+    });
+    expect(projectState.project.plate.kerfCompensationMm).toBe(-0.5);
+    expect(projectState.project.plate.gasketTabCount).toBe(0);
+
+    // Non-finite values preserve previous valid values
+    updatePlateConfig({
+      thicknessMm: Number.NaN,
+      bottomPlateThicknessMm: Number.POSITIVE_INFINITY,
+      kerfCompensationMm: Number.NaN,
+      edgeMarginMm: Number.NEGATIVE_INFINITY,
+      cornerRadiusMm: Number.NaN,
+      mountingHoleDiameterMm: Number.POSITIVE_INFINITY,
+      gasketTabCount: Number.NaN,
+    });
+    expect(projectState.project.plate.thicknessMm).toBe(0.5);
+    expect(projectState.project.plate.bottomPlateThicknessMm).toBe(0.5);
+    expect(projectState.project.plate.kerfCompensationMm).toBe(-0.5);
+    expect(projectState.project.plate.edgeMarginMm).toBe(0);
+    expect(projectState.project.plate.cornerRadiusMm).toBe(0);
+    expect(projectState.project.plate.mountingHoleDiameterMm).toBe(1);
+    expect(projectState.project.plate.gasketTabCount).toBe(0);
+
+    // Float gasketTabCount rounds to nearest integer within [0, 24]
+    updatePlateConfig({ gasketTabCount: 11.6, thicknessMm: 1.6 });
+    expect(projectState.project.plate.gasketTabCount).toBe(12);
+    expect(projectState.project.plate.thicknessMm).toBe(1.6);
+
+    // Reset with Choc switchType uses choc-v1 cutoutStandard
+    updateHardware({ switchType: 'choc-v1-hotswap' });
+    resetPlateConfig();
+    expect(projectState.project.plate).toEqual({
+      enabled: true,
+      material: 'fr4',
+      thicknessMm: 1.5,
+      mountStyle: 'tray',
+      cutoutStandard: 'choc-v1',
+      kerfCompensationMm: 0,
+      edgeMarginMm: 4,
+      cornerRadiusMm: 3,
+      bottomPlateEnabled: true,
+      bottomPlateThicknessMm: 1.6,
+      acousticReliefCuts: false,
+      mountingHoleDiameterMm: 2.2,
+      gasketTabCount: 8,
+    });
+
+    // Reset with MX switchType uses mx-14mm cutoutStandard
+    updateHardware({ switchType: 'mx-hotswap' });
+    updatePlateConfig({ cutoutStandard: 'choc-v2', material: 'brass' });
+    resetPlateConfig();
+    expect(projectState.project.plate.cutoutStandard).toBe('mx-14mm');
+    expect(projectState.project.plate.material).toBe('fr4');
   });
 });

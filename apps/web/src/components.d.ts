@@ -21,6 +21,8 @@ export namespace Components {
     }
     interface KfLayoutEditor {
     }
+    interface KfPlateStudio {
+    }
     interface KfWorkshopPlaceholder {
         /**
           * @default 'projects'
@@ -65,6 +67,12 @@ declare global {
         prototype: HTMLKfLayoutEditorElement;
         new (): HTMLKfLayoutEditorElement;
     };
+    interface HTMLKfPlateStudioElement extends Components.KfPlateStudio, HTMLStencilElement {
+    }
+    var HTMLKfPlateStudioElement: {
+        prototype: HTMLKfPlateStudioElement;
+        new (): HTMLKfPlateStudioElement;
+    };
     interface HTMLKfWorkshopPlaceholderElement extends Components.KfWorkshopPlaceholder, HTMLStencilElement {
     }
     var HTMLKfWorkshopPlaceholderElement: {
@@ -78,6 +86,7 @@ declare global {
         "kf-key-inspector": HTMLKfKeyInspectorElement;
         "kf-kle-raw-panel": HTMLKfKleRawPanelElement;
         "kf-layout-editor": HTMLKfLayoutEditorElement;
+        "kf-plate-studio": HTMLKfPlateStudioElement;
         "kf-workshop-placeholder": HTMLKfWorkshopPlaceholderElement;
     }
 }
@@ -93,6 +102,8 @@ declare namespace LocalJSX {
     interface KfKleRawPanel {
     }
     interface KfLayoutEditor {
+    }
+    interface KfPlateStudio {
     }
     interface KfWorkshopPlaceholder {
         /**
@@ -112,6 +123,7 @@ declare namespace LocalJSX {
         "kf-key-inspector": KfKeyInspector;
         "kf-kle-raw-panel": KfKleRawPanel;
         "kf-layout-editor": KfLayoutEditor;
+        "kf-plate-studio": KfPlateStudio;
         "kf-workshop-placeholder": Omit<KfWorkshopPlaceholder, keyof KfWorkshopPlaceholderAttributes> & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes]?: KfWorkshopPlaceholder[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `attr:${K}`]?: KfWorkshopPlaceholderAttributes[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `prop:${K}`]?: KfWorkshopPlaceholder[K] };
     }
 }
@@ -125,6 +137,7 @@ declare module "@stencil/core" {
             "kf-key-inspector": LocalJSX.IntrinsicElements["kf-key-inspector"] & JSXBase.HTMLAttributes<HTMLKfKeyInspectorElement>;
             "kf-kle-raw-panel": LocalJSX.IntrinsicElements["kf-kle-raw-panel"] & JSXBase.HTMLAttributes<HTMLKfKleRawPanelElement>;
             "kf-layout-editor": LocalJSX.IntrinsicElements["kf-layout-editor"] & JSXBase.HTMLAttributes<HTMLKfLayoutEditorElement>;
+            "kf-plate-studio": LocalJSX.IntrinsicElements["kf-plate-studio"] & JSXBase.HTMLAttributes<HTMLKfPlateStudioElement>;
             "kf-workshop-placeholder": LocalJSX.IntrinsicElements["kf-workshop-placeholder"] & JSXBase.HTMLAttributes<HTMLKfWorkshopPlaceholderElement>;
         }
     }

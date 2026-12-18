@@ -10,10 +10,12 @@
   },
   "dependencies": {
     "@keyforge/core-model": "workspace:*",
+    "@keyforge/plate-engine": "workspace:*",
     "@keyforge/platform": "workspace:*",
     "@stencil/core": "^4.45.2",
     "@stencil/store": "^2.2.5",
-    "dot-stash": "https://github.com/jezoock/dot-stash/releases/download/v0.4.0/dot-stash-0.4.0.tgz"
+    "dot-stash": "https://github.com/jezoock/dot-stash/releases/download/v0.4.0/dot-stash-0.4.0.tgz",
+    "fflate": "^0.8.2"
   },
   "devDependencies": {
     "@stencil/sass": "^3.3.3",
