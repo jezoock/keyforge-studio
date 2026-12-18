@@ -257,6 +257,19 @@ importers:
         specifier: ~5.8.3
         version: 5.8.3
 
+  packages/pcb-engine:
+    dependencies:
+      '@keyforge/core-model':
+        specifier: workspace:*
+        version: link:../core-model
+      '@keyforge/plate-engine':
+        specifier: workspace:*
+        version: link:../plate-engine
+    devDependencies:
+      typescript:
+        specifier: ~5.8.3
+        version: 5.8.3
+
   packages/plate-engine:
     dependencies:
       '@keyforge/core-model':
