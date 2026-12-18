@@ -33,6 +33,17 @@ export interface SecretStore {
   remove(key: string): Promise<void>;
 }
 
+export type LocalAutorouterEngine = 'fastroute' | 'freerouting';
+
+export interface LocalToolExecResult {
+  ok: boolean;
+  tool: string;
+  exitCode: number | null;
+  stdout: string;
+  stderr: string;
+  outputPath?: string | null;
+}
+
 export interface PlatformBridge {
   readonly runtime: PlatformRuntime;
   saveFile(options: SaveFileOptions): Promise<SaveFileResult>;
@@ -40,4 +51,12 @@ export interface PlatformBridge {
   readonly secretStore: SecretStore;
   httpFetch(url: string, init?: RequestInit): Promise<Response>;
   detectLocalTools(): Promise<LocalToolsStatus>;
+  runLocalKicadErc?(schematicPath: string, outputJsonPath: string): Promise<LocalToolExecResult>;
+  runLocalKicadDrc?(pcbPath: string, outputJsonPath: string): Promise<LocalToolExecResult>;
+  runLocalKicadGerbers?(pcbPath: string, outputDir: string): Promise<LocalToolExecResult>;
+  runLocalAutorouter?(
+    engine: LocalAutorouterEngine,
+    dsnPath: string,
+    sesPath: string,
+  ): Promise<LocalToolExecResult>;
 }

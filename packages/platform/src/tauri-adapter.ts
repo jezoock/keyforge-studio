@@ -1,5 +1,7 @@
 import { createNamespacedSecretStore } from './secret-store.js';
 import type {
+  LocalAutorouterEngine,
+  LocalToolExecResult,
   LocalToolsStatus,
   PickedTextFile,
   PickTextFileOptions,
@@ -157,6 +159,46 @@ export function createTauriPlatformAdapter(deps: TauriAdapterDeps = {}): Platfor
         freerouting: result.freerouting ?? null,
         fastroute: result.fastroute ?? null,
       };
+    },
+
+    async runLocalKicadErc(
+      schematicPath: string,
+      outputJsonPath: string,
+    ): Promise<LocalToolExecResult> {
+      const invoke = await getInvoke();
+      return invoke<LocalToolExecResult>('run_local_kicad_erc', {
+        schematicPath,
+        outputJsonPath,
+      });
+    },
+
+    async runLocalKicadDrc(pcbPath: string, outputJsonPath: string): Promise<LocalToolExecResult> {
+      const invoke = await getInvoke();
+      return invoke<LocalToolExecResult>('run_local_kicad_drc', {
+        pcbPath,
+        outputJsonPath,
+      });
+    },
+
+    async runLocalKicadGerbers(pcbPath: string, outputDir: string): Promise<LocalToolExecResult> {
+      const invoke = await getInvoke();
+      return invoke<LocalToolExecResult>('run_local_kicad_gerbers', {
+        pcbPath,
+        outputDir,
+      });
+    },
+
+    async runLocalAutorouter(
+      engine: LocalAutorouterEngine,
+      dsnPath: string,
+      sesPath: string,
+    ): Promise<LocalToolExecResult> {
+      const invoke = await getInvoke();
+      return invoke<LocalToolExecResult>('run_local_autorouter', {
+        engine,
+        dsnPath,
+        sesPath,
+      });
     },
   };
 }

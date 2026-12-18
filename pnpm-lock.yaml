@@ -215,6 +215,9 @@ importers:
       '@keyforge/core-model':
         specifier: workspace:*
         version: link:../../packages/core-model
+      '@keyforge/pcb-engine':
+        specifier: workspace:*
+        version: link:../../packages/pcb-engine
       '@keyforge/plate-engine':
         specifier: workspace:*
         version: link:../../packages/plate-engine

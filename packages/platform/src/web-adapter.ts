@@ -1,5 +1,7 @@
 import { createNamespacedSecretStore } from './secret-store.js';
 import type {
+  LocalAutorouterEngine,
+  LocalToolExecResult,
   LocalToolsStatus,
   PickedTextFile,
   PickTextFileOptions,
@@ -7,6 +9,19 @@ import type {
   SaveFileOptions,
   SaveFileResult,
 } from './types.js';
+
+const DESKTOP_REQUIRED_MSG = 'Local CLI tools require KeyForge Studio Desktop (Tauri).';
+
+function desktopRequiredResult(tool: string): LocalToolExecResult {
+  return {
+    ok: false,
+    tool,
+    exitCode: null,
+    stdout: '',
+    stderr: DESKTOP_REQUIRED_MSG,
+    outputPath: null,
+  };
+}
 
 function toBlobPart(content: string | Uint8Array): BlobPart {
   if (typeof content === 'string') {
@@ -128,6 +143,22 @@ export function createWebPlatformAdapter(): PlatformBridge {
         freerouting: null,
         fastroute: null,
       };
+    },
+
+    async runLocalKicadErc(): Promise<LocalToolExecResult> {
+      return desktopRequiredResult('kicad-cli');
+    },
+
+    async runLocalKicadDrc(): Promise<LocalToolExecResult> {
+      return desktopRequiredResult('kicad-cli');
+    },
+
+    async runLocalKicadGerbers(): Promise<LocalToolExecResult> {
+      return desktopRequiredResult('kicad-cli');
+    },
+
+    async runLocalAutorouter(engine: LocalAutorouterEngine): Promise<LocalToolExecResult> {
+      return desktopRequiredResult(engine);
     },
   };
 }

@@ -1,3 +1,8 @@
+pub mod local_tools;
+
+use local_tools::{
+    exec_autorouter, exec_kicad_drc, exec_kicad_erc, exec_kicad_gerbers, LocalToolExecResult,
+};
 use serde::Serialize;
 use std::ffi::OsStr;
 use std::path::{Path, PathBuf};
@@ -93,6 +98,73 @@ pub mod commands {
     pub fn detect_local_tools() -> LocalToolsStatus {
         detect_local_tools_in_path(std::env::var_os("PATH").as_deref())
     }
+
+    #[tauri::command]
+    pub fn run_local_kicad_erc(
+        schematic_path: String,
+        output_json_path: String,
+    ) -> LocalToolExecResult {
+        let tools = detect_local_tools_in_path(std::env::var_os("PATH").as_deref());
+        let Some(kicad_cli) = tools.kicad_cli else {
+            return LocalToolExecResult::failure(
+                "kicad-cli",
+                "kicad-cli was not found in PATH.",
+            );
+        };
+        exec_kicad_erc(Path::new(&kicad_cli), &schematic_path, &output_json_path)
+    }
+
+    #[tauri::command]
+    pub fn run_local_kicad_drc(pcb_path: String, output_json_path: String) -> LocalToolExecResult {
+        let tools = detect_local_tools_in_path(std::env::var_os("PATH").as_deref());
+        let Some(kicad_cli) = tools.kicad_cli else {
+            return LocalToolExecResult::failure(
+                "kicad-cli",
+                "kicad-cli was not found in PATH.",
+            );
+        };
+        exec_kicad_drc(Path::new(&kicad_cli), &pcb_path, &output_json_path)
+    }
+
+    #[tauri::command]
+    pub fn run_local_kicad_gerbers(pcb_path: String, output_dir: String) -> LocalToolExecResult {
+        let tools = detect_local_tools_in_path(std::env::var_os("PATH").as_deref());
+        let Some(kicad_cli) = tools.kicad_cli else {
+            return LocalToolExecResult::failure(
+                "kicad-cli",
+                "kicad-cli was not found in PATH.",
+            );
+        };
+        exec_kicad_gerbers(Path::new(&kicad_cli), &pcb_path, &output_dir)
+    }
+
+    #[tauri::command]
+    pub fn run_local_autorouter(
+        engine: String,
+        dsn_path: String,
+        ses_path: String,
+    ) -> LocalToolExecResult {
+        let tools = detect_local_tools_in_path(std::env::var_os("PATH").as_deref());
+        let bin = match engine.as_str() {
+            "fastroute" => tools.fastroute,
+            "freerouting" => tools.freerouting,
+            other => {
+                return LocalToolExecResult::failure(
+                    other,
+                    format!(
+                        "Unsupported autorouter engine \"{other}\". Expected \"fastroute\" or \"freerouting\"."
+                    ),
+                );
+            }
+        };
+        let Some(bin_path) = bin else {
+            return LocalToolExecResult::failure(
+                engine.clone(),
+                format!("{engine} was not found in PATH."),
+            );
+        };
+        exec_autorouter(&engine, Path::new(&bin_path), &dsn_path, &ses_path)
+    }
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -103,7 +175,11 @@ pub fn run() {
         .plugin(tauri_plugin_http::init())
         .invoke_handler(tauri::generate_handler![
             commands::get_app_info,
-            commands::detect_local_tools
+            commands::detect_local_tools,
+            commands::run_local_kicad_erc,
+            commands::run_local_kicad_drc,
+            commands::run_local_kicad_gerbers,
+            commands::run_local_autorouter
         ])
         .run(tauri::generate_context!())
         .expect("error while running KeyForge Studio");

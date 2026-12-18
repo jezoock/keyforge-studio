@@ -7,6 +7,8 @@ export {
   type TauriDialogFilter,
 } from './tauri-adapter.js';
 export type {
+  LocalAutorouterEngine,
+  LocalToolExecResult,
   LocalToolsStatus,
   PickedTextFile,
   PickTextFileOptions,
