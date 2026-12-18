@@ -10,6 +10,15 @@ export { WorkshopId } from "./global/app-store";
 export namespace Components {
     interface KfApp {
     }
+    interface KfKeyCanvas {
+        "fitToView": () => Promise<void>;
+    }
+    interface KfKeyInspector {
+    }
+    interface KfKleRawPanel {
+    }
+    interface KfLayoutEditor {
+    }
     interface KfWorkshopPlaceholder {
         /**
           * @default 'projects'
@@ -24,6 +33,30 @@ declare global {
         prototype: HTMLKfAppElement;
         new (): HTMLKfAppElement;
     };
+    interface HTMLKfKeyCanvasElement extends Components.KfKeyCanvas, HTMLStencilElement {
+    }
+    var HTMLKfKeyCanvasElement: {
+        prototype: HTMLKfKeyCanvasElement;
+        new (): HTMLKfKeyCanvasElement;
+    };
+    interface HTMLKfKeyInspectorElement extends Components.KfKeyInspector, HTMLStencilElement {
+    }
+    var HTMLKfKeyInspectorElement: {
+        prototype: HTMLKfKeyInspectorElement;
+        new (): HTMLKfKeyInspectorElement;
+    };
+    interface HTMLKfKleRawPanelElement extends Components.KfKleRawPanel, HTMLStencilElement {
+    }
+    var HTMLKfKleRawPanelElement: {
+        prototype: HTMLKfKleRawPanelElement;
+        new (): HTMLKfKleRawPanelElement;
+    };
+    interface HTMLKfLayoutEditorElement extends Components.KfLayoutEditor, HTMLStencilElement {
+    }
+    var HTMLKfLayoutEditorElement: {
+        prototype: HTMLKfLayoutEditorElement;
+        new (): HTMLKfLayoutEditorElement;
+    };
     interface HTMLKfWorkshopPlaceholderElement extends Components.KfWorkshopPlaceholder, HTMLStencilElement {
     }
     var HTMLKfWorkshopPlaceholderElement: {
@@ -32,11 +65,23 @@ declare global {
     };
     interface HTMLElementTagNameMap {
         "kf-app": HTMLKfAppElement;
+        "kf-key-canvas": HTMLKfKeyCanvasElement;
+        "kf-key-inspector": HTMLKfKeyInspectorElement;
+        "kf-kle-raw-panel": HTMLKfKleRawPanelElement;
+        "kf-layout-editor": HTMLKfLayoutEditorElement;
         "kf-workshop-placeholder": HTMLKfWorkshopPlaceholderElement;
     }
 }
 declare namespace LocalJSX {
     interface KfApp {
+    }
+    interface KfKeyCanvas {
+    }
+    interface KfKeyInspector {
+    }
+    interface KfKleRawPanel {
+    }
+    interface KfLayoutEditor {
     }
     interface KfWorkshopPlaceholder {
         /**
@@ -51,6 +96,10 @@ declare namespace LocalJSX {
 
     interface IntrinsicElements {
         "kf-app": KfApp;
+        "kf-key-canvas": KfKeyCanvas;
+        "kf-key-inspector": KfKeyInspector;
+        "kf-kle-raw-panel": KfKleRawPanel;
+        "kf-layout-editor": KfLayoutEditor;
         "kf-workshop-placeholder": Omit<KfWorkshopPlaceholder, keyof KfWorkshopPlaceholderAttributes> & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes]?: KfWorkshopPlaceholder[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `attr:${K}`]?: KfWorkshopPlaceholderAttributes[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `prop:${K}`]?: KfWorkshopPlaceholder[K] };
     }
 }
@@ -59,6 +108,10 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "kf-app": LocalJSX.IntrinsicElements["kf-app"] & JSXBase.HTMLAttributes<HTMLKfAppElement>;
+            "kf-key-canvas": LocalJSX.IntrinsicElements["kf-key-canvas"] & JSXBase.HTMLAttributes<HTMLKfKeyCanvasElement>;
+            "kf-key-inspector": LocalJSX.IntrinsicElements["kf-key-inspector"] & JSXBase.HTMLAttributes<HTMLKfKeyInspectorElement>;
+            "kf-kle-raw-panel": LocalJSX.IntrinsicElements["kf-kle-raw-panel"] & JSXBase.HTMLAttributes<HTMLKfKleRawPanelElement>;
+            "kf-layout-editor": LocalJSX.IntrinsicElements["kf-layout-editor"] & JSXBase.HTMLAttributes<HTMLKfLayoutEditorElement>;
             "kf-workshop-placeholder": LocalJSX.IntrinsicElements["kf-workshop-placeholder"] & JSXBase.HTMLAttributes<HTMLKfWorkshopPlaceholderElement>;
         }
     }

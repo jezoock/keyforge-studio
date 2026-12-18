@@ -9,6 +9,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@keyforge/core-model": "workspace:*",
     "@keyforge/platform": "workspace:*",
     "@stencil/core": "^4.45.2",
     "@stencil/store": "^2.2.5",

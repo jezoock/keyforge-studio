@@ -1,5 +1,5 @@
 import { getPlatformBridge, type LocalToolsStatus, type PlatformRuntime } from '@keyforge/platform';
-import { createStore } from '@stencil/store';
+import { createReactiveStore } from './reactive-store';
 
 export type WorkshopId = 'projects' | 'layout' | 'features' | 'plates' | 'pcb' | 'case' | 'bom';
 
@@ -129,7 +129,7 @@ export interface AppState {
 function createInitialState(): AppState {
   const bridge = getPlatformBridge();
   return {
-    activeWorkshop: 'projects',
+    activeWorkshop: 'layout',
     theme: 'dark',
     projectName: 'Untitled Keyboard',
     runtime: bridge.runtime,
@@ -141,7 +141,7 @@ function createInitialState(): AppState {
   };
 }
 
-export const appStore = createStore<AppState>(createInitialState());
+export const appStore = createReactiveStore(createInitialState());
 
 export const state = appStore.state;
 

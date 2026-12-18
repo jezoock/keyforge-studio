@@ -212,6 +212,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@keyforge/core-model':
+        specifier: workspace:*
+        version: link:../../packages/core-model
       '@keyforge/platform':
         specifier: workspace:*
         version: link:../../packages/platform

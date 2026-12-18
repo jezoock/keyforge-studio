@@ -46,7 +46,7 @@ describe('app-store', () => {
   });
 
   it('initializes with default studio state', () => {
-    expect(state.activeWorkshop).toBe('projects');
+    expect(state.activeWorkshop).toBe('layout');
     expect(state.theme).toBe('dark');
     expect(state.projectName).toBe('Untitled Keyboard');
     expect(state.runtime).toBe('web');

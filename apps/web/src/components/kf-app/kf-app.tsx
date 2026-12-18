@@ -7,6 +7,7 @@ import {
   WORKSHOPS,
   type WorkshopId,
 } from '../../global/app-store';
+import { projectState, setProjectName } from '../../global/project-store';
 
 @Component({
   tag: 'kf-app',
@@ -26,6 +27,17 @@ export class KfApp {
 
   private handleThemeToggle = (): void => {
     toggleTheme();
+  };
+
+  private handleProjectNameChange = (event: Event): void => {
+    const input = event.target as HTMLInputElement;
+    setProjectName(input.value);
+  };
+
+  private handleProjectNameKeyDown = (event: KeyboardEvent): void => {
+    if (event.key === 'Enter') {
+      (event.target as HTMLInputElement).blur();
+    }
   };
 
   private renderWorkshopNav(prefix: string) {
@@ -63,9 +75,15 @@ export class KfApp {
   render() {
     const activeWorkshop = getWorkshopDefinition(state.activeWorkshop);
     const isTauriRuntime = state.runtime === 'tauri';
+    const isLayoutEditor = state.activeWorkshop === 'layout';
 
     return (
-      <Host class="kf-app">
+      <Host
+        class={{
+          'kf-app': true,
+          '--fullbleed-mode': isLayoutEditor,
+        }}
+      >
         <header class="kf-app__header">
           <ds-title-bar mods="kf-topbar">
             <div slot="before" class="kf-topbar__brand">
@@ -89,7 +107,14 @@ export class KfApp {
 
             <div class="kf-topbar__project">
               <span class="kf-project-label">Project</span>
-              <strong class="kf-project-name">{state.projectName}</strong>
+              <input
+                type="text"
+                class="kf-project-name-input"
+                aria-label="Project name"
+                value={projectState.project.name}
+                onChange={this.handleProjectNameChange}
+                onKeyDown={this.handleProjectNameKeyDown}
+              />
               <span class="kf-project-divider" aria-hidden="true">
                 /
               </span>
@@ -147,18 +172,28 @@ export class KfApp {
             {this.renderWorkshopNav('rail')}
           </aside>
 
-          <main class="kf-app__main" id="main-content">
-            <ds-block section label={activeWorkshop.label} mods="full-width,kf-workshop-block">
-              <div slot="header" class="kf-workshop-header">
-                <ds-heading level={1} mods="kf-workshop-heading">
-                  <h1>{activeWorkshop.label}</h1>
-                  <p slot="sub-title">{activeWorkshop.milestone}</p>
-                  <p slot="description">{activeWorkshop.summary}</p>
-                </ds-heading>
-              </div>
+          <main
+            class={{
+              'kf-app__main': true,
+              '--fullbleed': isLayoutEditor,
+            }}
+            id="main-content"
+          >
+            {isLayoutEditor ? (
+              <kf-layout-editor />
+            ) : (
+              <ds-block section label={activeWorkshop.label} mods="full-width,kf-workshop-block">
+                <div slot="header" class="kf-workshop-header">
+                  <ds-heading level={1} mods="kf-workshop-heading">
+                    <h1>{activeWorkshop.label}</h1>
+                    <p slot="sub-title">{activeWorkshop.milestone}</p>
+                    <p slot="description">{activeWorkshop.summary}</p>
+                  </ds-heading>
+                </div>
 
-              <kf-workshop-placeholder workshopId={state.activeWorkshop} />
-            </ds-block>
+                <kf-workshop-placeholder workshopId={state.activeWorkshop} />
+              </ds-block>
+            )}
           </main>
         </div>
       </Host>

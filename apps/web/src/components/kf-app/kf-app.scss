@@ -4,6 +4,19 @@
   min-height: 100vh;
   background-color: var(--kf-bg-canvas);
   color: var(--kf-text-primary);
+
+  &.--fullbleed-mode {
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 1024px) {
+  .kf-app.--fullbleed-mode {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
 }
 
 .kf-app__header {
@@ -63,12 +76,34 @@
   letter-spacing: 0.05em;
 }
 
-.kf-project-name {
+.kf-project-name-input {
   color: var(--kf-text-primary);
   font-weight: 600;
-  overflow: hidden;
+  font-size: 0.875rem;
+  font-family: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  padding: 0.15rem 0.4rem;
+  min-width: 220px;
+  width: 250px;
+  max-width: 340px;
   text-overflow: ellipsis;
-  white-space: nowrap;
+  transition:
+    background-color 0.12s ease,
+    border-color 0.12s ease;
+
+  &:hover {
+    background-color: var(--kf-bg-elevated);
+    border-color: var(--kf-border);
+  }
+
+  &:focus {
+    outline: none;
+    background-color: var(--kf-bg-elevated);
+    border-color: var(--kf-accent);
+    box-shadow: 0 0 0 2px var(--kf-accent-soft);
+  }
 }
 
 .kf-project-divider {
@@ -213,7 +248,15 @@
 .kf-app__main {
   flex: 1 1 auto;
   min-width: 0;
+  min-height: 0;
   padding: 1.5rem;
+
+  &.--fullbleed {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+  }
 }
 
 @media (max-width: 640px) {
