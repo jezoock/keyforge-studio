@@ -26,6 +26,16 @@ interface WorkerScopeLike {
 }
 
 /**
+ * StencilJS v4 Web Worker entrypoint for running the deterministic PCB autorouter off-thread.
+ */
+export async function runPcbAutorouterWorker(
+  design: PcbDesign,
+  options?: Omit<RoutingOptions, 'onProgress'>,
+): Promise<RoutingResult> {
+  return routePcbDesign(design, options);
+}
+
+/**
  * Handles an incoming autorouter worker request and posts progress/done/error events back.
  */
 export function handlePcbRouterWorkerMessage(
@@ -59,6 +69,10 @@ if (
 ) {
   const post = workerScope.postMessage.bind(workerScope);
   workerScope.addEventListener('message', (event) => {
-    handlePcbRouterWorkerMessage(event.data, post);
+    const data = event.data as unknown;
+    if (!data || typeof data !== 'object' || Array.isArray(data) || !('type' in data)) {
+      return;
+    }
+    handlePcbRouterWorkerMessage(data as PcbRouterWorkerRequest, post);
   });
 }

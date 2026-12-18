@@ -272,7 +272,13 @@ export function toPlainProjectForPlates(project: KeyboardProject): KeyboardProje
       },
     },
     plate: { ...project.plate },
-    pcb: { ...project.pcb },
+    pcb: {
+      ...project.pcb,
+      routingRules: { ...project.pcb.routingRules },
+      placementOverrides: Object.fromEntries(
+        Object.entries(project.pcb.placementOverrides ?? {}).map(([ref, ov]) => [ref, { ...ov }]),
+      ),
+    },
     case: { ...project.case },
   };
 }
