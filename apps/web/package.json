@@ -1,0 +1,22 @@
+{
+  "name": "@keyforge/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "stencil build --dev --watch --serve",
+    "build": "stencil build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@keyforge/platform": "workspace:*",
+    "@stencil/core": "^4.45.2",
+    "@stencil/store": "^2.2.5",
+    "dot-stash": "https://github.com/jezoock/dot-stash/releases/download/v0.4.0/dot-stash-0.4.0.tgz"
+  },
+  "devDependencies": {
+    "@stencil/sass": "^3.3.3",
+    "sass": "^1.107.1",
+    "typescript": "~5.8.3"
+  }
+}
