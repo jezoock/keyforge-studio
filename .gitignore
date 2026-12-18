@@ -1,0 +1,11 @@
+node_modules/
+dist/
+www/
+.stencil/
+loader/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+coverage/
+*.log
+*.tsbuildinfo
+.DS_Store

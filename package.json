@@ -1,0 +1,27 @@
+{
+  "name": "keyforge-studio",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @keyforge/web dev",
+    "dev:desktop": "pnpm --filter @keyforge/desktop dev",
+    "build": "pnpm --filter @keyforge/platform build && pnpm --filter @keyforge/web build",
+    "build:web": "pnpm --filter @keyforge/platform build && pnpm --filter @keyforge/web build",
+    "build:desktop": "pnpm --filter @keyforge/desktop build",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "vitest run",
+    "test:rust": "cargo test --manifest-path apps/desktop/src-tauri/Cargo.toml"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.15.0",
+    "jsdom": "^26.1.0",
+    "typescript": "~5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
