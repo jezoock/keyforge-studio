@@ -24,6 +24,10 @@ export const config: Config = {
           src: '../node_modules/dot-stash/dist/css/LICENSE-icons.txt',
           dest: 'assets/css/LICENSE-icons.txt',
         },
+        {
+          src: '../../../packages/case-engine/node_modules/replicad-opencascadejs/dist/replicad_single.wasm',
+          dest: 'assets/wasm/replicad_single.wasm',
+        },
       ],
     },
   ],
