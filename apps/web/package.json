@@ -9,6 +9,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@keyforge/case-engine": "workspace:*",
     "@keyforge/core-model": "workspace:*",
     "@keyforge/pcb-engine": "workspace:*",
     "@keyforge/plate-engine": "workspace:*",
