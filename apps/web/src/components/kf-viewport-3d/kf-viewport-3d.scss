@@ -1,0 +1,54 @@
+.kf-viewport-3d {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  overflow: hidden;
+  background-color: var(--kf-bg-canvas);
+}
+
+.kf-viewport-3d__canvas-host {
+  position: relative;
+  width: 100%;
+  height: 100%;
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+    cursor: grab;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+}
+
+.kf-viewport-3d__fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  width: 100%;
+  height: 100%;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  text-align: center;
+  color: var(--kf-text-secondary);
+  background-color: var(--kf-bg-canvas);
+
+  strong {
+    font-size: 0.88rem;
+    color: var(--kf-text-primary);
+  }
+
+  p {
+    margin: 0;
+    max-width: 360px;
+    font-size: 0.76rem;
+    line-height: 1.4;
+  }
+}

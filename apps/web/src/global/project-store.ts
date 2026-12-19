@@ -1,4 +1,6 @@
 import {
+  type CaseConfig,
+  CaseConfigSchema,
   createProjectFromPreset,
   type HardwareConfig,
   type KeyboardProject,
@@ -644,6 +646,51 @@ export function clearPcbPlacementOverrides(): void {
 export function resetPcbConfig(): void {
   const nextPcb = PcbConfigSchema.parse({});
   commitPcbConfig(nextPcb);
+}
+
+function commitCaseConfig(nextCase: CaseConfig): void {
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    case: nextCase,
+  };
+  projectState.activePresetId = 'custom';
+}
+
+export function updateCaseConfig(patch: Partial<CaseConfig>): void {
+  const current: CaseConfig = { ...projectState.project.case };
+  const nextCase: CaseConfig = {
+    ...current,
+    ...patch,
+    typingAngleDeg: clampFiniteRange(patch.typingAngleDeg, current.typingAngleDeg, 0, 15),
+    frontHeightMm: clampFiniteRange(patch.frontHeightMm, current.frontHeightMm, 8, 45),
+    wallThicknessMm: clampFiniteRange(patch.wallThicknessMm, current.wallThicknessMm, 1.5, 12),
+    bezelWidthMm: clampFiniteRange(patch.bezelWidthMm, current.bezelWidthMm, 0, 25),
+    bottomThicknessMm: clampFiniteRange(
+      patch.bottomThicknessMm,
+      current.bottomThicknessMm,
+      1.5,
+      12,
+    ),
+    internalClearanceMm: clampFiniteRange(
+      patch.internalClearanceMm,
+      current.internalClearanceMm,
+      2,
+      40,
+    ),
+    cornerRadiusMm: clampFiniteRange(patch.cornerRadiusMm, current.cornerRadiusMm, 0, 15),
+    wristRestDepthMm: clampFiniteRange(patch.wristRestDepthMm, current.wristRestDepthMm, 40, 120),
+    colorHex:
+      typeof patch.colorHex === 'string' && /^#[0-9a-fA-F]{6}$/.test(patch.colorHex.trim())
+        ? patch.colorHex.trim().toLowerCase()
+        : current.colorHex,
+  };
+  commitCaseConfig(nextCase);
+}
+
+export function resetCaseConfig(): void {
+  const nextCase = CaseConfigSchema.parse({});
+  commitCaseConfig(nextCase);
 }
 
 function buildSolvedUpdate(

@@ -90,7 +90,7 @@ export const WORKSHOPS: readonly WorkshopDefinition[] = [
     id: 'case',
     label: '3D CAD Case Studio',
     shortLabel: 'Case',
-    milestone: 'PR #07 — Parametric Enclosure & STEP/STL Export',
+    milestone: 'PR #11 — 3D CAD Case Studio, Exploded View, Section Cut & STEP/STL/3MF Export',
     icon: 'docs',
     summary:
       'Sculpt typing angles, bezels, gasket channels, wrist rests, and cyberdeck bays with live 3D viewport inspection.',
