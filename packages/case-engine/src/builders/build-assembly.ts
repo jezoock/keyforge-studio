@@ -21,6 +21,12 @@ export async function buildCaseAssembly(
     ...(options.wasmBinary ? { wasmBinary: options.wasmBinary } : {}),
   });
 
+  // Yield one macrotask turn so worker I/O/IPC (e.g. Vitest RPC ACKs and browser worker messages)
+  // is serviced cleanly between consecutive synchronous OpenCASCADE WASM builds.
+  await new Promise<void>((resolve) => {
+    setTimeout(resolve, 0);
+  });
+
   const disposer = new CadDisposer();
   try {
     const plan = buildCasePlan(project);
