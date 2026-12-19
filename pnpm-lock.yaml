@@ -256,6 +256,22 @@ importers:
         specifier: ~5.8.3
         version: 5.8.3
 
+  packages/bom-engine:
+    dependencies:
+      '@keyforge/core-model':
+        specifier: workspace:*
+        version: link:../core-model
+      '@keyforge/pcb-engine':
+        specifier: workspace:*
+        version: link:../pcb-engine
+      '@keyforge/plate-engine':
+        specifier: workspace:*
+        version: link:../plate-engine
+    devDependencies:
+      typescript:
+        specifier: ~5.8.3
+        version: 5.8.3
+
   packages/case-engine:
     dependencies:
       '@keyforge/core-model':
