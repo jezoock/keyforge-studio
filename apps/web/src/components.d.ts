@@ -5,10 +5,18 @@
  * It contains typing information for all components that exist in this project.
  */
 import { HTMLStencilElement, JSXBase } from "@stencil/core/internal";
+import { CaseModelResult } from "@keyforge/case-engine";
+import { KeyboardProject } from "@keyforge/core-model";
+import { CameraPresetId, PrintBedSizeMm, SectionCutAxis } from "./components/kf-viewport-3d/viewport-3d-helpers";
 import { WorkshopId } from "./global/app-store";
+export { CaseModelResult } from "@keyforge/case-engine";
+export { KeyboardProject } from "@keyforge/core-model";
+export { CameraPresetId, PrintBedSizeMm, SectionCutAxis } from "./components/kf-viewport-3d/viewport-3d-helpers";
 export { WorkshopId } from "./global/app-store";
 export namespace Components {
     interface KfApp {
+    }
+    interface KfCaseStudio {
     }
     interface KfFeaturesPanel {
     }
@@ -25,6 +33,83 @@ export namespace Components {
     }
     interface KfPlateStudio {
     }
+    interface KfViewport3d {
+        /**
+          * @default 220
+         */
+        "bedSizeMm": PrintBedSizeMm;
+        /**
+          * @default null
+         */
+        "caseModel": CaseModelResult | null;
+        /**
+          * @default 0
+         */
+        "explodeFactor": number;
+        "fitCameraToModel": () => Promise<void>;
+        /**
+          * @default []
+         */
+        "hiddenPartIds": readonly string[];
+        "project"?: KeyboardProject;
+        /**
+          * @default 'off'
+         */
+        "sectionAxis": SectionCutAxis;
+        /**
+          * @default false
+         */
+        "sectionFlip": boolean;
+        /**
+          * @default 0
+         */
+        "sectionOffsetPct": number;
+        /**
+          * @default null
+         */
+        "selectedPartId": string | null;
+        "setCameraView": (preset: CameraPresetId) => Promise<void>;
+        /**
+          * @default true
+         */
+        "showBattery": boolean;
+        /**
+          * @default true
+         */
+        "showEdges": boolean;
+        /**
+          * @default true
+         */
+        "showKeycaps": boolean;
+        /**
+          * @default true
+         */
+        "showPcb": boolean;
+        /**
+          * @default true
+         */
+        "showPlateAndFoam": boolean;
+        /**
+          * @default true
+         */
+        "showPointers": boolean;
+        /**
+          * @default true
+         */
+        "showPrintBed": boolean;
+        /**
+          * @default true
+         */
+        "showSbc": boolean;
+        /**
+          * @default true
+         */
+        "showSectionPlane": boolean;
+        /**
+          * @default 'dark'
+         */
+        "theme": 'dark' | 'light';
+    }
     interface KfWorkshopPlaceholder {
         /**
           * @default 'projects'
@@ -32,12 +117,22 @@ export namespace Components {
         "workshopId": WorkshopId;
     }
 }
+export interface KfViewport3dCustomEvent<T> extends CustomEvent<T> {
+    detail: T;
+    target: HTMLKfViewport3dElement;
+}
 declare global {
     interface HTMLKfAppElement extends Components.KfApp, HTMLStencilElement {
     }
     var HTMLKfAppElement: {
         prototype: HTMLKfAppElement;
         new (): HTMLKfAppElement;
+    };
+    interface HTMLKfCaseStudioElement extends Components.KfCaseStudio, HTMLStencilElement {
+    }
+    var HTMLKfCaseStudioElement: {
+        prototype: HTMLKfCaseStudioElement;
+        new (): HTMLKfCaseStudioElement;
     };
     interface HTMLKfFeaturesPanelElement extends Components.KfFeaturesPanel, HTMLStencilElement {
     }
@@ -81,6 +176,24 @@ declare global {
         prototype: HTMLKfPlateStudioElement;
         new (): HTMLKfPlateStudioElement;
     };
+    interface HTMLKfViewport3dElementEventMap {
+        "partSelect": string | null;
+        "partHover": string | null;
+    }
+    interface HTMLKfViewport3dElement extends Components.KfViewport3d, HTMLStencilElement {
+        addEventListener<K extends keyof HTMLKfViewport3dElementEventMap>(type: K, listener: (this: HTMLKfViewport3dElement, ev: KfViewport3dCustomEvent<HTMLKfViewport3dElementEventMap[K]>) => any, options?: boolean | AddEventListenerOptions): void;
+        addEventListener<K extends keyof DocumentEventMap>(type: K, listener: (this: Document, ev: DocumentEventMap[K]) => any, options?: boolean | AddEventListenerOptions): void;
+        addEventListener<K extends keyof HTMLElementEventMap>(type: K, listener: (this: HTMLElement, ev: HTMLElementEventMap[K]) => any, options?: boolean | AddEventListenerOptions): void;
+        addEventListener(type: string, listener: EventListenerOrEventListenerObject, options?: boolean | AddEventListenerOptions): void;
+        removeEventListener<K extends keyof HTMLKfViewport3dElementEventMap>(type: K, listener: (this: HTMLKfViewport3dElement, ev: KfViewport3dCustomEvent<HTMLKfViewport3dElementEventMap[K]>) => any, options?: boolean | EventListenerOptions): void;
+        removeEventListener<K extends keyof DocumentEventMap>(type: K, listener: (this: Document, ev: DocumentEventMap[K]) => any, options?: boolean | EventListenerOptions): void;
+        removeEventListener<K extends keyof HTMLElementEventMap>(type: K, listener: (this: HTMLElement, ev: HTMLElementEventMap[K]) => any, options?: boolean | EventListenerOptions): void;
+        removeEventListener(type: string, listener: EventListenerOrEventListenerObject, options?: boolean | EventListenerOptions): void;
+    }
+    var HTMLKfViewport3dElement: {
+        prototype: HTMLKfViewport3dElement;
+        new (): HTMLKfViewport3dElement;
+    };
     interface HTMLKfWorkshopPlaceholderElement extends Components.KfWorkshopPlaceholder, HTMLStencilElement {
     }
     var HTMLKfWorkshopPlaceholderElement: {
@@ -89,6 +202,7 @@ declare global {
     };
     interface HTMLElementTagNameMap {
         "kf-app": HTMLKfAppElement;
+        "kf-case-studio": HTMLKfCaseStudioElement;
         "kf-features-panel": HTMLKfFeaturesPanelElement;
         "kf-key-canvas": HTMLKfKeyCanvasElement;
         "kf-key-inspector": HTMLKfKeyInspectorElement;
@@ -96,11 +210,14 @@ declare global {
         "kf-layout-editor": HTMLKfLayoutEditorElement;
         "kf-pcb-studio": HTMLKfPcbStudioElement;
         "kf-plate-studio": HTMLKfPlateStudioElement;
+        "kf-viewport-3d": HTMLKfViewport3dElement;
         "kf-workshop-placeholder": HTMLKfWorkshopPlaceholderElement;
     }
 }
 declare namespace LocalJSX {
     interface KfApp {
+    }
+    interface KfCaseStudio {
     }
     interface KfFeaturesPanel {
     }
@@ -116,6 +233,83 @@ declare namespace LocalJSX {
     }
     interface KfPlateStudio {
     }
+    interface KfViewport3d {
+        /**
+          * @default 220
+         */
+        "bedSizeMm"?: PrintBedSizeMm;
+        /**
+          * @default null
+         */
+        "caseModel"?: CaseModelResult | null;
+        /**
+          * @default 0
+         */
+        "explodeFactor"?: number;
+        /**
+          * @default []
+         */
+        "hiddenPartIds"?: readonly string[];
+        "onPartHover"?: (event: KfViewport3dCustomEvent<string | null>) => void;
+        "onPartSelect"?: (event: KfViewport3dCustomEvent<string | null>) => void;
+        "project"?: KeyboardProject;
+        /**
+          * @default 'off'
+         */
+        "sectionAxis"?: SectionCutAxis;
+        /**
+          * @default false
+         */
+        "sectionFlip"?: boolean;
+        /**
+          * @default 0
+         */
+        "sectionOffsetPct"?: number;
+        /**
+          * @default null
+         */
+        "selectedPartId"?: string | null;
+        /**
+          * @default true
+         */
+        "showBattery"?: boolean;
+        /**
+          * @default true
+         */
+        "showEdges"?: boolean;
+        /**
+          * @default true
+         */
+        "showKeycaps"?: boolean;
+        /**
+          * @default true
+         */
+        "showPcb"?: boolean;
+        /**
+          * @default true
+         */
+        "showPlateAndFoam"?: boolean;
+        /**
+          * @default true
+         */
+        "showPointers"?: boolean;
+        /**
+          * @default true
+         */
+        "showPrintBed"?: boolean;
+        /**
+          * @default true
+         */
+        "showSbc"?: boolean;
+        /**
+          * @default true
+         */
+        "showSectionPlane"?: boolean;
+        /**
+          * @default 'dark'
+         */
+        "theme"?: 'dark' | 'light';
+    }
     interface KfWorkshopPlaceholder {
         /**
           * @default 'projects'
@@ -123,12 +317,31 @@ declare namespace LocalJSX {
         "workshopId"?: WorkshopId;
     }
 
+    interface KfViewport3dAttributes {
+        "theme": 'dark' | 'light';
+        "explodeFactor": number;
+        "sectionAxis": SectionCutAxis;
+        "sectionOffsetPct": number;
+        "sectionFlip": boolean;
+        "showSectionPlane": boolean;
+        "showEdges": boolean;
+        "showKeycaps": boolean;
+        "showPlateAndFoam": boolean;
+        "showPcb": boolean;
+        "showBattery": boolean;
+        "showSbc": boolean;
+        "showPointers": boolean;
+        "showPrintBed": boolean;
+        "bedSizeMm": PrintBedSizeMm;
+        "selectedPartId": string | null;
+    }
     interface KfWorkshopPlaceholderAttributes {
         "workshopId": WorkshopId;
     }
 
     interface IntrinsicElements {
         "kf-app": KfApp;
+        "kf-case-studio": KfCaseStudio;
         "kf-features-panel": KfFeaturesPanel;
         "kf-key-canvas": KfKeyCanvas;
         "kf-key-inspector": KfKeyInspector;
@@ -136,6 +349,7 @@ declare namespace LocalJSX {
         "kf-layout-editor": KfLayoutEditor;
         "kf-pcb-studio": KfPcbStudio;
         "kf-plate-studio": KfPlateStudio;
+        "kf-viewport-3d": Omit<KfViewport3d, keyof KfViewport3dAttributes> & { [K in keyof KfViewport3d & keyof KfViewport3dAttributes]?: KfViewport3d[K] } & { [K in keyof KfViewport3d & keyof KfViewport3dAttributes as `attr:${K}`]?: KfViewport3dAttributes[K] } & { [K in keyof KfViewport3d & keyof KfViewport3dAttributes as `prop:${K}`]?: KfViewport3d[K] };
         "kf-workshop-placeholder": Omit<KfWorkshopPlaceholder, keyof KfWorkshopPlaceholderAttributes> & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes]?: KfWorkshopPlaceholder[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `attr:${K}`]?: KfWorkshopPlaceholderAttributes[K] } & { [K in keyof KfWorkshopPlaceholder & keyof KfWorkshopPlaceholderAttributes as `prop:${K}`]?: KfWorkshopPlaceholder[K] };
     }
 }
@@ -144,6 +358,7 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "kf-app": LocalJSX.IntrinsicElements["kf-app"] & JSXBase.HTMLAttributes<HTMLKfAppElement>;
+            "kf-case-studio": LocalJSX.IntrinsicElements["kf-case-studio"] & JSXBase.HTMLAttributes<HTMLKfCaseStudioElement>;
             "kf-features-panel": LocalJSX.IntrinsicElements["kf-features-panel"] & JSXBase.HTMLAttributes<HTMLKfFeaturesPanelElement>;
             "kf-key-canvas": LocalJSX.IntrinsicElements["kf-key-canvas"] & JSXBase.HTMLAttributes<HTMLKfKeyCanvasElement>;
             "kf-key-inspector": LocalJSX.IntrinsicElements["kf-key-inspector"] & JSXBase.HTMLAttributes<HTMLKfKeyInspectorElement>;
@@ -151,6 +366,7 @@ declare module "@stencil/core" {
             "kf-layout-editor": LocalJSX.IntrinsicElements["kf-layout-editor"] & JSXBase.HTMLAttributes<HTMLKfLayoutEditorElement>;
             "kf-pcb-studio": LocalJSX.IntrinsicElements["kf-pcb-studio"] & JSXBase.HTMLAttributes<HTMLKfPcbStudioElement>;
             "kf-plate-studio": LocalJSX.IntrinsicElements["kf-plate-studio"] & JSXBase.HTMLAttributes<HTMLKfPlateStudioElement>;
+            "kf-viewport-3d": LocalJSX.IntrinsicElements["kf-viewport-3d"] & JSXBase.HTMLAttributes<HTMLKfViewport3dElement>;
             "kf-workshop-placeholder": LocalJSX.IntrinsicElements["kf-workshop-placeholder"] & JSXBase.HTMLAttributes<HTMLKfWorkshopPlaceholderElement>;
         }
     }

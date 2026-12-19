@@ -5,6 +5,8 @@ type OpenCascadeInstance = Parameters<typeof setOC>[0];
 export interface CaseKernelInitOptions {
   /** URL for fetching replicad_single.wasm in browser / Web Worker environments. */
   wasmUrl?: string;
+  /** URL for dynamically importing replicad_single.js in browser / Web Worker environments. */
+  jsUrl?: string;
   /** Pre-loaded WASM binary bytes (useful in tests, offline desktop bundles, or custom loaders). */
   wasmBinary?: Uint8Array | ArrayBuffer;
 }
@@ -15,6 +17,7 @@ type InitOpenCascadeFn = (options?: {
 }) => Promise<OpenCascadeInstance>;
 
 const DEFAULT_BROWSER_WASM_URL = '/assets/wasm/replicad_single.wasm';
+const DEFAULT_BROWSER_JS_URL = '/assets/wasm/replicad_single.js';
 
 let kernelReady = false;
 let initPromise: Promise<void> | null = null;
@@ -30,6 +33,45 @@ function isNodeRuntime(): boolean {
 async function importDynamicModule(specifier: string): Promise<Record<string, unknown>> {
   // Using a runtime variable prevents browser bundlers (Rollup/Stencil) from trying to bundle Node builtins.
   return (await import(specifier)) as Record<string, unknown>;
+}
+
+function resolveAbsoluteBrowserUrl(urlOrPath: string): string {
+  if (/^(https?:|blob:|data:|file:)/i.test(urlOrPath)) {
+    return urlOrPath;
+  }
+  const loc = (globalThis as { location?: { origin?: string; href?: string } }).location;
+  let origin = loc?.origin && loc.origin !== 'null' ? loc.origin : '';
+  if (!origin && loc?.href?.startsWith('blob:')) {
+    try {
+      const inner = new URL(loc.href.slice(5));
+      if (inner.origin && inner.origin !== 'null') {
+        origin = inner.origin;
+      }
+    } catch {
+      // Ignore malformed blob href.
+    }
+  }
+  if (urlOrPath.startsWith('/') && origin) {
+    return `${origin}${urlOrPath}`;
+  }
+  if (loc?.href && !loc.href.startsWith('blob:')) {
+    try {
+      return new URL(urlOrPath, loc.href).href;
+    } catch {
+      return urlOrPath;
+    }
+  }
+  return urlOrPath;
+}
+
+function resolveBrowserJsUrl(options: CaseKernelInitOptions): string {
+  if (options.jsUrl) {
+    return resolveAbsoluteBrowserUrl(options.jsUrl);
+  }
+  if (options.wasmUrl && /\.wasm(\?.*)?$/i.test(options.wasmUrl)) {
+    return resolveAbsoluteBrowserUrl(options.wasmUrl.replace(/\.wasm(\?.*)?$/i, '.js$1'));
+  }
+  return resolveAbsoluteBrowserUrl(DEFAULT_BROWSER_JS_URL);
 }
 
 async function resolveNodeWasmBinary(): Promise<Uint8Array> {
@@ -62,8 +104,10 @@ async function resolveNodeWasmBinary(): Promise<Uint8Array> {
   return new Uint8Array(buf.buffer, buf.byteOffset, buf.byteLength);
 }
 
-async function loadInitOpenCascade(): Promise<InitOpenCascadeFn> {
-  const mod = (await import('replicad-opencascadejs')) as unknown as {
+async function loadInitOpenCascade(options: CaseKernelInitOptions): Promise<InitOpenCascadeFn> {
+  const useNodePackage = isNodeRuntime() && !options.jsUrl;
+  const specifier = useNodePackage ? 'replicad-opencascadejs' : resolveBrowserJsUrl(options);
+  const mod = (await importDynamicModule(specifier)) as unknown as {
     default?: InitOpenCascadeFn;
   };
   if (typeof mod.default === 'function') {
@@ -72,11 +116,13 @@ async function loadInitOpenCascade(): Promise<InitOpenCascadeFn> {
   if (typeof mod === 'function') {
     return mod as unknown as InitOpenCascadeFn;
   }
-  throw new Error('Failed to resolve replicad-opencascadejs default initializer function.');
+  throw new Error(
+    `Failed to resolve replicad-opencascadejs default initializer from "${specifier}".`,
+  );
 }
 
 async function bootstrapKernel(options: CaseKernelInitOptions): Promise<void> {
-  const initOC = await loadInitOpenCascade();
+  const initOC = await loadInitOpenCascade(options);
 
   let oc: OpenCascadeInstance;
   if (options.wasmBinary) {
@@ -89,7 +135,7 @@ async function bootstrapKernel(options: CaseKernelInitOptions): Promise<void> {
     const wasmBinary = await resolveNodeWasmBinary();
     oc = await initOC({ wasmBinary });
   } else {
-    const targetUrl = options.wasmUrl ?? DEFAULT_BROWSER_WASM_URL;
+    const targetUrl = resolveAbsoluteBrowserUrl(options.wasmUrl ?? DEFAULT_BROWSER_WASM_URL);
     if (typeof fetch === 'function') {
       const response = await fetch(targetUrl);
       if (!response.ok) {

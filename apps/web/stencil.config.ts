@@ -28,6 +28,10 @@ export const config: Config = {
           src: '../../../packages/case-engine/node_modules/replicad-opencascadejs/dist/replicad_single.wasm',
           dest: 'assets/wasm/replicad_single.wasm',
         },
+        {
+          src: '../../../packages/case-engine/node_modules/replicad-opencascadejs/dist/replicad_single.js',
+          dest: 'assets/wasm/replicad_single.js',
+        },
       ],
     },
   ],
