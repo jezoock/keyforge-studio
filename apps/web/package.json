@@ -9,11 +9,13 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@keyforge/bom-engine": "workspace:*",
     "@keyforge/case-engine": "workspace:*",
     "@keyforge/core-model": "workspace:*",
     "@keyforge/pcb-engine": "workspace:*",
     "@keyforge/plate-engine": "workspace:*",
     "@keyforge/platform": "workspace:*",
+    "@keyforge/pricing-engine": "workspace:*",
     "@stencil/core": "^4.45.2",
     "@stencil/store": "^2.2.5",
     "dot-stash": "https://github.com/jezoock/dot-stash/releases/download/v0.4.0/dot-stash-0.4.0.tgz",

@@ -367,6 +367,66 @@ describe('@keyforge/platform', () => {
         sesPath: '/tmp/a.ses',
       });
     });
+
+    it('invokes pricing_http_request and converts response to Fetch Response', async () => {
+      const deps = createMockDeps();
+      deps.invoke.mockResolvedValue({
+        status: 200,
+        headers: { 'content-type': 'application/json' },
+        body: '{"ok":true}',
+      });
+      const adapter = createTauriPlatformAdapter(deps);
+
+      const res = await adapter.pricingHttpFetch?.('https://wmsc.lcsc.com/ftps/wm/product/detail', {
+        method: 'GET',
+        headers: { Accept: 'application/json' },
+      });
+
+      expect(res).toBeDefined();
+      expect(res?.status).toBe(200);
+      await expect(res?.json()).resolves.toEqual({ ok: true });
+      expect(deps.invoke).toHaveBeenCalledWith('pricing_http_request', {
+        request: {
+          url: 'https://wmsc.lcsc.com/ftps/wm/product/detail',
+          method: 'GET',
+          headers: { Accept: 'application/json' },
+        },
+      });
+    });
+
+    it('uses OS keyring commands by default and falls back cleanly when keyring throws', async () => {
+      const invoke = vi.fn(async (cmd: string, args?: Record<string, unknown>) => {
+        if (cmd === 'keyring_get_secret' && args?.key === 'pricing:mouser_api_key') {
+          return 'os-key-value';
+        }
+        if (cmd === 'keyring_set_secret' || cmd === 'keyring_delete_secret') {
+          return undefined;
+        }
+        return null;
+      });
+      const adapter = createTauriPlatformAdapter({ invoke });
+
+      await adapter.secretStore.set('pricing:mouser_api_key', 'os-key-value');
+      expect(invoke).toHaveBeenCalledWith('keyring_set_secret', {
+        key: 'pricing:mouser_api_key',
+        value: 'os-key-value',
+      });
+      await expect(adapter.secretStore.get('pricing:mouser_api_key')).resolves.toBe('os-key-value');
+      await adapter.secretStore.remove('pricing:mouser_api_key');
+      expect(invoke).toHaveBeenCalledWith('keyring_delete_secret', {
+        key: 'pricing:mouser_api_key',
+      });
+
+      // Fallback when headless OS keyring throws.
+      const failingInvoke = vi.fn().mockRejectedValue(new Error('Keyring daemon unavailable'));
+      const fallbackAdapter = createTauriPlatformAdapter({ invoke: failingInvoke });
+      await fallbackAdapter.secretStore.set('pricing:tme_token', 'fallback-tok');
+      await expect(fallbackAdapter.secretStore.get('pricing:tme_token')).resolves.toBe(
+        'fallback-tok',
+      );
+      await fallbackAdapter.secretStore.remove('pricing:tme_token');
+      await expect(fallbackAdapter.secretStore.get('pricing:tme_token')).resolves.toBeNull();
+    });
   });
 
   describe('getPlatformBridge()', () => {

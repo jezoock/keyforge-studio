@@ -50,6 +50,7 @@ export interface PlatformBridge {
   pickTextFile(options?: PickTextFileOptions): Promise<PickedTextFile | null>;
   readonly secretStore: SecretStore;
   httpFetch(url: string, init?: RequestInit): Promise<Response>;
+  pricingHttpFetch?(url: string, init?: RequestInit): Promise<Response>;
   detectLocalTools(): Promise<LocalToolsStatus>;
   runLocalKicadErc?(schematicPath: string, outputJsonPath: string): Promise<LocalToolExecResult>;
   runLocalKicadDrc?(pcbPath: string, outputJsonPath: string): Promise<LocalToolExecResult>;

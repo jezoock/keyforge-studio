@@ -1,0 +1,5216 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T11:48:19.198Z",
+  "eurToUsdRate": 1.08,
+  "quotes": {
+    "bat:18650-holder": {
+      "gotronic": {
+        "partKey": "bat:18650-holder",
+        "supplierId": "gotronic",
+        "sku": "GT-18650-HOLDER",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.5,
+        "unitPriceUsd": 2.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.5,
+            "unitPriceUsd": 2.7
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-support-pour-1-accu-18650-29112.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "bat:18650-holder",
+        "supplierId": "mouser",
+        "sku": "534-1042P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.1,
+        "unitPriceUsd": 3.35,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.1,
+            "unitPriceUsd": 3.35
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Keystone-Electronics/1042P",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "bat:custom-cell": {
+      "gotronic": {
+        "partKey": "bat:custom-cell",
+        "supplierId": "gotronic",
+        "sku": "GT-CUSTOM-LIPO",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 12,
+        "unitPriceUsd": 12.96,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 12,
+            "unitPriceUsd": 12.96
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/cat-accus-li-po-1340.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "bat:liion-18650-3500": {
+      "gotronic": {
+        "partKey": "bat:liion-18650-3500",
+        "supplierId": "gotronic",
+        "sku": "GT-18650-3500",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 8.9,
+        "unitPriceUsd": 9.61,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 8.9,
+            "unitPriceUsd": 9.61
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-accu-li-ion-18650-3500mah-31920.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "bat:liion-18650-3500",
+        "supplierId": "tme",
+        "sku": "ACC-18650-35E",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.9,
+        "unitPriceUsd": 7.45,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.9,
+            "unitPriceUsd": 7.45
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/inr18650-35e/li-ion-rechargeable-batteries/samsung-sdi/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "bat:lipo-103450-2000": {
+      "gotronic": {
+        "partKey": "bat:lipo-103450-2000",
+        "supplierId": "gotronic",
+        "sku": "GT-LIPO-2000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.9,
+        "unitPriceUsd": 16.09,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.9,
+            "unitPriceUsd": 16.09
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-accu-lipo-3-7v-2000mah-24914.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "bat:lipo-103450-2000",
+        "supplierId": "thepihut",
+        "sku": "ADA-2011",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.5,
+        "unitPriceUsd": 15.66,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.5,
+            "unitPriceUsd": 15.66
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/lithium-ion-polymer-battery-3-7v-2000mah",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "bat:lipo-301230-110": {
+      "keycapsss": {
+        "partKey": "bat:lipo-301230-110",
+        "supplierId": "keycapsss",
+        "sku": "KC-LIPO-110",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.5,
+        "unitPriceUsd": 7.02,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.5,
+            "unitPriceUsd": 7.02
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/154/lipo-battery-301230-110mah",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "bat:lipo-301230-110",
+        "supplierId": "splitkb",
+        "sku": "SKB-LIPO-110",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.95,
+        "unitPriceUsd": 7.5,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.95,
+            "unitPriceUsd": 7.5
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/lipo-battery-301230-110mah",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "bat:lipo-402030-250": {
+      "gotronic": {
+        "partKey": "bat:lipo-402030-250",
+        "supplierId": "gotronic",
+        "sku": "GT-LIPO-250",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 7.9,
+        "unitPriceUsd": 8.53,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 7.9,
+            "unitPriceUsd": 8.53
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-accu-lipo-3-7v-250mah-32412.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "bat:lipo-402030-250",
+        "supplierId": "thepihut",
+        "sku": "PIMI-LIPO-250",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 7.5,
+        "unitPriceUsd": 8.1,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 7.5,
+            "unitPriceUsd": 8.1
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/lipo-battery-pack-250mah",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "bat:lipo-603048-1000": {
+      "gotronic": {
+        "partKey": "bat:lipo-603048-1000",
+        "supplierId": "gotronic",
+        "sku": "GT-LIPO-1000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 10.9,
+        "unitPriceUsd": 11.77,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 10.9,
+            "unitPriceUsd": 11.77
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-accu-lipo-3-7v-1000mah-24912.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "bat:lipo-603048-1000",
+        "supplierId": "pimoroni",
+        "sku": "PIM-LIPO-1000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 11.5,
+        "unitPriceUsd": 12.42,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 11.5,
+            "unitPriceUsd": 12.42
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/lipo-battery-pack?variant=20429082055",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "cable:ffc-12pin-100mm": {
+      "mouser": {
+        "partKey": "cable:ffc-12pin-100mm",
+        "supplierId": "mouser",
+        "sku": "710-687612100002",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.65,
+        "unitPriceUsd": 1.78,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.65,
+            "unitPriceUsd": 1.78
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Wurth-Elektronik/687612100002",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "cable:ffc-12pin-100mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-FFC-12P-100",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.95,
+        "unitPriceUsd": 2.11,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.95,
+            "unitPriceUsd": 2.11
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/ffc-ribbon-cable-12-pin",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "cable:ffc-6pin-100mm": {
+      "mouser": {
+        "partKey": "cable:ffc-6pin-100mm",
+        "supplierId": "mouser",
+        "sku": "710-687606100002",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.35,
+        "unitPriceUsd": 1.46,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.35,
+            "unitPriceUsd": 1.46
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Wurth-Elektronik/687606100002",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "cable:ffc-6pin-100mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-FFC-6P-100",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.5,
+        "unitPriceUsd": 1.62,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.5,
+            "unitPriceUsd": 1.62
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/ffc-ribbon-cable-6-pin",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "conn:ffc-12pin-05mm": {
+      "lcsc": {
+        "partKey": "conn:ffc-12pin-05mm",
+        "supplierId": "lcsc",
+        "sku": "C2856806",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.18,
+        "unitPriceUsd": 0.19,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.18,
+            "unitPriceUsd": 0.19
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/FFC-FPC-Connectors_JUSHUO-AFC07-S12ECA-00_C2856806.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "conn:ffc-12pin-05mm",
+        "supplierId": "mouser",
+        "sku": "538-505110-1291",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.78,
+        "unitPriceUsd": 0.84,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.78,
+            "unitPriceUsd": 0.84
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Molex/505110-1291",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "conn:ffc-6pin-05mm": {
+      "lcsc": {
+        "partKey": "conn:ffc-6pin-05mm",
+        "supplierId": "lcsc",
+        "sku": "C2856800",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.14,
+        "unitPriceUsd": 0.15,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.14,
+            "unitPriceUsd": 0.15
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/FFC-FPC-Connectors_JUSHUO-AFC07-S06ECA-00_C2856800.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "conn:ffc-6pin-05mm",
+        "supplierId": "mouser",
+        "sku": "538-505110-0691",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.65,
+        "unitPriceUsd": 0.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.65,
+            "unitPriceUsd": 0.7
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Molex/505110-0691",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "conn:jst-ph-2pin": {
+      "lcsc": {
+        "partKey": "conn:jst-ph-2pin",
+        "supplierId": "lcsc",
+        "sku": "C295747",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.06,
+        "unitPriceUsd": 0.065,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.06,
+            "unitPriceUsd": 0.065
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-S2B-PH-K-S-LF-SN_C295747.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "conn:jst-ph-2pin",
+        "supplierId": "splitkb",
+        "sku": "SKB-JST-PH-2P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.45,
+        "unitPriceUsd": 0.49,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.45,
+            "unitPriceUsd": 0.49
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/jst-ph-2-pin-battery-jack",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "conn:jst-sh-2pin": {
+      "digikey": {
+        "partKey": "conn:jst-sh-2pin",
+        "supplierId": "digikey",
+        "sku": "455-1804-1-ND",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.38,
+        "unitPriceUsd": 0.41,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.38,
+            "unitPriceUsd": 0.41
+          }
+        ],
+        "productUrl": "https://www.digikey.com/en/products/detail/jst-sales-america-inc/SM02B-SRSS-TB-LF-SN/926625",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "conn:jst-sh-2pin",
+        "supplierId": "lcsc",
+        "sku": "C160402",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.08,
+        "unitPriceUsd": 0.086,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.08,
+            "unitPriceUsd": 0.086
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-SM02B-SRSS-TB-LF-SN_C160402.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "conn:jst-sh-4pin": {
+      "lcsc": {
+        "partKey": "conn:jst-sh-4pin",
+        "supplierId": "lcsc",
+        "sku": "C160404",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.097,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.097
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-SM04B-SRSS-TB-LF-SN_C160404.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "conn:jst-sh-4pin",
+        "supplierId": "mouser",
+        "sku": "306-SM04B-SRSS-TBLFS",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.42,
+        "unitPriceUsd": 0.45,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.42,
+            "unitPriceUsd": 0.45
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/JST-Automotive/SM04B-SRSS-TB-LF-SN",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "diode:1n4148-do35": {
+      "keycapsss": {
+        "partKey": "diode:1n4148-do35",
+        "supplierId": "keycapsss",
+        "sku": "KC-DIODE-DO35",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.04,
+        "unitPriceUsd": 0.043,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.04,
+            "unitPriceUsd": 0.043
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/25/1n4148-diode",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "diode:1n4148-do35",
+        "supplierId": "lcsc",
+        "sku": "C131031",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.02,
+        "unitPriceUsd": 0.022,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.02,
+            "unitPriceUsd": 0.022
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.012,
+            "unitPriceUsd": 0.013
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Switching-Diodes_ON-Semiconductor-1N4148_C131031.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "diode:1n4148-do35",
+        "supplierId": "tme",
+        "sku": "1N4148",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.03,
+        "unitPriceUsd": 0.032,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.03,
+            "unitPriceUsd": 0.032
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/1n4148/universal-diodes-tht/vishay/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "diode:1n4148w-sod123": {
+      "42keebs": {
+        "partKey": "diode:1n4148w-sod123",
+        "supplierId": "42keebs",
+        "sku": "42K-DIODE-SOD123",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.04,
+        "unitPriceUsd": 0.043,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.04,
+            "unitPriceUsd": 0.043
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/components/1n4148w-smd-diodes/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "diode:1n4148w-sod123",
+        "supplierId": "lcsc",
+        "sku": "C81598",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.015,
+        "unitPriceUsd": 0.016,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.015,
+            "unitPriceUsd": 0.016
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.011,
+            "unitPriceUsd": 0.012
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.008,
+            "unitPriceUsd": 0.009
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Switching-Diodes_MDD-Microdiode-Electronics-1N4148W_C81598.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "diode:1n4148w-sod123",
+        "supplierId": "mouser",
+        "sku": "78-1N4148W-G3-08",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.06,
+        "unitPriceUsd": 0.065,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.06,
+            "unitPriceUsd": 0.065
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.035,
+            "unitPriceUsd": 0.038
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Vishay-Semiconductors/1N4148W-G3-08",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:case-3dprint": {
+      "jlcpcb": {
+        "partKey": "fab:case-3dprint",
+        "supplierId": "jlcpcb",
+        "sku": "JLC3DP-ENCLOSURE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 32,
+        "unitPriceUsd": 34.56,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 32,
+            "unitPriceUsd": 34.56
+          }
+        ],
+        "productUrl": "https://jlc3dp.com/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:case-cnc-aluminum": {
+      "jlcpcb": {
+        "partKey": "fab:case-cnc-aluminum",
+        "supplierId": "jlcpcb",
+        "sku": "JLCCNC-ALU-6063",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "USD",
+        "unitPriceEur": 145,
+        "unitPriceUsd": 156.6,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 145,
+            "unitPriceUsd": 156.6
+          }
+        ],
+        "productUrl": "https://www.jlccnc.com/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "fab:case-foam-poron": {
+      "keygem": {
+        "partKey": "fab:case-foam-poron",
+        "supplierId": "keygem",
+        "sku": "KG-PORON-CASE-FOAM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 7.5,
+        "unitPriceUsd": 8.1,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 7.5,
+            "unitPriceUsd": 8.1
+          }
+        ],
+        "productUrl": "https://keygem.com/collections/foam",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:pcb-2layer": {
+      "jlcpcb": {
+        "partKey": "fab:pcb-2layer",
+        "supplierId": "jlcpcb",
+        "sku": "JLC-PCB-2L",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 4.5,
+        "unitPriceUsd": 4.86,
+        "priceBreaks": [
+          {
+            "minQty": 5,
+            "unitPriceEur": 4.5,
+            "unitPriceUsd": 4.86
+          },
+          {
+            "minQty": 10,
+            "unitPriceEur": 3.4,
+            "unitPriceUsd": 3.67
+          }
+        ],
+        "productUrl": "https://jlcpcb.com/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:pcb-4layer": {
+      "jlcpcb": {
+        "partKey": "fab:pcb-4layer",
+        "supplierId": "jlcpcb",
+        "sku": "JLC-PCB-4L",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 9.8,
+        "unitPriceUsd": 10.58,
+        "priceBreaks": [
+          {
+            "minQty": 5,
+            "unitPriceEur": 9.8,
+            "unitPriceUsd": 10.58
+          },
+          {
+            "minQty": 10,
+            "unitPriceEur": 7.5,
+            "unitPriceUsd": 8.1
+          }
+        ],
+        "productUrl": "https://jlcpcb.com/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:plate-custom": {
+      "jlcpcb": {
+        "partKey": "fab:plate-custom",
+        "supplierId": "jlcpcb",
+        "sku": "JLC-PLATE-FR4-ALU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 14,
+        "unitPriceUsd": 15.12,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14,
+            "unitPriceUsd": 15.12
+          }
+        ],
+        "productUrl": "https://jlcpcb.com/cnc-machining",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "fab:plate-foam-poron": {
+      "keygem": {
+        "partKey": "fab:plate-foam-poron",
+        "supplierId": "keygem",
+        "sku": "KG-PORON-PLATE-FOAM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 8.5,
+        "unitPriceUsd": 9.18,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 8.5,
+            "unitPriceUsd": 9.18
+          }
+        ],
+        "productUrl": "https://keygem.com/collections/foam",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:insert-m2-brass": {
+      "42keebs": {
+        "partKey": "hw:insert-m2-brass",
+        "supplierId": "42keebs",
+        "sku": "42K-INS-M2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.16,
+        "unitPriceUsd": 0.17,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.16,
+            "unitPriceUsd": 0.17
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hardware/m2-heat-set-inserts/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:insert-m2-brass",
+        "supplierId": "tme",
+        "sku": "TME-INS-M2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.12,
+        "unitPriceUsd": 0.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.12,
+            "unitPriceUsd": 0.13
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/m2-insert/threaded-inserts/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:insert-m25-brass": {
+      "gotronic": {
+        "partKey": "hw:insert-m25-brass",
+        "supplierId": "gotronic",
+        "sku": "GT-INS-M25",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.19,
+        "unitPriceUsd": 0.21,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.19,
+            "unitPriceUsd": 0.21
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-inserts-filetes-m2-5-34510.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:insert-m25-brass",
+        "supplierId": "tme",
+        "sku": "TME-INS-M25",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.14,
+        "unitPriceUsd": 0.15,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.14,
+            "unitPriceUsd": 0.15
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/m2.5-insert/threaded-inserts/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:insert-m3-brass": {
+      "gotronic": {
+        "partKey": "hw:insert-m3-brass",
+        "supplierId": "gotronic",
+        "sku": "GT-INS-M3",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.18,
+        "unitPriceUsd": 0.19,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.18,
+            "unitPriceUsd": 0.19
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-inserts-filetes-m3-34512.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:insert-m3-brass",
+        "supplierId": "tme",
+        "sku": "TME-INS-M3",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.14,
+        "unitPriceUsd": 0.15,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.14,
+            "unitPriceUsd": 0.15
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/m3-insert/threaded-inserts/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:poron-gasket-strips": {
+      "keygem": {
+        "partKey": "hw:poron-gasket-strips",
+        "supplierId": "keygem",
+        "sku": "KG-PORON-GASKET",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.45,
+        "unitPriceUsd": 0.49,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.45,
+            "unitPriceUsd": 0.49
+          }
+        ],
+        "productUrl": "https://keygem.com/products/poron-gasket-strips",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "oblotzky": {
+        "partKey": "hw:poron-gasket-strips",
+        "supplierId": "oblotzky",
+        "sku": "OBL-PORON-GASKET",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.5,
+        "unitPriceUsd": 0.54,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.5,
+            "unitPriceUsd": 0.54
+          }
+        ],
+        "productUrl": "https://oblotzky.industries/products/poron-gasket-strips",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m2-10mm": {
+      "splitkb": {
+        "partKey": "hw:screw-m2-10mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-SCREW-M2-10",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.1,
+        "unitPriceUsd": 0.108,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.1,
+            "unitPriceUsd": 0.108
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/m2-screws",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m2-10mm",
+        "supplierId": "tme",
+        "sku": "B2X10/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.07,
+        "unitPriceUsd": 0.076,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.07,
+            "unitPriceUsd": 0.076
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b2x10_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m2-16mm": {
+      "42keebs": {
+        "partKey": "hw:screw-m2-16mm",
+        "supplierId": "42keebs",
+        "sku": "42K-SCREW-M2-16",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.12,
+        "unitPriceUsd": 0.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.12,
+            "unitPriceUsd": 0.13
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hardware/m2-long-screws/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m2-16mm",
+        "supplierId": "tme",
+        "sku": "B2X16/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.08,
+        "unitPriceUsd": 0.086,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.08,
+            "unitPriceUsd": 0.086
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b2x16_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m2-6mm": {
+      "42keebs": {
+        "partKey": "hw:screw-m2-6mm",
+        "supplierId": "42keebs",
+        "sku": "42K-SCREW-M2-6",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.097,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.097
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hardware/m2-screws/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m2-6mm",
+        "supplierId": "tme",
+        "sku": "B2X6/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.06,
+        "unitPriceUsd": 0.065,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.06,
+            "unitPriceUsd": 0.065
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.045,
+            "unitPriceUsd": 0.049
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b2x6_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m25-10mm": {
+      "thepihut": {
+        "partKey": "hw:screw-m25-10mm",
+        "supplierId": "thepihut",
+        "sku": "TPH-M25-10MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.14,
+        "unitPriceUsd": 0.15,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.14,
+            "unitPriceUsd": 0.15
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/m2-5-mounting-kit",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m25-10mm",
+        "supplierId": "tme",
+        "sku": "B2.5X10/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.08,
+        "unitPriceUsd": 0.086,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.08,
+            "unitPriceUsd": 0.086
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b2.5x10_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m25-6mm": {
+      "gotronic": {
+        "partKey": "hw:screw-m25-6mm",
+        "supplierId": "gotronic",
+        "sku": "GT-VIS-M25-6",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.12,
+        "unitPriceUsd": 0.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.12,
+            "unitPriceUsd": 0.13
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-vis-m2-5-x-6-mm-lot-de-10-28412.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m25-6mm",
+        "supplierId": "tme",
+        "sku": "B2.5X6/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.07,
+        "unitPriceUsd": 0.076,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.07,
+            "unitPriceUsd": 0.076
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b2.5x6_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m3-14mm": {
+      "gotronic": {
+        "partKey": "hw:screw-m3-14mm",
+        "supplierId": "gotronic",
+        "sku": "GT-VIS-M3-14",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.13,
+        "unitPriceUsd": 0.14,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.13,
+            "unitPriceUsd": 0.14
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-vis-m3-x-14-mm-28425.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m3-14mm",
+        "supplierId": "tme",
+        "sku": "B3X14/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.097,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.097
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b3x14_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:screw-m3-8mm": {
+      "gotronic": {
+        "partKey": "hw:screw-m3-8mm",
+        "supplierId": "gotronic",
+        "sku": "GT-VIS-M3-8",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.11,
+        "unitPriceUsd": 0.12,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.11,
+            "unitPriceUsd": 0.12
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-vis-m3-x-8-mm-lot-de-10-28420.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:screw-m3-8mm",
+        "supplierId": "tme",
+        "sku": "B3X8/BN610",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.07,
+        "unitPriceUsd": 0.076,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.07,
+            "unitPriceUsd": 0.076
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/b3x8_bn610/screws/bossard/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:silicone-feet-8mm": {
+      "keygem": {
+        "partKey": "hw:silicone-feet-8mm",
+        "supplierId": "keygem",
+        "sku": "KG-FEET-8MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.2,
+        "unitPriceUsd": 0.22,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.2,
+            "unitPriceUsd": 0.22
+          }
+        ],
+        "productUrl": "https://keygem.com/products/rubber-feet",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "hw:silicone-feet-8mm",
+        "supplierId": "mouser",
+        "sku": "517-SJ5302",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.28,
+        "unitPriceUsd": 0.3,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.28,
+            "unitPriceUsd": 0.3
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/3M-Electronic-Specialty/SJ5302",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "hw:silicone-feet-8mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-FEET-8MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.15,
+        "unitPriceUsd": 0.16,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.15,
+            "unitPriceUsd": 0.16
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/clear-silicone-bumpons",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:standoff-m2-12mm": {
+      "42keebs": {
+        "partKey": "hw:standoff-m2-12mm",
+        "supplierId": "42keebs",
+        "sku": "42K-STANDOFF-M2-12",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.3,
+        "unitPriceUsd": 0.32,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.3,
+            "unitPriceUsd": 0.32
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hardware/m2-standoffs/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:standoff-m2-12mm",
+        "supplierId": "tme",
+        "sku": "TS2M12/DR",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.22,
+        "unitPriceUsd": 0.24,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.22,
+            "unitPriceUsd": 0.24
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/ts2m12_dr/hexagonal-spacers-brass/dremec/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:standoff-m2-6mm": {
+      "splitkb": {
+        "partKey": "hw:standoff-m2-6mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-STANDOFF-M2-6",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.28,
+        "unitPriceUsd": 0.3,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.28,
+            "unitPriceUsd": 0.3
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/brass-m2-spacers",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:standoff-m2-6mm",
+        "supplierId": "tme",
+        "sku": "TS2M6/DR",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.18,
+        "unitPriceUsd": 0.19,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.18,
+            "unitPriceUsd": 0.19
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/ts2m6_dr/hexagonal-spacers-brass/dremec/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "hw:standoff-m3-12mm": {
+      "gotronic": {
+        "partKey": "hw:standoff-m3-12mm",
+        "supplierId": "gotronic",
+        "sku": "GT-ENT-M3-12",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.35,
+        "unitPriceUsd": 0.38,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.35,
+            "unitPriceUsd": 0.38
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-entretoise-m3-12-mm-28452.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "hw:standoff-m3-12mm",
+        "supplierId": "tme",
+        "sku": "TS3M12/DR",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.24,
+        "unitPriceUsd": 0.26,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.24,
+            "unitPriceUsd": 0.26
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/ts3m12_dr/hexagonal-spacers-brass/dremec/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "ic:bq24074": {
+      "lcsc": {
+        "partKey": "ic:bq24074",
+        "supplierId": "lcsc",
+        "sku": "C492099",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 2.35,
+        "unitPriceUsd": 2.54,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.35,
+            "unitPriceUsd": 2.54
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Texas-Instruments-BQ24074RGTR_C492099.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "ic:bq24074",
+        "supplierId": "mouser",
+        "sku": "595-BQ24074RGTR",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.85,
+        "unitPriceUsd": 3.08,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.85,
+            "unitPriceUsd": 3.08
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Texas-Instruments/BQ24074RGTR",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "ic:dw01a": {
+      "lcsc": {
+        "partKey": "ic:dw01a",
+        "supplierId": "lcsc",
+        "sku": "C351410",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.055,
+        "unitPriceUsd": 0.059,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.055,
+            "unitPriceUsd": 0.059
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_DW01A_C351410.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "ic:fs8205a": {
+      "lcsc": {
+        "partKey": "ic:fs8205a",
+        "supplierId": "lcsc",
+        "sku": "C16052",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.075,
+        "unitPriceUsd": 0.081,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.075,
+            "unitPriceUsd": 0.081
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/MOSFETs_Fortune-Semicon-FS8205A_C16052.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "ic:max17048": {
+      "lcsc": {
+        "partKey": "ic:max17048",
+        "supplierId": "lcsc",
+        "sku": "C2682616",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 1.45,
+        "unitPriceUsd": 1.57,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.45,
+            "unitPriceUsd": 1.57
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Analog-Devices-Inc-Maxim-Integrated-MAX17048G-T10_C2682616.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "ic:max17048",
+        "supplierId": "mouser",
+        "sku": "700-MAX17048GT10",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.89,
+        "unitPriceUsd": 2.04,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.89,
+            "unitPriceUsd": 2.04
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Analog-Devices-Maxim-Integrated/MAX17048G%2bT10",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "ic:mcp73831": {
+      "lcsc": {
+        "partKey": "ic:mcp73831",
+        "supplierId": "lcsc",
+        "sku": "C424093",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.48,
+        "unitPriceUsd": 0.52,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.48,
+            "unitPriceUsd": 0.52
+          },
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.39,
+            "unitPriceUsd": 0.42
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Microchip-Tech-MCP73831T-2ACI-OT_C424093.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "ic:mcp73831",
+        "supplierId": "mouser",
+        "sku": "579-MCP73831T-2ACIOT",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.72,
+        "unitPriceUsd": 0.78,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.72,
+            "unitPriceUsd": 0.78
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Microchip-Technology/MCP73831T-2ACI-OT",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "keycaps:choc-mbk-kit": {
+      "keycapsss": {
+        "partKey": "keycaps:choc-mbk-kit",
+        "supplierId": "keycapsss",
+        "sku": "KC-MBK-CHOC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 36,
+        "unitPriceUsd": 38.9,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 36,
+            "unitPriceUsd": 38.9
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/keycaps/136/mbk-choc-keycaps",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "keycaps:choc-mbk-kit",
+        "supplierId": "splitkb",
+        "sku": "SKB-MBK-CHOC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 34.95,
+        "unitPriceUsd": 37.75,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 34.95,
+            "unitPriceUsd": 37.75
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/mbk-choc-low-profile-keycaps",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "keycaps:mx-pbt-kit": {
+      "42keebs": {
+        "partKey": "keycaps:mx-pbt-kit",
+        "supplierId": "42keebs",
+        "sku": "42K-PBT-KIT",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 39,
+        "unitPriceUsd": 42.1,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 39,
+            "unitPriceUsd": 42.1
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/keycaps/pbt-keycap-set/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "keycaps:mx-pbt-kit",
+        "supplierId": "keygem",
+        "sku": "KG-PBT-BASE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 49,
+        "unitPriceUsd": 52.9,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 49,
+            "unitPriceUsd": 52.9
+          }
+        ],
+        "productUrl": "https://keygem.com/collections/keycap-sets",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "oblotzky": {
+        "partKey": "keycaps:mx-pbt-kit",
+        "supplierId": "oblotzky",
+        "sku": "OBL-PBTFANS-BASE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 69,
+        "unitPriceUsd": 74.5,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 69,
+            "unitPriceUsd": 74.5
+          }
+        ],
+        "productUrl": "https://oblotzky.industries/collections/keycaps",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "led:sk6812-mini-e": {
+      "42keebs": {
+        "partKey": "led:sk6812-mini-e",
+        "supplierId": "42keebs",
+        "sku": "42K-SK6812-MINIE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.19,
+        "unitPriceUsd": 0.205,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.19,
+            "unitPriceUsd": 0.205
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/components/sk6812-mini-e/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "led:sk6812-mini-e",
+        "supplierId": "lcsc",
+        "sku": "C5149201",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.08,
+        "unitPriceUsd": 0.086,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.08,
+            "unitPriceUsd": 0.086
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.065,
+            "unitPriceUsd": 0.07
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.055,
+            "unitPriceUsd": 0.059
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_OPSCO-Optoelectronics-SK6812MINI-E_C5149201.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "led:sk6812-mini-e",
+        "supplierId": "splitkb",
+        "sku": "SKB-SK6812-MINIE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.25,
+        "unitPriceUsd": 0.27,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.25,
+            "unitPriceUsd": 0.27
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/sk6812-mini-e-leds",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "led:ws2812b-underglow": {
+      "gotronic": {
+        "partKey": "led:ws2812b-underglow",
+        "supplierId": "gotronic",
+        "sku": "GT-WS2812B",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.45,
+        "unitPriceUsd": 0.49,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.45,
+            "unitPriceUsd": 0.49
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-del-rgb-ws2812b-26033.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "led:ws2812b-underglow",
+        "supplierId": "lcsc",
+        "sku": "C114586",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.085,
+        "unitPriceUsd": 0.092,
+        "priceBreaks": [
+          {
+            "minQty": 5,
+            "unitPriceEur": 0.085,
+            "unitPriceUsd": 0.092
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.068,
+            "unitPriceUsd": 0.073
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Worldsemi-WS2812B-B-T_C114586.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "mcu:millmax-sockets-12pin": {
+      "keycapsss": {
+        "partKey": "mcu:millmax-sockets-12pin",
+        "supplierId": "keycapsss",
+        "sku": "KC-SOCKET-12P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.5,
+        "unitPriceUsd": 3.8,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.5,
+            "unitPriceUsd": 3.8
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/142/low-profile-sockets-12-pin",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "mcu:millmax-sockets-12pin",
+        "supplierId": "mouser",
+        "sku": "575-3154311241003000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.9,
+        "unitPriceUsd": 4.2,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.9,
+            "unitPriceUsd": 4.2
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Mill-Max/315-43-112-41-003000",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "mcu:millmax-sockets-12pin",
+        "supplierId": "splitkb",
+        "sku": "SKB-MILLMAX-12P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.75,
+        "unitPriceUsd": 4.05,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.75,
+            "unitPriceUsd": 4.05
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/mill-max-low-profile-sockets",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "mcu:nicenano-v2": {
+      "42keebs": {
+        "partKey": "mcu:nicenano-v2",
+        "supplierId": "42keebs",
+        "sku": "42K-NICENANO-V2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 25.5,
+        "unitPriceUsd": 27.55,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 25.5,
+            "unitPriceUsd": 27.55
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/controllers/nice-nano-v2/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keycapsss": {
+        "partKey": "mcu:nicenano-v2",
+        "supplierId": "keycapsss",
+        "sku": "KC-NICENANO-V2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 24.9,
+        "unitPriceUsd": 26.9,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 24.9,
+            "unitPriceUsd": 26.9
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/mcu-controller/153/nice-nano-v2.0",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "mcu:nicenano-v2",
+        "supplierId": "splitkb",
+        "sku": "SKB-NICENANO-V2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 24.95,
+        "unitPriceUsd": 26.95,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 24.95,
+            "unitPriceUsd": 26.95
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/nice-nano",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "mcu:promicro-rp2040": {
+      "42keebs": {
+        "partKey": "mcu:promicro-rp2040",
+        "supplierId": "42keebs",
+        "sku": "42K-PM-RP2040",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.9,
+        "unitPriceUsd": 7.45,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.9,
+            "unitPriceUsd": 7.45
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/controllers/pro-micro-rp2040/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keycapsss": {
+        "partKey": "mcu:promicro-rp2040",
+        "supplierId": "keycapsss",
+        "sku": "KC-PM-RP2040",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 7.9,
+        "unitPriceUsd": 8.55,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 7.9,
+            "unitPriceUsd": 8.55
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/mcu-controller/218/rp2040-pro-micro",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "mcu:promicro-rp2040",
+        "supplierId": "splitkb",
+        "sku": "SKB-LIATRIS-RP2040",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 9.95,
+        "unitPriceUsd": 10.75,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 9.95,
+            "unitPriceUsd": 10.75
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/liatris",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "mcu:xiao-nrf52840": {
+      "gotronic": {
+        "partKey": "mcu:xiao-nrf52840",
+        "supplierId": "gotronic",
+        "sku": "GT-35916",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 11.9,
+        "unitPriceUsd": 12.85,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 11.9,
+            "unitPriceUsd": 12.85
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-module-seeed-xiao-nrf52840-35916.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "mcu:xiao-nrf52840",
+        "supplierId": "mouser",
+        "sku": "713-102010448",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 10.8,
+        "unitPriceUsd": 11.65,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 10.8,
+            "unitPriceUsd": 11.65
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Seeed-Studio/102010448",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "mcu:xiao-nrf52840",
+        "supplierId": "thepihut",
+        "sku": "ADA-5528",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 11.5,
+        "unitPriceUsd": 12.4,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 11.5,
+            "unitPriceUsd": 12.4
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/seeed-studio-xiao-nrf52840",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "mcu:xiao-rp2040": {
+      "gotronic": {
+        "partKey": "mcu:xiao-rp2040",
+        "supplierId": "gotronic",
+        "sku": "GT-34740",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.4,
+        "unitPriceUsd": 6.9,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.4,
+            "unitPriceUsd": 6.9
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-module-xiao-rp2040-34740.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "mcu:xiao-rp2040",
+        "supplierId": "mouser",
+        "sku": "713-102010428",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 5.9,
+        "unitPriceUsd": 6.35,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 5.9,
+            "unitPriceUsd": 6.35
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Seeed-Studio/102010428",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "mcu:xiao-rp2040",
+        "supplierId": "thepihut",
+        "sku": "SEEED-102010428",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.5,
+        "unitPriceUsd": 7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.5,
+            "unitPriceUsd": 7
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/seeed-xiao-rp2040",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "module:tp4056-usbc": {
+      "gotronic": {
+        "partKey": "module:tp4056-usbc",
+        "supplierId": "gotronic",
+        "sku": "GT-TP4056-USBC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.9,
+        "unitPriceUsd": 3.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.9,
+            "unitPriceUsd": 3.13
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-chargeur-li-ion-usb-c-tp4056-34118.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "module:tp4056-usbc",
+        "supplierId": "thepihut",
+        "sku": "TPH-TP4056-USBC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.2,
+        "unitPriceUsd": 3.46,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.2,
+            "unitPriceUsd": 3.46
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/usb-c-lipo-charger-module-tp4056",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "module:ups-5v-3a-sbc": {
+      "kubii": {
+        "partKey": "module:ups-5v-3a-sbc",
+        "supplierId": "kubii",
+        "sku": "KUB-UPS-5V3A",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 19.9,
+        "unitPriceUsd": 21.49,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 19.9,
+            "unitPriceUsd": 21.49
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/alimentation-raspberry-pi/3552-module-ups-5v-3a-pour-raspberry-pi.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "module:ups-5v-3a-sbc",
+        "supplierId": "thepihut",
+        "sku": "WS-UPS-5V3A",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 21.5,
+        "unitPriceUsd": 23.22,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 21.5,
+            "unitPriceUsd": 23.22
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/uninterruptible-power-supply-ups-module-for-raspberry-pi",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:c-100nf-0603": {
+      "lcsc": {
+        "partKey": "passive:c-100nf-0603",
+        "supplierId": "lcsc",
+        "sku": "C15849",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.007,
+        "unitPriceUsd": 0.0075,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.007,
+            "unitPriceUsd": 0.0075
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.005,
+            "unitPriceUsd": 0.0054
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL10B104KB8NNNC_C15849.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "passive:c-100nf-0603",
+        "supplierId": "mouser",
+        "sku": "187-CL10B104KB8NNNC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.05,
+        "unitPriceUsd": 0.054,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.05,
+            "unitPriceUsd": 0.054
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Samsung-Electro-Mechanics/CL10B104KB8NNNC",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:c-4u7-0805": {
+      "digikey": {
+        "partKey": "passive:c-4u7-0805",
+        "supplierId": "digikey",
+        "sku": "1276-1039-1-ND",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.097,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.097
+          }
+        ],
+        "productUrl": "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A475KAQNNNE/3886701",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "passive:c-4u7-0805",
+        "supplierId": "lcsc",
+        "sku": "C1779",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.015,
+        "unitPriceUsd": 0.016,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.015,
+            "unitPriceUsd": 0.016
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.011,
+            "unitPriceUsd": 0.012
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL21A475KAQNNNE_C1779.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:led-charge-0603": {
+      "lcsc": {
+        "partKey": "passive:led-charge-0603",
+        "supplierId": "lcsc",
+        "sku": "C2286",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.012,
+        "unitPriceUsd": 0.013,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.012,
+            "unitPriceUsd": 0.013
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Hubei-KENTO-Elec-KT-0603R_C2286.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "passive:led-charge-0603",
+        "supplierId": "tme",
+        "sku": "OSR50603C1C",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.08,
+        "unitPriceUsd": 0.086,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.08,
+            "unitPriceUsd": 0.086
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/osr50603c1c/smd-leds/optosupply/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:r-100r-0603": {
+      "lcsc": {
+        "partKey": "passive:r-100r-0603",
+        "supplierId": "lcsc",
+        "sku": "C22775",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.004,
+        "unitPriceUsd": 0.0043,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.004,
+            "unitPriceUsd": 0.0043
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.0025,
+            "unitPriceUsd": 0.0027
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "passive:r-100r-0603",
+        "supplierId": "tme",
+        "sku": "SMD0603-100R-1%",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.02,
+        "unitPriceUsd": 0.022,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.02,
+            "unitPriceUsd": 0.022
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/rc0603fr-07100rl/smd-0603-resistors/yageo/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:r-1k-0603": {
+      "lcsc": {
+        "partKey": "passive:r-1k-0603",
+        "supplierId": "lcsc",
+        "sku": "C21190",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.004,
+        "unitPriceUsd": 0.0043,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.004,
+            "unitPriceUsd": 0.0043
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.0025,
+            "unitPriceUsd": 0.0027
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "passive:r-1k-0603",
+        "supplierId": "mouser",
+        "sku": "603-RC0603FR-071KL",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.04,
+        "unitPriceUsd": 0.043,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.04,
+            "unitPriceUsd": 0.043
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/YAGEO/RC0603FR-071KL",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:r-2k-0603": {
+      "lcsc": {
+        "partKey": "passive:r-2k-0603",
+        "supplierId": "lcsc",
+        "sku": "C22975",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.004,
+        "unitPriceUsd": 0.0043,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.004,
+            "unitPriceUsd": 0.0043
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.0025,
+            "unitPriceUsd": 0.0027
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF2001T5E_C22975.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "tme": {
+        "partKey": "passive:r-2k-0603",
+        "supplierId": "tme",
+        "sku": "SMD0603-2K0-1%",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.02,
+        "unitPriceUsd": 0.022,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.02,
+            "unitPriceUsd": 0.022
+          }
+        ],
+        "productUrl": "https://www.tme.eu/en/details/rc0603fr-072kl/smd-0603-resistors/yageo/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "passive:r-4k7-0603": {
+      "lcsc": {
+        "partKey": "passive:r-4k7-0603",
+        "supplierId": "lcsc",
+        "sku": "C25900",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.004,
+        "unitPriceUsd": 0.0043,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.004,
+            "unitPriceUsd": 0.0043
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.0025,
+            "unitPriceUsd": 0.0027
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C25900.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "passive:r-4k7-0603",
+        "supplierId": "mouser",
+        "sku": "603-RC0603FR-074K7L",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.04,
+        "unitPriceUsd": 0.043,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.04,
+            "unitPriceUsd": 0.043
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/YAGEO/RC0603FR-074K7L",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:azoteq-tps43": {
+      "mouser": {
+        "partKey": "periph:azoteq-tps43",
+        "supplierId": "mouser",
+        "sku": "785-TPS43-201A-S",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 16.5,
+        "unitPriceUsd": 17.82,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 16.5,
+            "unitPriceUsd": 17.82
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Azoteq/TPS43-201A-S",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:azoteq-tps43",
+        "supplierId": "splitkb",
+        "sku": "SKB-TPS43",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 19.95,
+        "unitPriceUsd": 21.55,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 19.95,
+            "unitPriceUsd": 21.55
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/azoteq-tps43-trackpad",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:azoteq-tps65": {
+      "digikey": {
+        "partKey": "periph:azoteq-tps65",
+        "supplierId": "digikey",
+        "sku": "1722-TPS65-201A-S-ND",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 22.1,
+        "unitPriceUsd": 23.87,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 22.1,
+            "unitPriceUsd": 23.87
+          }
+        ],
+        "productUrl": "https://www.digikey.com/en/products/detail/azoteq-pty-ltd/TPS65-201A-S/16679801",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "mouser": {
+        "partKey": "periph:azoteq-tps65",
+        "supplierId": "mouser",
+        "sku": "785-TPS65-201A-S",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 21.5,
+        "unitPriceUsd": 23.22,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 21.5,
+            "unitPriceUsd": 23.22
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Azoteq/TPS65-201A-S",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:bearing-btu-veichu": {
+      "splitkb": {
+        "partKey": "periph:bearing-btu-veichu",
+        "supplierId": "splitkb",
+        "sku": "SKB-BTU-VEICHU",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 5.5,
+        "unitPriceUsd": 5.94,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 5.5,
+            "unitPriceUsd": 5.94
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/ball-transfer-unit-btu",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "periph:bearing-ceramic-25mm": {
+      "42keebs": {
+        "partKey": "periph:bearing-ceramic-25mm",
+        "supplierId": "42keebs",
+        "sku": "42K-BEARING-25MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.65,
+        "unitPriceUsd": 0.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.65,
+            "unitPriceUsd": 0.7
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/misc/ceramic-bearings-2-5mm/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:bearing-ceramic-25mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-BEARING-25MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.75,
+        "unitPriceUsd": 0.81,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.75,
+            "unitPriceUsd": 0.81
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/2-5mm-ceramic-bearings",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:cirque-23": {
+      "mouser": {
+        "partKey": "periph:cirque-23",
+        "supplierId": "mouser",
+        "sku": "482-TM0230232024000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 18.2,
+        "unitPriceUsd": 19.66,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 18.2,
+            "unitPriceUsd": 19.66
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Cirque/TM023023-2024-000",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:cirque-23",
+        "supplierId": "splitkb",
+        "sku": "SKB-CIRQUE-23",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 22.95,
+        "unitPriceUsd": 24.79,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 22.95,
+            "unitPriceUsd": 24.79
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/cirque-glidepoint-circle-trackpad",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:cirque-35": {
+      "mouser": {
+        "partKey": "periph:cirque-35",
+        "supplierId": "mouser",
+        "sku": "482-TM0350352024000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 19.4,
+        "unitPriceUsd": 20.95,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 19.4,
+            "unitPriceUsd": 20.95
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Cirque/TM035035-2024-000",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:cirque-35",
+        "supplierId": "splitkb",
+        "sku": "SKB-CIRQUE-35",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 24.95,
+        "unitPriceUsd": 26.95,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 24.95,
+            "unitPriceUsd": 26.95
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/cirque-glidepoint-circle-trackpad",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:cirque-40": {
+      "mouser": {
+        "partKey": "periph:cirque-40",
+        "supplierId": "mouser",
+        "sku": "482-TM0400402024000",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 20.8,
+        "unitPriceUsd": 22.46,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 20.8,
+            "unitPriceUsd": 22.46
+          }
+        ],
+        "productUrl": "https://www.mouser.com/ProductDetail/Cirque/TM040040-2024-000",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:cirque-40",
+        "supplierId": "splitkb",
+        "sku": "SKB-CIRQUE-40",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 26.95,
+        "unitPriceUsd": 29.11,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 26.95,
+            "unitPriceUsd": 29.11
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/cirque-glidepoint-circle-trackpad",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:ec11-encoder": {
+      "keycapsss": {
+        "partKey": "periph:ec11-encoder",
+        "supplierId": "keycapsss",
+        "sku": "KC-EC11",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.5,
+        "unitPriceUsd": 2.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.5,
+            "unitPriceUsd": 2.7
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/73/rotary-encoder-ec11",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "periph:ec11-encoder",
+        "supplierId": "lcsc",
+        "sku": "C470667",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 1.45,
+        "unitPriceUsd": 1.57,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.45,
+            "unitPriceUsd": 1.57
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Rotary-Encoders_ALPSALPINE-EC11E15244G1_C470667.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:ec11-encoder",
+        "supplierId": "splitkb",
+        "sku": "SKB-EC11",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.95,
+        "unitPriceUsd": 3.19,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.95,
+            "unitPriceUsd": 3.19
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/rotary-encoder",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:ec11-knob-alu": {
+      "keygem": {
+        "partKey": "periph:ec11-knob-alu",
+        "supplierId": "keygem",
+        "sku": "KG-KNOB-ALU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.5,
+        "unitPriceUsd": 4.86,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.5,
+            "unitPriceUsd": 4.86
+          }
+        ],
+        "productUrl": "https://keygem.com/products/rotary-encoder-knob",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:ec11-knob-alu",
+        "supplierId": "splitkb",
+        "sku": "SKB-KNOB-ALU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.95,
+        "unitPriceUsd": 4.27,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.95,
+            "unitPriceUsd": 4.27
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/anodized-rotary-encoder-knob",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:nice-view": {
+      "keycapsss": {
+        "partKey": "periph:nice-view",
+        "supplierId": "keycapsss",
+        "sku": "KC-NICE-VIEW",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 21.9,
+        "unitPriceUsd": 23.65,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 21.9,
+            "unitPriceUsd": 23.65
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/215/nice-view-display",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:nice-view",
+        "supplierId": "splitkb",
+        "sku": "SKB-NICE-VIEW",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 21.95,
+        "unitPriceUsd": 23.71,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 21.95,
+            "unitPriceUsd": 23.71
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/nice-view",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:oled-ssd1306-091": {
+      "gotronic": {
+        "partKey": "periph:oled-ssd1306-091",
+        "supplierId": "gotronic",
+        "sku": "GT-OLED-091",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 5.9,
+        "unitPriceUsd": 6.37,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 5.9,
+            "unitPriceUsd": 6.37
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-afficheur-oled-0-91-i2c-26502.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keycapsss": {
+        "partKey": "periph:oled-ssd1306-091",
+        "supplierId": "keycapsss",
+        "sku": "KC-OLED-091",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.5,
+        "unitPriceUsd": 4.86,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.5,
+            "unitPriceUsd": 4.86
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/63/0.91-oled-display",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:oled-ssd1306-091",
+        "supplierId": "splitkb",
+        "sku": "SKB-OLED-091",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.95,
+        "unitPriceUsd": 5.35,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.95,
+            "unitPriceUsd": 5.35
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/oled-display",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:oled-ssd1306-096": {
+      "gotronic": {
+        "partKey": "periph:oled-ssd1306-096",
+        "supplierId": "gotronic",
+        "sku": "GT-OLED-096",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.5,
+        "unitPriceUsd": 7.02,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.5,
+            "unitPriceUsd": 7.02
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-afficheur-oled-0-96-i2c-26504.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "periph:oled-ssd1306-096",
+        "supplierId": "thepihut",
+        "sku": "TPH-OLED-096",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.2,
+        "unitPriceUsd": 6.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.2,
+            "unitPriceUsd": 6.7
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/0-96-i2c-oled-display-module",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:pimoroni-trackball-i2c": {
+      "gotronic": {
+        "partKey": "periph:pimoroni-trackball-i2c",
+        "supplierId": "gotronic",
+        "sku": "GT-PIM447",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 24.9,
+        "unitPriceUsd": 26.89,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 24.9,
+            "unitPriceUsd": 26.89
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-module-trackball-i2c-pim447-31485.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "periph:pimoroni-trackball-i2c",
+        "supplierId": "pimoroni",
+        "sku": "PIM447",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 22.9,
+        "unitPriceUsd": 24.73,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 22.9,
+            "unitPriceUsd": 24.73
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/trackball-breakout",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "periph:pimoroni-trackball-i2c",
+        "supplierId": "thepihut",
+        "sku": "PIM447",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 23.5,
+        "unitPriceUsd": 25.38,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 23.5,
+            "unitPriceUsd": 25.38
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/trackball-breakout",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:pmw-lens-lm19": {
+      "keycapsss": {
+        "partKey": "periph:pmw-lens-lm19",
+        "supplierId": "keycapsss",
+        "sku": "KC-LM19-LENS",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 2.8,
+        "unitPriceUsd": 3.02,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.8,
+            "unitPriceUsd": 3.02
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/196/lm19-lsi-lens",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      },
+      "splitkb": {
+        "partKey": "periph:pmw-lens-lm19",
+        "supplierId": "splitkb",
+        "sku": "SKB-LM19-LENS",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 2.95,
+        "unitPriceUsd": 3.19,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.95,
+            "unitPriceUsd": 3.19
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/lm19-lsi-lens",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "periph:pmw3360-module": {
+      "keycapsss": {
+        "partKey": "periph:pmw3360-module",
+        "supplierId": "keycapsss",
+        "sku": "KC-PMW3360",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 18.9,
+        "unitPriceUsd": 20.41,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 18.9,
+            "unitPriceUsd": 20.41
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/195/pmw3360-optical-sensor-module",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      },
+      "splitkb": {
+        "partKey": "periph:pmw3360-module",
+        "supplierId": "splitkb",
+        "sku": "SKB-PMW3360",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 19.95,
+        "unitPriceUsd": 21.55,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 19.95,
+            "unitPriceUsd": 21.55
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/pmw3360-sensor-pcb",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "periph:pmw3389-module": {
+      "splitkb": {
+        "partKey": "periph:pmw3389-module",
+        "supplierId": "splitkb",
+        "sku": "SKB-PMW3389",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 24.95,
+        "unitPriceUsd": 26.95,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 24.95,
+            "unitPriceUsd": 26.95
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/pmw3389-sensor-pcb",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "periph:trackball-sphere-25mm": {
+      "splitkb": {
+        "partKey": "periph:trackball-sphere-25mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-TB-25MM",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 11.9,
+        "unitPriceUsd": 12.85,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 11.9,
+            "unitPriceUsd": 12.85
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/25mm-trackball-sphere",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "periph:trackball-sphere-34mm": {
+      "keycapsss": {
+        "partKey": "periph:trackball-sphere-34mm",
+        "supplierId": "keycapsss",
+        "sku": "KC-TB-34MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.5,
+        "unitPriceUsd": 15.66,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.5,
+            "unitPriceUsd": 15.66
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/197/34mm-trackball-ball",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "periph:trackball-sphere-34mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-TB-34MM",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.95,
+        "unitPriceUsd": 16.15,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.95,
+            "unitPriceUsd": 16.15
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/34mm-trackball-sphere",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "periph:trackball-sphere-38mm": {
+      "splitkb": {
+        "partKey": "periph:trackball-sphere-38mm",
+        "supplierId": "splitkb",
+        "sku": "SKB-TB-38MM",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 17.5,
+        "unitPriceUsd": 18.9,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 17.5,
+            "unitPriceUsd": 18.9
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/38mm-trackball-sphere",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "sbc:cable-jst-sh-usb": {
+      "gotronic": {
+        "partKey": "sbc:cable-jst-sh-usb",
+        "supplierId": "gotronic",
+        "sku": "GT-JST-SH-4P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.9,
+        "unitPriceUsd": 3.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.9,
+            "unitPriceUsd": 3.13
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-cable-jst-sh-4-broches-33210.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "sbc:cable-jst-sh-usb",
+        "supplierId": "pimoroni",
+        "sku": "CAB0206",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.5,
+        "unitPriceUsd": 2.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.5,
+            "unitPriceUsd": 2.7
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/jst-sh-cable-qwiic-stemma-qt-compatible",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:cable-uart-4pin": {
+      "gotronic": {
+        "partKey": "sbc:cable-uart-4pin",
+        "supplierId": "gotronic",
+        "sku": "GT-DUPONT-4P",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.5,
+        "unitPriceUsd": 1.62,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.5,
+            "unitPriceUsd": 1.62
+          }
+        ],
+        "productUrl": "https://www.gotronic.fr/art-cordon-dupont-4-voies-26410.htm",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:custom": {
+      "kubii": {
+        "partKey": "sbc:custom",
+        "supplierId": "kubii",
+        "sku": "KUB-CUSTOM-SBC",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 55,
+        "unitPriceUsd": 59.4,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 55,
+            "unitPriceUsd": 59.4
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/13-cartes-raspberry-pi",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "sbc:fan-30mm-5v": {
+      "kubii": {
+        "partKey": "sbc:fan-30mm-5v",
+        "supplierId": "kubii",
+        "sku": "KUB-RPI5-COOLER",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.5,
+        "unitPriceUsd": 7.02,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.5,
+            "unitPriceUsd": 7.02
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/refroidissement/4138-active-cooler-raspberry-pi-5-5056561803357.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:fan-30mm-5v",
+        "supplierId": "thepihut",
+        "sku": "SC1148",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 6.2,
+        "unitPriceUsd": 6.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 6.2,
+            "unitPriceUsd": 6.7
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-5-active-cooler",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:fan-40mm-5v": {
+      "kubii": {
+        "partKey": "sbc:fan-40mm-5v",
+        "supplierId": "kubii",
+        "sku": "KUB-FAN-40MM-5V",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.9,
+        "unitPriceUsd": 16.09,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.9,
+            "unitPriceUsd": 16.09
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/refroidissement/3150-ventilateur-40mm-5v-silencieux.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:fan-40mm-5v",
+        "supplierId": "thepihut",
+        "sku": "TPH-FAN-4010-5V",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 15.5,
+        "unitPriceUsd": 16.74,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 15.5,
+            "unitPriceUsd": 16.74
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/noctua-nf-a4x10-5v-pwm-fan",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:heatsink-passive-alu": {
+      "kubii": {
+        "partKey": "sbc:heatsink-passive-alu",
+        "supplierId": "kubii",
+        "sku": "KUB-HS-ALU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.9,
+        "unitPriceUsd": 5.29,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.9,
+            "unitPriceUsd": 5.29
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/refroidissement/2990-kit-radiateurs-aluminium-pour-raspberry-pi.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:heatsink-passive-alu",
+        "supplierId": "thepihut",
+        "sku": "TPH-HS-ALU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.5,
+        "unitPriceUsd": 4.86,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.5,
+            "unitPriceUsd": 4.86
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/aluminium-heatsink-set",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:microsd-64gb-a2": {
+      "kubii": {
+        "partKey": "sbc:microsd-64gb-a2",
+        "supplierId": "kubii",
+        "sku": "KUB-SD-64GB-A2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 12.9,
+        "unitPriceUsd": 13.93,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 12.9,
+            "unitPriceUsd": 13.93
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-sd/3890-carte-microsd-64go-a2.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:microsd-64gb-a2",
+        "supplierId": "thepihut",
+        "sku": "RPI-SD-64GB-A2",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 13.5,
+        "unitPriceUsd": 14.58,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 13.5,
+            "unitPriceUsd": 14.58
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-official-microsd-card-a2",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:nvme-hat-m2": {
+      "kubii": {
+        "partKey": "sbc:nvme-hat-m2",
+        "supplierId": "kubii",
+        "sku": "KUB-RPI-M2-HAT",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.5,
+        "unitPriceUsd": 15.66,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.5,
+            "unitPriceUsd": 15.66
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-d-extension/4298-raspberry-pi-m2-hat.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "sbc:nvme-hat-m2",
+        "supplierId": "pimoroni",
+        "sku": "PIM699",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 16.5,
+        "unitPriceUsd": 17.82,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 16.5,
+            "unitPriceUsd": 17.82
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/nvme-base",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:psu-usbc-pd-15w": {
+      "kubii": {
+        "partKey": "sbc:psu-usbc-pd-15w",
+        "supplierId": "kubii",
+        "sku": "KUB-PSU-15W-EU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 9.9,
+        "unitPriceUsd": 10.69,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 9.9,
+            "unitPriceUsd": 10.69
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/alimentations-usb-c/2776-alimentation-officielle-usb-c-51v-3a-pour-raspberry-pi-4-noir-eu-0765756931229.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:psu-usbc-pd-15w",
+        "supplierId": "thepihut",
+        "sku": "RPI4-PSU-15W",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 9.5,
+        "unitPriceUsd": 10.26,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 9.5,
+            "unitPriceUsd": 10.26
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-15w-usb-c-power-supply",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:psu-usbc-pd-27w": {
+      "kubii": {
+        "partKey": "sbc:psu-usbc-pd-27w",
+        "supplierId": "kubii",
+        "sku": "KUB-PSU-27W-EU",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.9,
+        "unitPriceUsd": 16.09,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.9,
+            "unitPriceUsd": 16.09
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/alimentations-usb-c/4136-alimentation-officielle-usb-c-27w-pour-raspberry-pi-5-noir-eu-5056561803371.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:psu-usbc-pd-27w",
+        "supplierId": "thepihut",
+        "sku": "SC1154",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 14.5,
+        "unitPriceUsd": 15.66,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 14.5,
+            "unitPriceUsd": 15.66
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-27w-usb-c-power-supply",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:radxa-zero-3w": {
+      "kubii": {
+        "partKey": "sbc:radxa-zero-3w",
+        "supplierId": "kubii",
+        "sku": "KUB-RADXA-Z3W",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 34.9,
+        "unitPriceUsd": 37.69,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 34.9,
+            "unitPriceUsd": 37.69
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-alternatives/4240-radxa-zero-3w.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:rpi-4b": {
+      "kubii": {
+        "partKey": "sbc:rpi-4b",
+        "supplierId": "kubii",
+        "sku": "KUB-RPI4-4GB",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 62.9,
+        "unitPriceUsd": 67.93,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 62.9,
+            "unitPriceUsd": 67.93
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-raspberry-pi/2772-nouveau-raspberry-pi-4-modele-b-4gb-0765756931182.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:rpi-4b",
+        "supplierId": "thepihut",
+        "sku": "RPI4-4GB",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 61.5,
+        "unitPriceUsd": 66.42,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 61.5,
+            "unitPriceUsd": 66.42
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-4-model-b?variant=20064052740158",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:rpi-5": {
+      "kubii": {
+        "partKey": "sbc:rpi-5",
+        "supplierId": "kubii",
+        "sku": "KUB-RPI5-8GB",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 89.9,
+        "unitPriceUsd": 97.09,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 89.9,
+            "unitPriceUsd": 97.09
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-raspberry-pi/4134-raspberry-pi-5-8gb-5056561803326.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "sbc:rpi-5",
+        "supplierId": "pimoroni",
+        "sku": "SC1112",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 89,
+        "unitPriceUsd": 96.12,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 89,
+            "unitPriceUsd": 96.12
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/raspberry-pi-5?variant=41044580139091",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:rpi-5",
+        "supplierId": "thepihut",
+        "sku": "SC1112",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 88.5,
+        "unitPriceUsd": 95.58,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 88.5,
+            "unitPriceUsd": 95.58
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:rpi-cm4-nano": {
+      "kubii": {
+        "partKey": "sbc:rpi-cm4-nano",
+        "supplierId": "kubii",
+        "sku": "KUB-CM4-NANO",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 74,
+        "unitPriceUsd": 79.92,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 74,
+            "unitPriceUsd": 79.92
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-d-extension/3635-carte-d-extension-nano-base-b-pour-cm4.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:rpi-cm4-nano",
+        "supplierId": "thepihut",
+        "sku": "WS-CM4-NANO-B",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 75.5,
+        "unitPriceUsd": 81.54,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 75.5,
+            "unitPriceUsd": 81.54
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/nano-base-board-b-for-raspberry-pi-compute-module-4",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "sbc:rpi-cm5-nano": {
+      "kubii": {
+        "partKey": "sbc:rpi-cm5-nano",
+        "supplierId": "kubii",
+        "sku": "KUB-CM5-NANO",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 96,
+        "unitPriceUsd": 103.68,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 96,
+            "unitPriceUsd": 103.68
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/compute-module/4500-raspberry-pi-cm5-nano-base.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      },
+      "thepihut": {
+        "partKey": "sbc:rpi-cm5-nano",
+        "supplierId": "thepihut",
+        "sku": "TPH-CM5-NANO",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 98,
+        "unitPriceUsd": 105.84,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 98,
+            "unitPriceUsd": 105.84
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-compute-module-5",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "sbc:rpi-zero-2w": {
+      "kubii": {
+        "partKey": "sbc:rpi-zero-2w",
+        "supplierId": "kubii",
+        "sku": "KUB-RPI-ZERO-2W",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 18.9,
+        "unitPriceUsd": 20.41,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 18.9,
+            "unitPriceUsd": 20.41
+          }
+        ],
+        "productUrl": "https://www.kubii.com/fr/cartes-raspberry-pi/3464-raspberry-pi-zero-2-w-0652508442181.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "pimoroni": {
+        "partKey": "sbc:rpi-zero-2w",
+        "supplierId": "pimoroni",
+        "sku": "PIM595",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 18.6,
+        "unitPriceUsd": 20.09,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 18.6,
+            "unitPriceUsd": 20.09
+          }
+        ],
+        "productUrl": "https://shop.pimoroni.com/products/raspberry-pi-zero-2-w",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "thepihut": {
+        "partKey": "sbc:rpi-zero-2w",
+        "supplierId": "thepihut",
+        "sku": "RPI-ZERO-2W",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 18.5,
+        "unitPriceUsd": 19.98,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 18.5,
+            "unitPriceUsd": 19.98
+          }
+        ],
+        "productUrl": "https://thepihut.com/products/raspberry-pi-zero-2",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "socket:choc-v1-hotswap": {
+      "42keebs": {
+        "partKey": "socket:choc-v1-hotswap",
+        "supplierId": "42keebs",
+        "sku": "42K-HS-CHOC",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.17,
+        "unitPriceUsd": 0.184,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.17,
+            "unitPriceUsd": 0.184
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hotswap-sockets/kailh-choc-hotswap-sockets/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "socket:choc-v1-hotswap",
+        "supplierId": "lcsc",
+        "sku": "C2803348",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.1,
+        "unitPriceUsd": 0.108,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.1,
+            "unitPriceUsd": 0.108
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.085,
+            "unitPriceUsd": 0.092
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.075,
+            "unitPriceUsd": 0.081
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Key-Switch-Sockets_Kailh-CPG135001S30_C2803348.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "socket:choc-v1-hotswap",
+        "supplierId": "splitkb",
+        "sku": "SKB-CHOC-HS",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.19,
+        "unitPriceUsd": 0.205,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.19,
+            "unitPriceUsd": 0.205
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/kailh-low-profile-choc-hotswap-sockets",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "socket:mx-hotswap": {
+      "42keebs": {
+        "partKey": "socket:mx-hotswap",
+        "supplierId": "42keebs",
+        "sku": "42K-HS-MX",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.15,
+        "unitPriceUsd": 0.162,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.15,
+            "unitPriceUsd": 0.162
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/hotswap-sockets/kailh-mx-hotswap-sockets/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "socket:mx-hotswap",
+        "supplierId": "keygem",
+        "sku": "KG-KAILH-MX-HS",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.18,
+        "unitPriceUsd": 0.195,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.18,
+            "unitPriceUsd": 0.195
+          },
+          {
+            "minQty": 70,
+            "unitPriceEur": 0.15,
+            "unitPriceUsd": 0.162
+          }
+        ],
+        "productUrl": "https://keygem.com/products/kailh-hot-swap-pcb-sockets",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "socket:mx-hotswap",
+        "supplierId": "lcsc",
+        "sku": "C2803347",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.1,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.1
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.075,
+            "unitPriceUsd": 0.081
+          },
+          {
+            "minQty": 100,
+            "unitPriceEur": 0.065,
+            "unitPriceUsd": 0.07
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Key-Switch-Sockets_Kailh-CPG151101S11_C2803347.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:cherry-pcb-2u": {
+      "42keebs": {
+        "partKey": "stab:cherry-pcb-2u",
+        "supplierId": "42keebs",
+        "sku": "42K-STAB-PCB-2U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.2,
+        "unitPriceUsd": 2.38,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.2,
+            "unitPriceUsd": 2.38
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/stabilizers/cherry-pcb-mount-2u/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "stab:cherry-pcb-2u",
+        "supplierId": "keygem",
+        "sku": "KG-STAB-PCB-2U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.5,
+        "unitPriceUsd": 3.8,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.5,
+            "unitPriceUsd": 3.8
+          }
+        ],
+        "productUrl": "https://keygem.com/products/durock-v2-pcb-mount-screw-in-stabilizer-2u",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:cherry-pcb-625u": {
+      "42keebs": {
+        "partKey": "stab:cherry-pcb-625u",
+        "supplierId": "42keebs",
+        "sku": "42K-STAB-PCB-625U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.9,
+        "unitPriceUsd": 3.13,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.9,
+            "unitPriceUsd": 3.13
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/stabilizers/cherry-pcb-mount-6-25u/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "stab:cherry-pcb-625u",
+        "supplierId": "keygem",
+        "sku": "KG-STAB-PCB-625U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.5,
+        "unitPriceUsd": 4.86,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.5,
+            "unitPriceUsd": 4.86
+          }
+        ],
+        "productUrl": "https://keygem.com/products/durock-v2-pcb-mount-screw-in-stabilizer-6-25u",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:cherry-pcb-7u": {
+      "keygem": {
+        "partKey": "stab:cherry-pcb-7u",
+        "supplierId": "keygem",
+        "sku": "KG-STAB-PCB-7U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 4.6,
+        "unitPriceUsd": 4.97,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 4.6,
+            "unitPriceUsd": 4.97
+          }
+        ],
+        "productUrl": "https://keygem.com/products/durock-v2-pcb-mount-screw-in-stabilizer-7u",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "oblotzky": {
+        "partKey": "stab:cherry-pcb-7u",
+        "supplierId": "oblotzky",
+        "sku": "OBL-STAEBIES-7U",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 5.2,
+        "unitPriceUsd": 5.62,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 5.2,
+            "unitPriceUsd": 5.62
+          }
+        ],
+        "productUrl": "https://oblotzky.industries/products/staebies-v2-1-nylon",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "stab:cherry-plate-2u": {
+      "42keebs": {
+        "partKey": "stab:cherry-plate-2u",
+        "supplierId": "42keebs",
+        "sku": "42K-STAB-PLATE-2U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.9,
+        "unitPriceUsd": 2.05,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.9,
+            "unitPriceUsd": 2.05
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/stabilizers/plate-mount-2u/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "stab:cherry-plate-2u",
+        "supplierId": "keygem",
+        "sku": "KG-STAB-PLATE-2U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.5,
+        "unitPriceUsd": 2.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.5,
+            "unitPriceUsd": 2.7
+          }
+        ],
+        "productUrl": "https://keygem.com/products/durock-plate-mounted-stabilizer",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:cherry-plate-625u": {
+      "42keebs": {
+        "partKey": "stab:cherry-plate-625u",
+        "supplierId": "42keebs",
+        "sku": "42K-STAB-PLATE-625U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.5,
+        "unitPriceUsd": 2.7,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.5,
+            "unitPriceUsd": 2.7
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/stabilizers/plate-mount-6-25u/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "stab:cherry-plate-625u",
+        "supplierId": "keygem",
+        "sku": "KG-STAB-PLATE-625U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 3.1,
+        "unitPriceUsd": 3.35,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 3.1,
+            "unitPriceUsd": 3.35
+          }
+        ],
+        "productUrl": "https://keygem.com/products/durock-plate-mounted-stabilizer",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:choc-2u": {
+      "splitkb": {
+        "partKey": "stab:choc-2u",
+        "supplierId": "splitkb",
+        "sku": "SKB-CHOC-STAB-2U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 1.95,
+        "unitPriceUsd": 2.1,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.95,
+            "unitPriceUsd": 2.1
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/kailh-choc-stabilizers",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:choc-625u": {
+      "splitkb": {
+        "partKey": "stab:choc-625u",
+        "supplierId": "splitkb",
+        "sku": "SKB-CHOC-STAB-625U",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 2.45,
+        "unitPriceUsd": 2.65,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.45,
+            "unitPriceUsd": 2.65
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/kailh-choc-stabilizers",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "stab:costar-2u": {
+      "keycapsss": {
+        "partKey": "stab:costar-2u",
+        "supplierId": "keycapsss",
+        "sku": "KC-COSTAR-2U",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 1.9,
+        "unitPriceUsd": 2.05,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 1.9,
+            "unitPriceUsd": 2.05
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/52/costar-stabilizer-2u",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "stab:costar-625u": {
+      "keycapsss": {
+        "partKey": "stab:costar-625u",
+        "supplierId": "keycapsss",
+        "sku": "KC-COSTAR-625U",
+        "stockStatus": "low_stock",
+        "stockQty": 18,
+        "currency": "EUR",
+        "unitPriceEur": 2.4,
+        "unitPriceUsd": 2.6,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 2.4,
+            "unitPriceUsd": 2.6
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/parts/53/costar-stabilizer-6.25u",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 5
+      }
+    },
+    "switch:choc-v1-lowprofile": {
+      "keycapsss": {
+        "partKey": "switch:choc-v1-lowprofile",
+        "supplierId": "keycapsss",
+        "sku": "KC-CHOC-V1",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.49,
+        "unitPriceUsd": 0.53,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.49,
+            "unitPriceUsd": 0.53
+          }
+        ],
+        "productUrl": "https://keycapsss.com/keyboard-parts/switches/104/kailh-low-profile-choc-switches",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "switch:choc-v1-lowprofile",
+        "supplierId": "splitkb",
+        "sku": "SKB-CHOC-V1",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.45,
+        "unitPriceUsd": 0.49,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.45,
+            "unitPriceUsd": 0.49
+          },
+          {
+            "minQty": 50,
+            "unitPriceEur": 0.4,
+            "unitPriceUsd": 0.43
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/kailh-low-profile-choc-switches",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "switch:mx-mechanical": {
+      "42keebs": {
+        "partKey": "switch:mx-mechanical",
+        "supplierId": "42keebs",
+        "sku": "42K-SW-MX",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.3,
+        "unitPriceUsd": 0.32,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.3,
+            "unitPriceUsd": 0.32
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/switches/gateron-milky-yellow-pro/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "keygem": {
+        "partKey": "switch:mx-mechanical",
+        "supplierId": "keygem",
+        "sku": "KG-GAT-MILKY-PRO",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.32,
+        "unitPriceUsd": 0.35,
+        "priceBreaks": [
+          {
+            "minQty": 10,
+            "unitPriceEur": 0.32,
+            "unitPriceUsd": 0.35
+          },
+          {
+            "minQty": 70,
+            "unitPriceEur": 0.29,
+            "unitPriceUsd": 0.31
+          },
+          {
+            "minQty": 110,
+            "unitPriceEur": 0.27,
+            "unitPriceUsd": 0.29
+          }
+        ],
+        "productUrl": "https://keygem.com/products/gateron-ks-3-milky-pro-yellow-switch",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "oblotzky": {
+        "partKey": "switch:mx-mechanical",
+        "supplierId": "oblotzky",
+        "sku": "OBL-CHERRY-MX2A",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.45,
+        "unitPriceUsd": 0.49,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.45,
+            "unitPriceUsd": 0.49
+          }
+        ],
+        "productUrl": "https://oblotzky.industries/products/cherry-mx2a-switches",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "switch:reset-tactile": {
+      "42keebs": {
+        "partKey": "switch:reset-tactile",
+        "supplierId": "42keebs",
+        "sku": "42K-RESET-SMD",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.25,
+        "unitPriceUsd": 0.27,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.25,
+            "unitPriceUsd": 0.27
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/components/smd-reset-switch/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "switch:reset-tactile",
+        "supplierId": "lcsc",
+        "sku": "C318884",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.04,
+        "unitPriceUsd": 0.043,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.04,
+            "unitPriceUsd": 0.043
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Tactile-Switches_XKB-Connection-TS-1187A-B-A-B_C318884.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "switch:reset-tactile",
+        "supplierId": "splitkb",
+        "sku": "SKB-RESET-SW",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.35,
+        "unitPriceUsd": 0.38,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.35,
+            "unitPriceUsd": 0.38
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/tactile-switch",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    },
+    "switch:spdt-slide": {
+      "42keebs": {
+        "partKey": "switch:spdt-slide",
+        "supplierId": "42keebs",
+        "sku": "42K-PWR-SLIDE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.49,
+        "unitPriceUsd": 0.53,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.49,
+            "unitPriceUsd": 0.53
+          }
+        ],
+        "productUrl": "https://42keebs.eu/shop/parts/components/power-slide-switch/",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "lcsc": {
+        "partKey": "switch:spdt-slide",
+        "supplierId": "lcsc",
+        "sku": "C431540",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "USD",
+        "unitPriceEur": 0.09,
+        "unitPriceUsd": 0.097,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.09,
+            "unitPriceUsd": 0.097
+          }
+        ],
+        "productUrl": "https://www.lcsc.com/product-detail/Slide-Switches_SHOU-HAN-MSK12C02-G_C431540.html",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      },
+      "splitkb": {
+        "partKey": "switch:spdt-slide",
+        "supplierId": "splitkb",
+        "sku": "SKB-PWR-SLIDE",
+        "stockStatus": "in_stock",
+        "stockQty": 250,
+        "currency": "EUR",
+        "unitPriceEur": 0.75,
+        "unitPriceUsd": 0.81,
+        "priceBreaks": [
+          {
+            "minQty": 1,
+            "unitPriceEur": 0.75,
+            "unitPriceUsd": 0.81
+          }
+        ],
+        "productUrl": "https://splitkb.com/products/smd-power-switch",
+        "freshness": "snapshot",
+        "fetchedAt": "2026-12-19T11:48:19.198Z",
+        "providerName": "KeyForge Baseline Snapshot",
+        "leadTimeDays": 3
+      }
+    }
+  }
+}

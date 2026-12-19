@@ -1,4 +1,7 @@
 import {
+  type BomOverride,
+  type BomOverrideInput,
+  BomOverrideSchema,
   type CaseConfig,
   CaseConfigSchema,
   createProjectFromPreset,
@@ -20,6 +23,7 @@ import {
   parseKleRaw,
   type SbcConfig,
   type SerializeKleOptions,
+  type SourcingPreferences,
   serializeKleLayout,
   slugifyProjectName,
   solveHardwarePlan,
@@ -691,6 +695,114 @@ export function updateCaseConfig(patch: Partial<CaseConfig>): void {
 export function resetCaseConfig(): void {
   const nextCase = CaseConfigSchema.parse({});
   commitCaseConfig(nextCase);
+}
+
+export type BomOverrideUpsertInput = Omit<BomOverrideInput, 'id'> & { id?: string };
+
+function cloneSourcingPreferences(prefs: SourcingPreferences): SourcingPreferences {
+  return {
+    ...prefs,
+    preferredSuppliers: [...prefs.preferredSuppliers],
+  };
+}
+
+function cloneBomOverride(ov: BomOverride): BomOverride {
+  return {
+    ...ov,
+  };
+}
+
+export function updateSourcingPreferences(patch: Partial<SourcingPreferences>): void {
+  const current = cloneSourcingPreferences(projectState.project.sourcingPreferences);
+  const nextPrefs: SourcingPreferences = {
+    ...current,
+    ...patch,
+    preferredSuppliers: patch.preferredSuppliers
+      ? [...patch.preferredSuppliers]
+      : current.preferredSuppliers,
+    spareMarginPercent: clampFiniteRange(
+      patch.spareMarginPercent,
+      current.spareMarginPercent,
+      0,
+      100,
+    ),
+    pcbQuantity: clampIntRange(patch.pcbQuantity, current.pcbQuantity, 1, 100),
+  };
+
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    sourcingPreferences: nextPrefs,
+  };
+  projectState.activePresetId = 'custom';
+}
+
+function makeStableOverrideId(partKey: string): string {
+  const slug = partKey
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return `ov-${slug || 'item'}`;
+}
+
+export function upsertBomOverride(override: BomOverrideUpsertInput): BomOverride {
+  const partKey = override.partKey.trim();
+  const currentOverrides = projectState.project.bomOverrides.map(cloneBomOverride);
+  const existingIdx = currentOverrides.findIndex((item) => item.partKey === partKey);
+  const existing = existingIdx >= 0 ? currentOverrides[existingIdx] : undefined;
+
+  const mergedCandidate: BomOverrideInput = {
+    ...(existing ? existing : {}),
+    ...override,
+    id: override.id?.trim() || existing?.id || makeStableOverrideId(partKey),
+    partKey,
+    excluded: override.excluded ?? existing?.excluded ?? false,
+    notes: override.notes ?? existing?.notes ?? '',
+  };
+
+  const parsed = BomOverrideSchema.parse(mergedCandidate);
+  if (existingIdx >= 0) {
+    currentOverrides[existingIdx] = parsed;
+  } else {
+    currentOverrides.push(parsed);
+  }
+
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    bomOverrides: currentOverrides,
+  };
+  projectState.activePresetId = 'custom';
+  return parsed;
+}
+
+export function removeBomOverride(partKey: string): void {
+  const target = partKey.trim();
+  const currentOverrides = projectState.project.bomOverrides.map(cloneBomOverride);
+  const filtered = currentOverrides.filter((item) => item.partKey !== target);
+  if (filtered.length === currentOverrides.length) {
+    return;
+  }
+
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    bomOverrides: filtered,
+  };
+  projectState.activePresetId = 'custom';
+}
+
+export function clearBomOverrides(): void {
+  if (projectState.project.bomOverrides.length === 0) {
+    return;
+  }
+  projectState.project = {
+    ...projectState.project,
+    updatedAt: new Date().toISOString(),
+    bomOverrides: [],
+  };
+  projectState.activePresetId = 'custom';
 }
 
 function buildSolvedUpdate(

@@ -16,6 +16,8 @@ export { WorkshopId } from "./global/app-store";
 export namespace Components {
     interface KfApp {
     }
+    interface KfBomStudio {
+    }
     interface KfCaseStudio {
     }
     interface KfFeaturesPanel {
@@ -128,6 +130,12 @@ declare global {
         prototype: HTMLKfAppElement;
         new (): HTMLKfAppElement;
     };
+    interface HTMLKfBomStudioElement extends Components.KfBomStudio, HTMLStencilElement {
+    }
+    var HTMLKfBomStudioElement: {
+        prototype: HTMLKfBomStudioElement;
+        new (): HTMLKfBomStudioElement;
+    };
     interface HTMLKfCaseStudioElement extends Components.KfCaseStudio, HTMLStencilElement {
     }
     var HTMLKfCaseStudioElement: {
@@ -202,6 +210,7 @@ declare global {
     };
     interface HTMLElementTagNameMap {
         "kf-app": HTMLKfAppElement;
+        "kf-bom-studio": HTMLKfBomStudioElement;
         "kf-case-studio": HTMLKfCaseStudioElement;
         "kf-features-panel": HTMLKfFeaturesPanelElement;
         "kf-key-canvas": HTMLKfKeyCanvasElement;
@@ -216,6 +225,8 @@ declare global {
 }
 declare namespace LocalJSX {
     interface KfApp {
+    }
+    interface KfBomStudio {
     }
     interface KfCaseStudio {
     }
@@ -341,6 +352,7 @@ declare namespace LocalJSX {
 
     interface IntrinsicElements {
         "kf-app": KfApp;
+        "kf-bom-studio": KfBomStudio;
         "kf-case-studio": KfCaseStudio;
         "kf-features-panel": KfFeaturesPanel;
         "kf-key-canvas": KfKeyCanvas;
@@ -358,6 +370,7 @@ declare module "@stencil/core" {
     export namespace JSX {
         interface IntrinsicElements {
             "kf-app": LocalJSX.IntrinsicElements["kf-app"] & JSXBase.HTMLAttributes<HTMLKfAppElement>;
+            "kf-bom-studio": LocalJSX.IntrinsicElements["kf-bom-studio"] & JSXBase.HTMLAttributes<HTMLKfBomStudioElement>;
             "kf-case-studio": LocalJSX.IntrinsicElements["kf-case-studio"] & JSXBase.HTMLAttributes<HTMLKfCaseStudioElement>;
             "kf-features-panel": LocalJSX.IntrinsicElements["kf-features-panel"] & JSXBase.HTMLAttributes<HTMLKfFeaturesPanelElement>;
             "kf-key-canvas": LocalJSX.IntrinsicElements["kf-key-canvas"] & JSXBase.HTMLAttributes<HTMLKfKeyCanvasElement>;

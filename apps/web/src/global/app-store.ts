@@ -104,7 +104,7 @@ export const WORKSHOPS: readonly WorkshopDefinition[] = [
     id: 'bom',
     label: 'BOM & Live Pricing',
     shortLabel: 'BOM',
-    milestone: 'PR #08 — Parts Sourcing & Real-Time Cost Estimator',
+    milestone: 'PR #13 — Real-Time Multi-Supplier Pricing, Sourcing Optimizer & BOM Studio',
     icon: 'barcode',
     summary:
       'Compile complete bills of materials across switches, diodes, MCUs, PCB fab, and CNC/print quotes.',
