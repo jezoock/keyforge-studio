@@ -80,8 +80,14 @@ export class KfApp {
     const isPlateStudio = state.activeWorkshop === 'plates';
     const isPcbStudio = state.activeWorkshop === 'pcb';
     const isCaseStudio = state.activeWorkshop === 'case';
+    const isBomStudio = state.activeWorkshop === 'bom';
     const isFullbleed =
-      isLayoutEditor || isFeaturesPanel || isPlateStudio || isPcbStudio || isCaseStudio;
+      isLayoutEditor ||
+      isFeaturesPanel ||
+      isPlateStudio ||
+      isPcbStudio ||
+      isCaseStudio ||
+      isBomStudio;
 
     return (
       <Host
@@ -195,6 +201,8 @@ export class KfApp {
               <kf-pcb-studio />
             ) : isCaseStudio ? (
               <kf-case-studio />
+            ) : isBomStudio ? (
+              <kf-bom-studio />
             ) : (
               <ds-block section label={activeWorkshop.label} mods="full-width,kf-workshop-block">
                 <div slot="header" class="kf-workshop-header">

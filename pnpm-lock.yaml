@@ -212,6 +212,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@keyforge/bom-engine':
+        specifier: workspace:*
+        version: link:../../packages/bom-engine
       '@keyforge/case-engine':
         specifier: workspace:*
         version: link:../../packages/case-engine
@@ -227,6 +230,9 @@ importers:
       '@keyforge/platform':
         specifier: workspace:*
         version: link:../../packages/platform
+      '@keyforge/pricing-engine':
+        specifier: workspace:*
+        version: link:../../packages/pricing-engine
       '@stencil/core':
         specifier: ^4.45.2
         version: 4.45.6
@@ -357,6 +363,22 @@ importers:
       '@tauri-apps/plugin-http':
         specifier: ^2.4.0
         version: 2.10.0
+
+  packages/pricing-engine:
+    dependencies:
+      '@keyforge/bom-engine':
+        specifier: workspace:*
+        version: link:../bom-engine
+      '@keyforge/core-model':
+        specifier: workspace:*
+        version: link:../core-model
+      '@keyforge/platform':
+        specifier: workspace:*
+        version: link:../platform
+    devDependencies:
+      typescript:
+        specifier: ~5.8.3
+        version: 5.8.3
 
 packages:
 

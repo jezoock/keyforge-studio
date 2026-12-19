@@ -1,7 +1,12 @@
 pub mod local_tools;
+pub mod pricing_http;
 
 use local_tools::{
     exec_autorouter, exec_kicad_drc, exec_kicad_erc, exec_kicad_gerbers, LocalToolExecResult,
+};
+use pricing_http::{
+    delete_secret, execute_pricing_http_request, get_secret, store_secret, PricingHttpRequest,
+    PricingHttpResponse,
 };
 use serde::Serialize;
 use std::ffi::OsStr;
@@ -165,6 +170,28 @@ pub mod commands {
         };
         exec_autorouter(&engine, Path::new(&bin_path), &dsn_path, &ses_path)
     }
+
+    #[tauri::command]
+    pub async fn pricing_http_request(
+        request: PricingHttpRequest,
+    ) -> Result<PricingHttpResponse, String> {
+        execute_pricing_http_request(request).await
+    }
+
+    #[tauri::command]
+    pub fn keyring_get_secret(key: String) -> Result<Option<String>, String> {
+        get_secret(&key)
+    }
+
+    #[tauri::command]
+    pub fn keyring_set_secret(key: String, value: String) -> Result<(), String> {
+        store_secret(&key, &value)
+    }
+
+    #[tauri::command]
+    pub fn keyring_delete_secret(key: String) -> Result<(), String> {
+        delete_secret(&key)
+    }
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -179,7 +206,11 @@ pub fn run() {
             commands::run_local_kicad_erc,
             commands::run_local_kicad_drc,
             commands::run_local_kicad_gerbers,
-            commands::run_local_autorouter
+            commands::run_local_autorouter,
+            commands::pricing_http_request,
+            commands::keyring_get_secret,
+            commands::keyring_set_secret,
+            commands::keyring_delete_secret
         ])
         .run(tauri::generate_context!())
         .expect("error while running KeyForge Studio");

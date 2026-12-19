@@ -56,9 +56,75 @@ function extractFilename(filePath: string): string {
   return parts[parts.length - 1] || filePath;
 }
 
-export function createTauriPlatformAdapter(deps: TauriAdapterDeps = {}): PlatformBridge {
-  const secretStore = deps.secretStore ?? createNamespacedSecretStore();
+interface RustPricingHttpResponse {
+  status: number;
+  headers: Record<string, string>;
+  body: string;
+}
 
+function normalizeHeaders(headers?: HeadersInit): Record<string, string> {
+  const result: Record<string, string> = {};
+  if (!headers) {
+    return result;
+  }
+  if (headers instanceof Headers) {
+    headers.forEach((value, key) => {
+      result[key] = value;
+    });
+    return result;
+  }
+  if (Array.isArray(headers)) {
+    for (const [key, value] of headers) {
+      result[key] = value;
+    }
+    return result;
+  }
+  for (const [key, value] of Object.entries(headers)) {
+    result[key] = String(value);
+  }
+  return result;
+}
+
+export function createTauriKeyringSecretStore(
+  getInvoke: () => Promise<<T>(cmd: string, args?: Record<string, unknown>) => Promise<T>>,
+  fallbackStore: SecretStore = createNamespacedSecretStore(),
+): SecretStore {
+  return {
+    async get(key: string): Promise<string | null> {
+      try {
+        const invoke = await getInvoke();
+        const value = await invoke<string | null>('keyring_get_secret', { key });
+        if (value !== null && value !== undefined) {
+          return value;
+        }
+        return await fallbackStore.get(key);
+      } catch {
+        return fallbackStore.get(key);
+      }
+    },
+
+    async set(key: string, value: string): Promise<void> {
+      try {
+        const invoke = await getInvoke();
+        await invoke<void>('keyring_set_secret', { key, value });
+      } catch {
+        await fallbackStore.set(key, value);
+      }
+    },
+
+    async remove(key: string): Promise<void> {
+      try {
+        const invoke = await getInvoke();
+        await invoke<void>('keyring_delete_secret', { key });
+      } catch {
+        // Always clear fallback copy even if keyring fails.
+      }
+      await fallbackStore.remove(key);
+    },
+  };
+}
+
+export function createTauriPlatformAdapter(deps: TauriAdapterDeps = {}): PlatformBridge {
   const getInvoke = async () => {
     if (deps.invoke) {
       return deps.invoke;
@@ -66,6 +132,8 @@ export function createTauriPlatformAdapter(deps: TauriAdapterDeps = {}): Platfor
     const core = await import('@tauri-apps/api/core');
     return core.invoke;
   };
+
+  const secretStore = deps.secretStore ?? createTauriKeyringSecretStore(getInvoke);
 
   const getDialog = async () => {
     if (deps.saveDialog && deps.openDialog) {
@@ -149,6 +217,24 @@ export function createTauriPlatformAdapter(deps: TauriAdapterDeps = {}): Platfor
     async httpFetch(url: string, init?: RequestInit): Promise<Response> {
       const tauriFetch = await getFetch();
       return tauriFetch(url, init);
+    },
+
+    async pricingHttpFetch(url: string, init?: RequestInit): Promise<Response> {
+      const invoke = await getInvoke();
+      const method = (init?.method ?? 'GET').toUpperCase();
+      const body = typeof init?.body === 'string' ? init.body : undefined;
+      const result = await invoke<RustPricingHttpResponse>('pricing_http_request', {
+        request: {
+          url,
+          method,
+          headers: normalizeHeaders(init?.headers),
+          ...(body !== undefined ? { body } : {}),
+        },
+      });
+      return new Response(result.body, {
+        status: result.status,
+        headers: result.headers,
+      });
     },
 
     async detectLocalTools(): Promise<LocalToolsStatus> {
