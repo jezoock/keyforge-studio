@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T11:48:19.198Z",
+  "generatedAt": "2026-12-21T11:29:06.753Z",
   "eurToUsdRate": 1.08,
   "quotes": {
     "bat:18650-holder": {
@@ -283,24 +283,23 @@
       "pimoroni": {
         "partKey": "bat:lipo-603048-1000",
         "supplierId": "pimoroni",
-        "sku": "PIM-LIPO-1000",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "BAT0002",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 11.5,
-        "unitPriceUsd": 12.42,
+        "unitPriceEur": 4.25,
+        "unitPriceUsd": 4.59,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 11.5,
-            "unitPriceUsd": 12.42
+            "unitPriceEur": 4.25,
+            "unitPriceUsd": 4.59
           }
         ],
-        "productUrl": "https://shop.pimoroni.com/products/lipo-battery-pack?variant=20429082055",
+        "productUrl": "https://shop.pimoroni.com/products/lipo-battery-pack",
+        "shopifyVariantId": "20429081991",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:53.276Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       }
     },
     "cable:ffc-12pin-100mm": {
@@ -401,22 +400,46 @@
         "supplierId": "lcsc",
         "sku": "C2856806",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 1935,
         "currency": "USD",
-        "unitPriceEur": 0.18,
-        "unitPriceUsd": 0.19,
+        "unitPriceEur": 0.1277,
+        "unitPriceUsd": 0.1379,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.18,
-            "unitPriceUsd": 0.19
+            "minQty": 5,
+            "unitPriceUsd": 0.1379,
+            "unitPriceEur": 0.1277
+          },
+          {
+            "minQty": 50,
+            "unitPriceUsd": 0.1112,
+            "unitPriceEur": 0.103
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.0978,
+            "unitPriceEur": 0.0906
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.0878,
+            "unitPriceEur": 0.0813
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.0753,
+            "unitPriceEur": 0.0697
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0713,
+            "unitPriceEur": 0.066
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/FFC-FPC-Connectors_JUSHUO-AFC07-S12ECA-00_C2856806.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:12.601Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "conn:ffc-12pin-05mm",
@@ -447,22 +470,46 @@
         "supplierId": "lcsc",
         "sku": "C2856800",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 3765,
         "currency": "USD",
-        "unitPriceEur": 0.14,
-        "unitPriceUsd": 0.15,
+        "unitPriceEur": 0.1101,
+        "unitPriceUsd": 0.1189,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.14,
-            "unitPriceUsd": 0.15
+            "minQty": 5,
+            "unitPriceUsd": 0.1189,
+            "unitPriceEur": 0.1101
+          },
+          {
+            "minQty": 50,
+            "unitPriceUsd": 0.0962,
+            "unitPriceEur": 0.0891
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.0849,
+            "unitPriceEur": 0.0786
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.0764,
+            "unitPriceEur": 0.0707
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.0627,
+            "unitPriceEur": 0.0581
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0593,
+            "unitPriceEur": 0.0549
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/FFC-FPC-Connectors_JUSHUO-AFC07-S06ECA-00_C2856800.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:12.410Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "conn:ffc-6pin-05mm",
@@ -493,44 +540,67 @@
         "supplierId": "lcsc",
         "sku": "C295747",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 870,
         "currency": "USD",
-        "unitPriceEur": 0.06,
-        "unitPriceUsd": 0.065,
+        "unitPriceEur": 0.1893,
+        "unitPriceUsd": 0.2044,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.06,
-            "unitPriceUsd": 0.065
+            "minQty": 3,
+            "unitPriceUsd": 0.2044,
+            "unitPriceEur": 0.1893
+          },
+          {
+            "minQty": 30,
+            "unitPriceUsd": 0.1629,
+            "unitPriceEur": 0.1508
+          },
+          {
+            "minQty": 90,
+            "unitPriceUsd": 0.1427,
+            "unitPriceEur": 0.1321
+          },
+          {
+            "minQty": 600,
+            "unitPriceUsd": 0.1246,
+            "unitPriceEur": 0.1154
+          },
+          {
+            "minQty": 1200,
+            "unitPriceUsd": 0.1196,
+            "unitPriceEur": 0.1107
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.1166,
+            "unitPriceEur": 0.108
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-S2B-PH-K-S-LF-SN_C295747.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:11.561Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "conn:jst-ph-2pin",
         "supplierId": "splitkb",
-        "sku": "SKB-JST-PH-2P",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "CMP-N2N-WEB-020",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 0.45,
-        "unitPriceUsd": 0.49,
+        "unitPriceEur": 3.3,
+        "unitPriceUsd": 3.564,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 0.45,
-            "unitPriceUsd": 0.49
+            "unitPriceEur": 3.3,
+            "unitPriceUsd": 3.564
           }
         ],
-        "productUrl": "https://splitkb.com/products/jst-ph-2-pin-battery-jack",
+        "productUrl": "https://splitkb.com/products/wireless-controller-expansion-bundle",
+        "shopifyVariantId": "42344261288195",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:54.504Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "conn:jst-sh-2pin": {
@@ -561,22 +631,46 @@
         "supplierId": "lcsc",
         "sku": "C160402",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 123030,
         "currency": "USD",
-        "unitPriceEur": 0.08,
-        "unitPriceUsd": 0.086,
+        "unitPriceEur": 0.1175,
+        "unitPriceUsd": 0.1269,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.08,
-            "unitPriceUsd": 0.086
+            "minQty": 5,
+            "unitPriceUsd": 0.1269,
+            "unitPriceEur": 0.1175
+          },
+          {
+            "minQty": 50,
+            "unitPriceUsd": 0.0998,
+            "unitPriceEur": 0.0924
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.0858,
+            "unitPriceEur": 0.0794
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.0744,
+            "unitPriceEur": 0.0689
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.0703,
+            "unitPriceEur": 0.0651
+          },
+          {
+            "minQty": 6000,
+            "unitPriceUsd": 0.0676,
+            "unitPriceEur": 0.0626
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-SM02B-SRSS-TB-LF-SN_C160402.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:11.784Z",
+        "providerName": "LCSC Weekly Snapshot"
       }
     },
     "conn:jst-sh-4pin": {
@@ -585,22 +679,46 @@
         "supplierId": "lcsc",
         "sku": "C160404",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 55010,
         "currency": "USD",
-        "unitPriceEur": 0.09,
-        "unitPriceUsd": 0.097,
+        "unitPriceEur": 0.2115,
+        "unitPriceUsd": 0.2284,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.09,
-            "unitPriceUsd": 0.097
+            "minQty": 5,
+            "unitPriceUsd": 0.2284,
+            "unitPriceEur": 0.2115
+          },
+          {
+            "minQty": 50,
+            "unitPriceUsd": 0.1848,
+            "unitPriceEur": 0.1711
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.1635,
+            "unitPriceEur": 0.1514
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.1445,
+            "unitPriceEur": 0.1338
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.1354,
+            "unitPriceEur": 0.1254
+          },
+          {
+            "minQty": 6000,
+            "unitPriceUsd": 0.1323,
+            "unitPriceEur": 0.1225
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Wire-To-Board-Wire-To-Wire-Connector_JST-Sales-America-SM04B-SRSS-TB-LF-SN_C160404.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:12.808Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "conn:jst-sh-4pin",
@@ -653,27 +771,46 @@
         "supplierId": "lcsc",
         "sku": "C131031",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 147950,
         "currency": "USD",
-        "unitPriceEur": 0.02,
-        "unitPriceUsd": 0.022,
+        "unitPriceEur": 0.0111,
+        "unitPriceUsd": 0.012,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.02,
-            "unitPriceUsd": 0.022
+            "minQty": 50,
+            "unitPriceUsd": 0.012,
+            "unitPriceEur": 0.0111
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.012,
-            "unitPriceUsd": 0.013
+            "minQty": 500,
+            "unitPriceUsd": 0.0095,
+            "unitPriceEur": 0.0088
+          },
+          {
+            "minQty": 1500,
+            "unitPriceUsd": 0.0081,
+            "unitPriceEur": 0.0075
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0068,
+            "unitPriceEur": 0.0063
+          },
+          {
+            "minQty": 24000,
+            "unitPriceUsd": 0.0061,
+            "unitPriceEur": 0.0056
+          },
+          {
+            "minQty": 48000,
+            "unitPriceUsd": 0.0057,
+            "unitPriceEur": 0.0053
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Switching-Diodes_ON-Semiconductor-1N4148_C131031.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:07.508Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "tme": {
         "partKey": "diode:1n4148-do35",
@@ -726,32 +863,46 @@
         "supplierId": "lcsc",
         "sku": "C81598",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 1526350,
         "currency": "USD",
-        "unitPriceEur": 0.015,
-        "unitPriceUsd": 0.016,
+        "unitPriceEur": 0.0114,
+        "unitPriceUsd": 0.0123,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.015,
-            "unitPriceUsd": 0.016
-          },
-          {
             "minQty": 50,
-            "unitPriceEur": 0.011,
-            "unitPriceUsd": 0.012
+            "unitPriceUsd": 0.0123,
+            "unitPriceEur": 0.0114
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.008,
-            "unitPriceUsd": 0.009
+            "minQty": 500,
+            "unitPriceUsd": 0.0097,
+            "unitPriceEur": 0.009
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.0075,
+            "unitPriceEur": 0.0069
+          },
+          {
+            "minQty": 6000,
+            "unitPriceUsd": 0.0066,
+            "unitPriceEur": 0.0061
+          },
+          {
+            "minQty": 24000,
+            "unitPriceUsd": 0.0062,
+            "unitPriceEur": 0.0057
+          },
+          {
+            "minQty": 51000,
+            "unitPriceUsd": 0.006,
+            "unitPriceEur": 0.0056
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Switching-Diodes_MDD-Microdiode-Electronics-1N4148W_C81598.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:07.260Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "diode:1n4148w-sod123",
@@ -1147,24 +1298,23 @@
       "splitkb": {
         "partKey": "hw:screw-m2-10mm",
         "supplierId": "splitkb",
-        "sku": "SKB-SCREW-M2-10",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "WFF-SCR-2M4-050",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 0.1,
-        "unitPriceUsd": 0.108,
+        "unitPriceEur": 5.74,
+        "unitPriceUsd": 6.1992,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 0.1,
-            "unitPriceUsd": 0.108
+            "unitPriceEur": 5.74,
+            "unitPriceUsd": 6.1992
           }
         ],
         "productUrl": "https://splitkb.com/products/m2-screws",
+        "shopifyVariantId": "42429972709635",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:11.117Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       },
       "tme": {
         "partKey": "hw:screw-m2-10mm",
@@ -1588,24 +1738,23 @@
       "splitkb": {
         "partKey": "hw:standoff-m2-6mm",
         "supplierId": "splitkb",
-        "sku": "SKB-STANDOFF-M2-6",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "CMP-SPC-2B4-050",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 0.28,
-        "unitPriceUsd": 0.3,
+        "unitPriceEur": 5.74,
+        "unitPriceUsd": 6.1992,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 0.28,
-            "unitPriceUsd": 0.3
+            "unitPriceEur": 5.74,
+            "unitPriceUsd": 6.1992
           }
         ],
         "productUrl": "https://splitkb.com/products/brass-m2-spacers",
+        "shopifyVariantId": "42396969107715",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:15.418Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       },
       "tme": {
         "partKey": "hw:standoff-m2-6mm",
@@ -1681,23 +1830,27 @@
         "partKey": "ic:bq24074",
         "supplierId": "lcsc",
         "sku": "C492099",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "out_of_stock",
+        "stockQty": 0,
         "currency": "USD",
-        "unitPriceEur": 2.35,
-        "unitPriceUsd": 2.54,
+        "unitPriceEur": 6.6528,
+        "unitPriceUsd": 7.185,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 2.35,
-            "unitPriceUsd": 2.54
+            "unitPriceUsd": 7.185,
+            "unitPriceEur": 6.6528
+          },
+          {
+            "minQty": 10,
+            "unitPriceUsd": 6.6678,
+            "unitPriceEur": 6.1739
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Texas-Instruments-BQ24074RGTR_C492099.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:10.725Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "ic:bq24074",
@@ -1728,22 +1881,46 @@
         "supplierId": "lcsc",
         "sku": "C351410",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 42480,
         "currency": "USD",
-        "unitPriceEur": 0.055,
-        "unitPriceUsd": 0.059,
+        "unitPriceEur": 0.0231,
+        "unitPriceUsd": 0.025,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.055,
-            "unitPriceUsd": 0.059
+            "minQty": 20,
+            "unitPriceUsd": 0.025,
+            "unitPriceEur": 0.0231
+          },
+          {
+            "minQty": 200,
+            "unitPriceUsd": 0.0196,
+            "unitPriceEur": 0.0181
+          },
+          {
+            "minQty": 600,
+            "unitPriceUsd": 0.0172,
+            "unitPriceEur": 0.0159
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.0154,
+            "unitPriceEur": 0.0143
+          },
+          {
+            "minQty": 9000,
+            "unitPriceUsd": 0.0147,
+            "unitPriceEur": 0.0136
+          },
+          {
+            "minQty": 21000,
+            "unitPriceUsd": 0.0142,
+            "unitPriceEur": 0.0131
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_DW01A_C351410.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:10.916Z",
+        "providerName": "LCSC Weekly Snapshot"
       }
     },
     "ic:fs8205a": {
@@ -1751,23 +1928,37 @@
         "partKey": "ic:fs8205a",
         "supplierId": "lcsc",
         "sku": "C16052",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "out_of_stock",
+        "stockQty": 0,
         "currency": "USD",
-        "unitPriceEur": 0.075,
-        "unitPriceUsd": 0.081,
+        "unitPriceEur": 0.1732,
+        "unitPriceUsd": 0.1871,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.075,
-            "unitPriceUsd": 0.081
+            "minQty": 5,
+            "unitPriceUsd": 0.1871,
+            "unitPriceEur": 0.1732
+          },
+          {
+            "minQty": 50,
+            "unitPriceUsd": 0.1845,
+            "unitPriceEur": 0.1708
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.1828,
+            "unitPriceEur": 0.1693
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.181,
+            "unitPriceEur": 0.1676
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/MOSFETs_Fortune-Semicon-FS8205A_C16052.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:11.127Z",
+        "providerName": "LCSC Weekly Snapshot"
       }
     },
     "ic:max17048": {
@@ -1776,22 +1967,46 @@
         "supplierId": "lcsc",
         "sku": "C2682616",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 38533,
         "currency": "USD",
-        "unitPriceEur": 1.45,
-        "unitPriceUsd": 1.57,
+        "unitPriceEur": 1.7863,
+        "unitPriceUsd": 1.9292,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 1.45,
-            "unitPriceUsd": 1.57
+            "unitPriceUsd": 1.9292,
+            "unitPriceEur": 1.7863
+          },
+          {
+            "minQty": 10,
+            "unitPriceUsd": 1.6831,
+            "unitPriceEur": 1.5584
+          },
+          {
+            "minQty": 30,
+            "unitPriceUsd": 1.5097,
+            "unitPriceEur": 1.3979
+          },
+          {
+            "minQty": 100,
+            "unitPriceUsd": 1.3511,
+            "unitPriceEur": 1.251
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 1.1645,
+            "unitPriceEur": 1.0782
+          },
+          {
+            "minQty": 1000,
+            "unitPriceUsd": 1.1348,
+            "unitPriceEur": 1.0507
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Analog-Devices-Inc-Maxim-Integrated-MAX17048G-T10_C2682616.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:11.321Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "ic:max17048",
@@ -1822,27 +2037,46 @@
         "supplierId": "lcsc",
         "sku": "C424093",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 15035,
         "currency": "USD",
-        "unitPriceEur": 0.48,
-        "unitPriceUsd": 0.52,
+        "unitPriceEur": 0.7091,
+        "unitPriceUsd": 0.7658,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 0.48,
-            "unitPriceUsd": 0.52
+            "unitPriceUsd": 0.7658,
+            "unitPriceEur": 0.7091
           },
           {
             "minQty": 10,
-            "unitPriceEur": 0.39,
-            "unitPriceUsd": 0.42
+            "unitPriceUsd": 0.6442,
+            "unitPriceEur": 0.5965
+          },
+          {
+            "minQty": 30,
+            "unitPriceUsd": 0.5587,
+            "unitPriceEur": 0.5173
+          },
+          {
+            "minQty": 100,
+            "unitPriceUsd": 0.4881,
+            "unitPriceEur": 0.4519
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.4618,
+            "unitPriceEur": 0.4276
+          },
+          {
+            "minQty": 1000,
+            "unitPriceUsd": 0.4486,
+            "unitPriceEur": 0.4154
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Battery-Management-ICs_Microchip-Tech-MCP73831T-2ACI-OT_C424093.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:10.537Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "ic:mcp73831",
@@ -1893,24 +2127,23 @@
       "splitkb": {
         "partKey": "keycaps:choc-mbk-kit",
         "supplierId": "splitkb",
-        "sku": "SKB-MBK-CHOC",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "KSM-MBK-BW1-001",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 34.95,
-        "unitPriceUsd": 37.75,
+        "unitPriceEur": 24.67,
+        "unitPriceUsd": 26.6436,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 34.95,
-            "unitPriceUsd": 37.75
+            "unitPriceEur": 24.67,
+            "unitPriceUsd": 26.6436
           }
         ],
         "productUrl": "https://splitkb.com/products/mbk-choc-low-profile-keycaps",
+        "shopifyVariantId": "33283834871885",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:46.307Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "keycaps:mx-pbt-kit": {
@@ -1961,24 +2194,23 @@
       "oblotzky": {
         "partKey": "keycaps:mx-pbt-kit",
         "supplierId": "oblotzky",
-        "sku": "OBL-PBTFANS-BASE",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "PBT_CHERRY_INDUSTRIAL-BASE",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 69,
-        "unitPriceUsd": 74.5,
+        "unitPriceEur": 66.39,
+        "unitPriceUsd": 71.7012,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 69,
-            "unitPriceUsd": 74.5
+            "unitPriceEur": 66.39,
+            "unitPriceUsd": 71.7012
           }
         ],
-        "productUrl": "https://oblotzky.industries/collections/keycaps",
+        "productUrl": "https://oblotzky.industries/products/pbt-cherry-industrial-keys",
+        "shopifyVariantId": "44160452034828",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:43.965Z",
+        "providerName": "Snapshot (Shopify (Oblotzky Industries))"
       }
     },
     "led:sk6812-mini-e": {
@@ -2009,54 +2241,67 @@
         "supplierId": "lcsc",
         "sku": "C5149201",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 211075,
         "currency": "USD",
-        "unitPriceEur": 0.08,
-        "unitPriceUsd": 0.086,
+        "unitPriceEur": 0.0754,
+        "unitPriceUsd": 0.0814,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.08,
-            "unitPriceUsd": 0.086
+            "minQty": 5,
+            "unitPriceUsd": 0.0814,
+            "unitPriceEur": 0.0754
           },
           {
             "minQty": 50,
-            "unitPriceEur": 0.065,
-            "unitPriceUsd": 0.07
+            "unitPriceUsd": 0.0654,
+            "unitPriceEur": 0.0606
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.055,
-            "unitPriceUsd": 0.059
+            "minQty": 150,
+            "unitPriceUsd": 0.0572,
+            "unitPriceEur": 0.053
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.0504,
+            "unitPriceEur": 0.0467
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.0472,
+            "unitPriceEur": 0.0437
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0456,
+            "unitPriceEur": 0.0422
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_OPSCO-Optoelectronics-SK6812MINI-E_C5149201.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:10.104Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "led:sk6812-mini-e",
         "supplierId": "splitkb",
-        "sku": "SKB-SK6812-MINIE",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "CMP-SKE-328-066",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 0.25,
-        "unitPriceUsd": 0.27,
+        "unitPriceEur": 9.88,
+        "unitPriceUsd": 10.6704,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 0.25,
-            "unitPriceUsd": 0.27
+            "unitPriceEur": 9.88,
+            "unitPriceUsd": 10.6704
           }
         ],
-        "productUrl": "https://splitkb.com/products/sk6812-mini-e-leds",
+        "productUrl": "https://splitkb.com/products/sk6812mini-e-rgb-leds",
+        "shopifyVariantId": "46876570026331",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:49.145Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "led:ws2812b-underglow": {
@@ -2087,27 +2332,46 @@
         "supplierId": "lcsc",
         "sku": "C114586",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 113740,
         "currency": "USD",
-        "unitPriceEur": 0.085,
-        "unitPriceUsd": 0.092,
+        "unitPriceEur": 0.0991,
+        "unitPriceUsd": 0.107,
         "priceBreaks": [
           {
             "minQty": 5,
-            "unitPriceEur": 0.085,
-            "unitPriceUsd": 0.092
+            "unitPriceUsd": 0.107,
+            "unitPriceEur": 0.0991
           },
           {
             "minQty": 50,
-            "unitPriceEur": 0.068,
-            "unitPriceUsd": 0.073
+            "unitPriceUsd": 0.0863,
+            "unitPriceEur": 0.0799
+          },
+          {
+            "minQty": 150,
+            "unitPriceUsd": 0.0757,
+            "unitPriceEur": 0.0701
+          },
+          {
+            "minQty": 1000,
+            "unitPriceUsd": 0.0631,
+            "unitPriceEur": 0.0584
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.06,
+            "unitPriceEur": 0.0556
+          },
+          {
+            "minQty": 5000,
+            "unitPriceUsd": 0.0579,
+            "unitPriceEur": 0.0536
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Worldsemi-WS2812B-B-T_C114586.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:10.312Z",
+        "providerName": "LCSC Weekly Snapshot"
       }
     },
     "mcu:millmax-sockets-12pin": {
@@ -2158,24 +2422,23 @@
       "splitkb": {
         "partKey": "mcu:millmax-sockets-12pin",
         "supplierId": "splitkb",
-        "sku": "SKB-MILLMAX-12P",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "MMX-LPS-2SK-P00",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 3.75,
-        "unitPriceUsd": 4.05,
+        "unitPriceEur": 3.71,
+        "unitPriceUsd": 4.0068,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 3.75,
-            "unitPriceUsd": 4.05
+            "unitPriceEur": 3.71,
+            "unitPriceUsd": 4.0068
           }
         ],
         "productUrl": "https://splitkb.com/products/mill-max-low-profile-sockets",
+        "shopifyVariantId": "31945995812941",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:19.818Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "mcu:nicenano-v2": {
@@ -2226,24 +2489,23 @@
       "splitkb": {
         "partKey": "mcu:nicenano-v2",
         "supplierId": "splitkb",
-        "sku": "SKB-NICENANO-V2",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "NNT-N1N-020-001",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 24.95,
-        "unitPriceUsd": 26.95,
+        "unitPriceEur": 21.44,
+        "unitPriceUsd": 23.1552,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 24.95,
-            "unitPriceUsd": 26.95
+            "unitPriceEur": 21.44,
+            "unitPriceUsd": 23.1552
           }
         ],
         "productUrl": "https://splitkb.com/products/nice-nano",
+        "shopifyVariantId": "39408154116173",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:16.833Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "mcu:promicro-rp2040": {
@@ -2294,24 +2556,23 @@
       "splitkb": {
         "partKey": "mcu:promicro-rp2040",
         "supplierId": "splitkb",
-        "sku": "SKB-LIATRIS-RP2040",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SKB-CON-LTR-010",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 9.95,
-        "unitPriceUsd": 10.75,
+        "unitPriceEur": 14.87,
+        "unitPriceUsd": 16.0596,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 9.95,
-            "unitPriceUsd": 10.75
+            "unitPriceEur": 14.87,
+            "unitPriceUsd": 16.0596
           }
         ],
         "productUrl": "https://splitkb.com/products/liatris",
+        "shopifyVariantId": "43398706036995",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:15.524Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "mcu:xiao-nrf52840": {
@@ -2362,24 +2623,23 @@
       "thepihut": {
         "partKey": "mcu:xiao-nrf52840",
         "supplierId": "thepihut",
-        "sku": "ADA-5528",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "104808",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 11.5,
-        "unitPriceUsd": 12.4,
+        "unitPriceEur": 9.3,
+        "unitPriceUsd": 10.044,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 11.5,
-            "unitPriceUsd": 12.4
+            "unitPriceEur": 9.3,
+            "unitPriceUsd": 10.044
           }
         ],
-        "productUrl": "https://thepihut.com/products/seeed-studio-xiao-nrf52840",
+        "productUrl": "https://thepihut.com/products/seeed-xiao-ble-nrf52840",
+        "shopifyVariantId": "53975316201857",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:19.668Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "mcu:xiao-rp2040": {
@@ -2430,24 +2690,23 @@
       "thepihut": {
         "partKey": "mcu:xiao-rp2040",
         "supplierId": "thepihut",
-        "sku": "SEEED-102010428",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "104719",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 6.5,
-        "unitPriceUsd": 7,
+        "unitPriceEur": 4.2,
+        "unitPriceUsd": 4.536,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 6.5,
-            "unitPriceUsd": 7
+            "unitPriceEur": 4.2,
+            "unitPriceUsd": 4.536
           }
         ],
         "productUrl": "https://thepihut.com/products/seeed-xiao-rp2040",
+        "shopifyVariantId": "53975380263297",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:19.746Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "module:tp4056-usbc": {
@@ -2476,24 +2735,23 @@
       "thepihut": {
         "partKey": "module:tp4056-usbc",
         "supplierId": "thepihut",
-        "sku": "TPH-TP4056-USBC",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "DFR0208",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 3.2,
-        "unitPriceUsd": 3.46,
+        "unitPriceEur": 11.3,
+        "unitPriceUsd": 12.204,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 3.2,
-            "unitPriceUsd": 3.46
+            "unitPriceEur": 11.3,
+            "unitPriceUsd": 12.204
           }
         ],
-        "productUrl": "https://thepihut.com/products/usb-c-lipo-charger-module-tp4056",
+        "productUrl": "https://thepihut.com/products/lithium-battery-charger",
+        "shopifyVariantId": "39865626427587",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:53.849Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "module:ups-5v-3a-sbc": {
@@ -2522,24 +2780,23 @@
       "thepihut": {
         "partKey": "module:ups-5v-3a-sbc",
         "supplierId": "thepihut",
-        "sku": "WS-UPS-5V3A",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "POL-4082",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 21.5,
-        "unitPriceUsd": 23.22,
+        "unitPriceEur": 16.8,
+        "unitPriceUsd": 18.144,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 21.5,
-            "unitPriceUsd": 23.22
+            "unitPriceEur": 16.8,
+            "unitPriceUsd": 18.144
           }
         ],
-        "productUrl": "https://thepihut.com/products/uninterruptible-power-supply-ups-module-for-raspberry-pi",
+        "productUrl": "https://thepihut.com/products/pololu-5v-3a-step-up-step-down-voltage-regulator-s13v30f5",
+        "shopifyVariantId": "41660451848387",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:54.189Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "passive:c-100nf-0603": {
@@ -2548,27 +2805,46 @@
         "supplierId": "lcsc",
         "sku": "C15849",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 206150,
         "currency": "USD",
-        "unitPriceEur": 0.007,
-        "unitPriceUsd": 0.0075,
+        "unitPriceEur": 0.0081,
+        "unitPriceUsd": 0.0087,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.007,
-            "unitPriceUsd": 0.0075
+            "minQty": 50,
+            "unitPriceUsd": 0.0087,
+            "unitPriceEur": 0.0081
           },
           {
-            "minQty": 50,
-            "unitPriceEur": 0.005,
-            "unitPriceUsd": 0.0054
+            "minQty": 500,
+            "unitPriceUsd": 0.0067,
+            "unitPriceEur": 0.0062
+          },
+          {
+            "minQty": 1500,
+            "unitPriceUsd": 0.0058,
+            "unitPriceEur": 0.0054
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0051,
+            "unitPriceEur": 0.0047
+          },
+          {
+            "minQty": 24000,
+            "unitPriceUsd": 0.0048,
+            "unitPriceEur": 0.0044
+          },
+          {
+            "minQty": 48000,
+            "unitPriceUsd": 0.0047,
+            "unitPriceEur": 0.0044
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL10B104KB8NNNC_C15849.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:09.269Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "passive:c-100nf-0603",
@@ -2621,27 +2897,46 @@
         "supplierId": "lcsc",
         "sku": "C1779",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 26640,
         "currency": "USD",
-        "unitPriceEur": 0.015,
-        "unitPriceUsd": 0.016,
+        "unitPriceEur": 0.0181,
+        "unitPriceUsd": 0.0196,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.015,
-            "unitPriceUsd": 0.016
+            "minQty": 20,
+            "unitPriceUsd": 0.0196,
+            "unitPriceEur": 0.0181
           },
           {
-            "minQty": 50,
-            "unitPriceEur": 0.011,
-            "unitPriceUsd": 0.012
+            "minQty": 200,
+            "unitPriceUsd": 0.0148,
+            "unitPriceEur": 0.0137
+          },
+          {
+            "minQty": 600,
+            "unitPriceUsd": 0.0126,
+            "unitPriceEur": 0.0117
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.011,
+            "unitPriceEur": 0.0102
+          },
+          {
+            "minQty": 10000,
+            "unitPriceUsd": 0.0103,
+            "unitPriceEur": 0.0095
+          },
+          {
+            "minQty": 20000,
+            "unitPriceUsd": 0.0099,
+            "unitPriceEur": 0.0092
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL21A475KAQNNNE_C1779.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:09.490Z",
+        "providerName": "LCSC Weekly Snapshot"
       }
     },
     "passive:led-charge-0603": {
@@ -2650,22 +2945,46 @@
         "supplierId": "lcsc",
         "sku": "C2286",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 6853600,
         "currency": "USD",
-        "unitPriceEur": 0.012,
-        "unitPriceUsd": 0.013,
+        "unitPriceEur": 0.0071,
+        "unitPriceUsd": 0.0077,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.012,
-            "unitPriceUsd": 0.013
+            "minQty": 100,
+            "unitPriceUsd": 0.0077,
+            "unitPriceEur": 0.0071
+          },
+          {
+            "minQty": 1000,
+            "unitPriceUsd": 0.0059,
+            "unitPriceEur": 0.0055
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0046,
+            "unitPriceEur": 0.0043
+          },
+          {
+            "minQty": 8000,
+            "unitPriceUsd": 0.004,
+            "unitPriceEur": 0.0037
+          },
+          {
+            "minQty": 48000,
+            "unitPriceUsd": 0.0038,
+            "unitPriceEur": 0.0035
+          },
+          {
+            "minQty": 100000,
+            "unitPriceUsd": 0.0036,
+            "unitPriceEur": 0.0033
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_Hubei-KENTO-Elec-KT-0603R_C2286.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:09.686Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "tme": {
         "partKey": "passive:led-charge-0603",
@@ -2696,27 +3015,41 @@
         "supplierId": "lcsc",
         "sku": "C22775",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 3770700,
         "currency": "USD",
-        "unitPriceEur": 0.004,
-        "unitPriceUsd": 0.0043,
+        "unitPriceEur": 0.0015,
+        "unitPriceUsd": 0.0016,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.004,
-            "unitPriceUsd": 0.0043
+            "minQty": 100,
+            "unitPriceUsd": 0.0016,
+            "unitPriceEur": 0.0015
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.0025,
-            "unitPriceUsd": 0.0027
+            "minQty": 1000,
+            "unitPriceUsd": 0.0013,
+            "unitPriceEur": 0.0012
+          },
+          {
+            "minQty": 5000,
+            "unitPriceUsd": 0.0011,
+            "unitPriceEur": 0.001
+          },
+          {
+            "minQty": 10000,
+            "unitPriceUsd": 0.0009,
+            "unitPriceEur": 0.0008
+          },
+          {
+            "minQty": 50000,
+            "unitPriceUsd": 0.0008,
+            "unitPriceEur": 0.0007
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:09.053Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "tme": {
         "partKey": "passive:r-100r-0603",
@@ -2747,27 +3080,41 @@
         "supplierId": "lcsc",
         "sku": "C21190",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 7830300,
         "currency": "USD",
-        "unitPriceEur": 0.004,
-        "unitPriceUsd": 0.0043,
+        "unitPriceEur": 0.0014,
+        "unitPriceUsd": 0.0015,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.004,
-            "unitPriceUsd": 0.0043
+            "minQty": 100,
+            "unitPriceUsd": 0.0015,
+            "unitPriceEur": 0.0014
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.0025,
-            "unitPriceUsd": 0.0027
+            "minQty": 1000,
+            "unitPriceUsd": 0.0012,
+            "unitPriceEur": 0.0011
+          },
+          {
+            "minQty": 5000,
+            "unitPriceUsd": 0.001,
+            "unitPriceEur": 0.0009
+          },
+          {
+            "minQty": 10000,
+            "unitPriceUsd": 0.0008,
+            "unitPriceEur": 0.0007
+          },
+          {
+            "minQty": 50000,
+            "unitPriceUsd": 0.0007,
+            "unitPriceEur": 0.0006
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:08.566Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "passive:r-1k-0603",
@@ -2798,27 +3145,41 @@
         "supplierId": "lcsc",
         "sku": "C22975",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 2253200,
         "currency": "USD",
-        "unitPriceEur": 0.004,
-        "unitPriceUsd": 0.0043,
+        "unitPriceEur": 0.0015,
+        "unitPriceUsd": 0.0016,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.004,
-            "unitPriceUsd": 0.0043
+            "minQty": 100,
+            "unitPriceUsd": 0.0016,
+            "unitPriceEur": 0.0015
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.0025,
-            "unitPriceUsd": 0.0027
+            "minQty": 1000,
+            "unitPriceUsd": 0.0012,
+            "unitPriceEur": 0.0011
+          },
+          {
+            "minQty": 5000,
+            "unitPriceUsd": 0.001,
+            "unitPriceEur": 0.0009
+          },
+          {
+            "minQty": 10000,
+            "unitPriceUsd": 0.0009,
+            "unitPriceEur": 0.0008
+          },
+          {
+            "minQty": 50000,
+            "unitPriceUsd": 0.0008,
+            "unitPriceEur": 0.0007
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF2001T5E_C22975.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:08.365Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "tme": {
         "partKey": "passive:r-2k-0603",
@@ -2849,27 +3210,41 @@
         "supplierId": "lcsc",
         "sku": "C25900",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 6046700,
         "currency": "USD",
-        "unitPriceEur": 0.004,
-        "unitPriceUsd": 0.0043,
+        "unitPriceEur": 0.0011,
+        "unitPriceUsd": 0.0012,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.004,
-            "unitPriceUsd": 0.0043
+            "minQty": 100,
+            "unitPriceUsd": 0.0012,
+            "unitPriceEur": 0.0011
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.0025,
-            "unitPriceUsd": 0.0027
+            "minQty": 1000,
+            "unitPriceUsd": 0.0009,
+            "unitPriceEur": 0.0008
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.0008,
+            "unitPriceEur": 0.0007
+          },
+          {
+            "minQty": 10000,
+            "unitPriceUsd": 0.0007,
+            "unitPriceEur": 0.0006
+          },
+          {
+            "minQty": 50000,
+            "unitPriceUsd": 0.0006,
+            "unitPriceEur": 0.0006
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C25900.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:08.144Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "mouser": {
         "partKey": "passive:r-4k7-0603",
@@ -3221,23 +3596,37 @@
         "partKey": "periph:ec11-encoder",
         "supplierId": "lcsc",
         "sku": "C470667",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "low_stock",
+        "stockQty": 20,
         "currency": "USD",
-        "unitPriceEur": 1.45,
-        "unitPriceUsd": 1.57,
+        "unitPriceEur": 0.8216,
+        "unitPriceUsd": 0.8873,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 1.45,
-            "unitPriceUsd": 1.57
+            "unitPriceUsd": 0.8873,
+            "unitPriceEur": 0.8216
+          },
+          {
+            "minQty": 10,
+            "unitPriceUsd": 0.8658,
+            "unitPriceEur": 0.8017
+          },
+          {
+            "minQty": 30,
+            "unitPriceUsd": 0.851,
+            "unitPriceEur": 0.788
+          },
+          {
+            "minQty": 100,
+            "unitPriceUsd": 0.8377,
+            "unitPriceEur": 0.7756
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Rotary-Encoders_ALPSALPINE-EC11E15244G1_C470667.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:12.220Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "periph:ec11-encoder",
@@ -3334,24 +3723,23 @@
       "splitkb": {
         "partKey": "periph:nice-view",
         "supplierId": "splitkb",
-        "sku": "SKB-NICE-VIEW",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "NNT-N1V-010-001",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 21.95,
-        "unitPriceUsd": 23.71,
+        "unitPriceEur": 18.14,
+        "unitPriceUsd": 19.5912,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 21.95,
-            "unitPriceUsd": 23.71
+            "unitPriceEur": 18.14,
+            "unitPriceUsd": 19.5912
           }
         ],
         "productUrl": "https://splitkb.com/products/nice-view",
+        "shopifyVariantId": "43409526718723",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:59.527Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "periph:oled-ssd1306-091": {
@@ -3402,24 +3790,23 @@
       "splitkb": {
         "partKey": "periph:oled-ssd1306-091",
         "supplierId": "splitkb",
-        "sku": "SKB-OLED-091",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "CMP-OD1-064-SNG",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 4.95,
-        "unitPriceUsd": 5.35,
+        "unitPriceEur": 5.78,
+        "unitPriceUsd": 6.2424,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 4.95,
-            "unitPriceUsd": 5.35
+            "unitPriceEur": 5.78,
+            "unitPriceUsd": 6.2424
           }
         ],
         "productUrl": "https://splitkb.com/products/oled-display",
+        "shopifyVariantId": "31226608549965",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:58.792Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "periph:oled-ssd1306-096": {
@@ -3495,45 +3882,43 @@
         "partKey": "periph:pimoroni-trackball-i2c",
         "supplierId": "pimoroni",
         "sku": "PIM447",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 22.9,
-        "unitPriceUsd": 24.73,
+        "unitPriceEur": 12.75,
+        "unitPriceUsd": 13.77,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 22.9,
-            "unitPriceUsd": 24.73
+            "unitPriceEur": 12.75,
+            "unitPriceUsd": 13.77
           }
         ],
         "productUrl": "https://shop.pimoroni.com/products/trackball-breakout",
+        "shopifyVariantId": "27672765038675",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.599Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       },
       "thepihut": {
         "partKey": "periph:pimoroni-trackball-i2c",
         "supplierId": "thepihut",
         "sku": "PIM447",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 23.5,
-        "unitPriceUsd": 25.38,
+        "unitPriceEur": 15.3,
+        "unitPriceUsd": 16.524,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 23.5,
-            "unitPriceUsd": 25.38
+            "unitPriceEur": 15.3,
+            "unitPriceUsd": 16.524
           }
         ],
         "productUrl": "https://thepihut.com/products/trackball-breakout",
+        "shopifyVariantId": "37184359366851",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.693Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "periph:pmw-lens-lm19": {
@@ -3772,24 +4157,23 @@
       "pimoroni": {
         "partKey": "sbc:cable-jst-sh-usb",
         "supplierId": "pimoroni",
-        "sku": "CAB0206",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "CAB1015",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 2.5,
-        "unitPriceUsd": 2.7,
+        "unitPriceEur": 1.25,
+        "unitPriceUsd": 1.35,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 2.5,
-            "unitPriceUsd": 2.7
+            "unitPriceEur": 1.25,
+            "unitPriceUsd": 1.35
           }
         ],
         "productUrl": "https://shop.pimoroni.com/products/jst-sh-cable-qwiic-stemma-qt-compatible",
+        "shopifyVariantId": "40407104290899",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:07.853Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       }
     },
     "sbc:cable-uart-4pin": {
@@ -3866,24 +4250,23 @@
       "thepihut": {
         "partKey": "sbc:fan-30mm-5v",
         "supplierId": "thepihut",
-        "sku": "SC1148",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "WAV-18709",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 6.2,
-        "unitPriceUsd": 6.7,
+        "unitPriceEur": 8.5,
+        "unitPriceUsd": 9.18,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 6.2,
-            "unitPriceUsd": 6.7
+            "unitPriceEur": 8.5,
+            "unitPriceUsd": 9.18
           }
         ],
-        "productUrl": "https://thepihut.com/products/raspberry-pi-5-active-cooler",
+        "productUrl": "https://thepihut.com/products/low-profile-cooling-fan-bracket-for-raspberry-pi",
+        "shopifyVariantId": "39688057782467",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:08.408Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:fan-40mm-5v": {
@@ -3912,24 +4295,23 @@
       "thepihut": {
         "partKey": "sbc:fan-40mm-5v",
         "supplierId": "thepihut",
-        "sku": "TPH-FAN-4010-5V",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "106182",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 15.5,
-        "unitPriceUsd": 16.74,
+        "unitPriceEur": 14,
+        "unitPriceUsd": 15.12,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 15.5,
-            "unitPriceUsd": 16.74
+            "unitPriceEur": 14,
+            "unitPriceUsd": 15.12
           }
         ],
-        "productUrl": "https://thepihut.com/products/noctua-nf-a4x10-5v-pwm-fan",
+        "productUrl": "https://thepihut.com/products/noctua-nf-a4x10-5v-pwm-40x10mm-quiet-cooling-fan",
+        "shopifyVariantId": "53677238780289",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:08.724Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:heatsink-passive-alu": {
@@ -4051,23 +4433,22 @@
         "partKey": "sbc:nvme-hat-m2",
         "supplierId": "pimoroni",
         "sku": "PIM699",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 16.5,
-        "unitPriceUsd": 17.82,
+        "unitPriceEur": 11.25,
+        "unitPriceUsd": 12.15,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 16.5,
-            "unitPriceUsd": 17.82
+            "unitPriceEur": 11.25,
+            "unitPriceUsd": 12.15
           }
         ],
         "productUrl": "https://shop.pimoroni.com/products/nvme-base",
+        "shopifyVariantId": "41219587178579",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:07.769Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       }
     },
     "sbc:psu-usbc-pd-15w": {
@@ -4143,23 +4524,22 @@
         "partKey": "sbc:psu-usbc-pd-27w",
         "supplierId": "thepihut",
         "sku": "SC1154",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 14.5,
-        "unitPriceUsd": 15.66,
+        "unitPriceEur": 11.5,
+        "unitPriceUsd": 12.42,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 14.5,
-            "unitPriceUsd": 15.66
+            "unitPriceEur": 11.5,
+            "unitPriceUsd": 12.42
           }
         ],
         "productUrl": "https://thepihut.com/products/raspberry-pi-27w-usb-c-power-supply",
+        "shopifyVariantId": "42531604103363",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:08.792Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:radxa-zero-3w": {
@@ -4212,24 +4592,23 @@
       "thepihut": {
         "partKey": "sbc:rpi-4b",
         "supplierId": "thepihut",
-        "sku": "RPI4-4GB",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SC0192",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 61.5,
-        "unitPriceUsd": 66.42,
+        "unitPriceEur": 33.6,
+        "unitPriceUsd": 36.288,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 61.5,
-            "unitPriceUsd": 66.42
+            "unitPriceEur": 33.6,
+            "unitPriceUsd": 36.288
           }
         ],
-        "productUrl": "https://thepihut.com/products/raspberry-pi-4-model-b?variant=20064052740158",
+        "productUrl": "https://thepihut.com/products/raspberry-pi-4-model-b",
+        "shopifyVariantId": "41005997392067",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.887Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:rpi-5": {
@@ -4258,46 +4637,44 @@
       "pimoroni": {
         "partKey": "sbc:rpi-5",
         "supplierId": "pimoroni",
-        "sku": "SC1112",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SC2162",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 89,
-        "unitPriceUsd": 96.12,
+        "unitPriceEur": 36,
+        "unitPriceUsd": 38.88,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 89,
-            "unitPriceUsd": 96.12
+            "unitPriceEur": 36,
+            "unitPriceUsd": 38.88
           }
         ],
-        "productUrl": "https://shop.pimoroni.com/products/raspberry-pi-5?variant=41044580139091",
+        "productUrl": "https://shop.pimoroni.com/products/raspberry-pi-5",
+        "shopifyVariantId": "55956625195387",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:07.013Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       },
       "thepihut": {
         "partKey": "sbc:rpi-5",
         "supplierId": "thepihut",
-        "sku": "SC1112",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SC2162",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 88.5,
-        "unitPriceUsd": 95.58,
+        "unitPriceEur": 43.2,
+        "unitPriceUsd": 46.656,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 88.5,
-            "unitPriceUsd": 95.58
+            "unitPriceEur": 43.2,
+            "unitPriceUsd": 46.656
           }
         ],
-        "productUrl": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+        "productUrl": "https://thepihut.com/products/raspberry-pi-5",
+        "shopifyVariantId": "55037260890497",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.949Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:rpi-cm4-nano": {
@@ -4326,24 +4703,23 @@
       "thepihut": {
         "partKey": "sbc:rpi-cm4-nano",
         "supplierId": "thepihut",
-        "sku": "WS-CM4-NANO-B",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "WAV-20885",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 75.5,
-        "unitPriceUsd": 81.54,
+        "unitPriceEur": 51.5,
+        "unitPriceUsd": 55.62,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 75.5,
-            "unitPriceUsd": 81.54
+            "unitPriceEur": 51.5,
+            "unitPriceUsd": 55.62
           }
         ],
-        "productUrl": "https://thepihut.com/products/nano-base-board-b-for-raspberry-pi-compute-module-4",
+        "productUrl": "https://thepihut.com/products/dual-gigabit-ethernet-5g-4g-base-board-for-raspberry-pi-cm4",
+        "shopifyVariantId": "41540187685059",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:07.359Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:rpi-cm5-nano": {
@@ -4372,24 +4748,23 @@
       "thepihut": {
         "partKey": "sbc:rpi-cm5-nano",
         "supplierId": "thepihut",
-        "sku": "TPH-CM5-NANO",
-        "stockStatus": "low_stock",
-        "stockQty": 18,
+        "sku": "SC1586",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 98,
-        "unitPriceUsd": 105.84,
+        "unitPriceEur": 69.6,
+        "unitPriceUsd": 75.168,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 98,
-            "unitPriceUsd": 105.84
+            "unitPriceEur": 69.6,
+            "unitPriceUsd": 75.168
           }
         ],
         "productUrl": "https://thepihut.com/products/raspberry-pi-compute-module-5",
+        "shopifyVariantId": "53746054300033",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 5
+        "fetchedAt": "2026-12-21T11:30:07.448Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "sbc:rpi-zero-2w": {
@@ -4418,46 +4793,44 @@
       "pimoroni": {
         "partKey": "sbc:rpi-zero-2w",
         "supplierId": "pimoroni",
-        "sku": "PIM595",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SC1176",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 18.6,
-        "unitPriceUsd": 20.09,
+        "unitPriceEur": 12,
+        "unitPriceUsd": 12.96,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 18.6,
-            "unitPriceUsd": 20.09
+            "unitPriceEur": 12,
+            "unitPriceUsd": 12.96
           }
         ],
         "productUrl": "https://shop.pimoroni.com/products/raspberry-pi-zero-2-w",
+        "shopifyVariantId": "39493046075475",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.821Z",
+        "providerName": "Snapshot (Shopify (Pimoroni))"
       },
       "thepihut": {
         "partKey": "sbc:rpi-zero-2w",
         "supplierId": "thepihut",
-        "sku": "RPI-ZERO-2W",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "SC1176",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 18.5,
-        "unitPriceUsd": 19.98,
+        "unitPriceEur": 14.4,
+        "unitPriceUsd": 15.552,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 18.5,
-            "unitPriceUsd": 19.98
+            "unitPriceEur": 14.4,
+            "unitPriceUsd": 15.552
           }
         ],
         "productUrl": "https://thepihut.com/products/raspberry-pi-zero-2",
+        "shopifyVariantId": "41181426909379",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:30:06.753Z",
+        "providerName": "Snapshot (Shopify (The Pi Hut))"
       }
     },
     "socket:choc-v1-hotswap": {
@@ -4487,33 +4860,47 @@
         "partKey": "socket:choc-v1-hotswap",
         "supplierId": "lcsc",
         "sku": "C2803348",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockStatus": "out_of_stock",
+        "stockQty": 0,
         "currency": "USD",
-        "unitPriceEur": 0.1,
-        "unitPriceUsd": 0.108,
+        "unitPriceEur": 0.1272,
+        "unitPriceUsd": 0.1374,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.1,
-            "unitPriceUsd": 0.108
+            "minQty": 5,
+            "unitPriceUsd": 0.1374,
+            "unitPriceEur": 0.1272
           },
           {
             "minQty": 50,
-            "unitPriceEur": 0.085,
-            "unitPriceUsd": 0.092
+            "unitPriceUsd": 0.107,
+            "unitPriceEur": 0.0991
           },
           {
-            "minQty": 100,
-            "unitPriceEur": 0.075,
-            "unitPriceUsd": 0.081
+            "minQty": 150,
+            "unitPriceUsd": 0.094,
+            "unitPriceEur": 0.087
+          },
+          {
+            "minQty": 500,
+            "unitPriceUsd": 0.0777,
+            "unitPriceEur": 0.0719
+          },
+          {
+            "minQty": 2000,
+            "unitPriceUsd": 0.0705,
+            "unitPriceEur": 0.0653
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0661,
+            "unitPriceEur": 0.0612
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Key-Switch-Sockets_Kailh-CPG135001S30_C2803348.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:07.924Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "socket:choc-v1-hotswap",
@@ -4739,24 +5126,23 @@
       "oblotzky": {
         "partKey": "stab:cherry-pcb-7u",
         "supplierId": "oblotzky",
-        "sku": "OBL-STAEBIES-7U",
-        "stockStatus": "low_stock",
-        "stockQty": 18,
+        "sku": "TYPEPLUS_YIKB_STABILIZER",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 5.2,
-        "unitPriceUsd": 5.62,
+        "unitPriceEur": 15.97,
+        "unitPriceUsd": 17.2476,
         "priceBreaks": [
           {
             "minQty": 1,
-            "unitPriceEur": 5.2,
-            "unitPriceUsd": 5.62
+            "unitPriceEur": 15.97,
+            "unitPriceUsd": 17.2476
           }
         ],
-        "productUrl": "https://oblotzky.industries/products/staebies-v2-1-nylon",
+        "productUrl": "https://oblotzky.industries/products/typeplus-yikb-stabilizer",
+        "shopifyVariantId": "54118012518668",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 5
+        "fetchedAt": "2026-12-21T11:29:37.159Z",
+        "providerName": "Snapshot (Shopify (Oblotzky Industries))"
       }
     },
     "stab:cherry-plate-2u": {
@@ -4973,29 +5359,23 @@
       "splitkb": {
         "partKey": "switch:choc-v1-lowprofile",
         "supplierId": "splitkb",
-        "sku": "SKB-CHOC-V1",
-        "stockStatus": "in_stock",
-        "stockQty": 250,
+        "sku": "KLH-CHC-PNK-001",
+        "stockStatus": "unknown",
         "currency": "EUR",
-        "unitPriceEur": 0.45,
-        "unitPriceUsd": 0.49,
+        "unitPriceEur": 0.82,
+        "unitPriceUsd": 0.8856,
         "priceBreaks": [
           {
-            "minQty": 10,
-            "unitPriceEur": 0.45,
-            "unitPriceUsd": 0.49
-          },
-          {
-            "minQty": 50,
-            "unitPriceEur": 0.4,
-            "unitPriceUsd": 0.43
+            "minQty": 1,
+            "unitPriceEur": 0.82,
+            "unitPriceUsd": 0.8856
           }
         ],
         "productUrl": "https://splitkb.com/products/kailh-low-profile-choc-switches",
+        "shopifyVariantId": "42309434802435",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:30.960Z",
+        "providerName": "Snapshot (Shopify (splitkb.com))"
       }
     },
     "switch:mx-mechanical": {
@@ -5104,22 +5484,46 @@
         "supplierId": "lcsc",
         "sku": "C318884",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 368000,
         "currency": "USD",
-        "unitPriceEur": 0.04,
-        "unitPriceUsd": 0.043,
+        "unitPriceEur": 0.0183,
+        "unitPriceUsd": 0.0198,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.04,
-            "unitPriceUsd": 0.043
+            "minQty": 20,
+            "unitPriceUsd": 0.0198,
+            "unitPriceEur": 0.0183
+          },
+          {
+            "minQty": 200,
+            "unitPriceUsd": 0.0151,
+            "unitPriceEur": 0.014
+          },
+          {
+            "minQty": 600,
+            "unitPriceUsd": 0.013,
+            "unitPriceEur": 0.012
+          },
+          {
+            "minQty": 4000,
+            "unitPriceUsd": 0.0112,
+            "unitPriceEur": 0.0104
+          },
+          {
+            "minQty": 8000,
+            "unitPriceUsd": 0.0106,
+            "unitPriceEur": 0.0098
+          },
+          {
+            "minQty": 20000,
+            "unitPriceUsd": 0.0102,
+            "unitPriceEur": 0.0094
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Tactile-Switches_XKB-Connection-TS-1187A-B-A-B_C318884.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:09.884Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "switch:reset-tactile",
@@ -5172,22 +5576,46 @@
         "supplierId": "lcsc",
         "sku": "C431540",
         "stockStatus": "in_stock",
-        "stockQty": 250,
+        "stockQty": 223860,
         "currency": "USD",
-        "unitPriceEur": 0.09,
-        "unitPriceUsd": 0.097,
+        "unitPriceEur": 0.0483,
+        "unitPriceUsd": 0.0522,
         "priceBreaks": [
           {
-            "minQty": 1,
-            "unitPriceEur": 0.09,
-            "unitPriceUsd": 0.097
+            "minQty": 10,
+            "unitPriceUsd": 0.0522,
+            "unitPriceEur": 0.0483
+          },
+          {
+            "minQty": 100,
+            "unitPriceUsd": 0.0417,
+            "unitPriceEur": 0.0386
+          },
+          {
+            "minQty": 300,
+            "unitPriceUsd": 0.0363,
+            "unitPriceEur": 0.0336
+          },
+          {
+            "minQty": 3000,
+            "unitPriceUsd": 0.0303,
+            "unitPriceEur": 0.0281
+          },
+          {
+            "minQty": 6000,
+            "unitPriceUsd": 0.0288,
+            "unitPriceEur": 0.0267
+          },
+          {
+            "minQty": 9000,
+            "unitPriceUsd": 0.0277,
+            "unitPriceEur": 0.0256
           }
         ],
         "productUrl": "https://www.lcsc.com/product-detail/Slide-Switches_SHOU-HAN-MSK12C02-G_C431540.html",
         "freshness": "snapshot",
-        "fetchedAt": "2026-12-19T11:48:19.198Z",
-        "providerName": "KeyForge Baseline Snapshot",
-        "leadTimeDays": 3
+        "fetchedAt": "2026-12-21T11:29:12.018Z",
+        "providerName": "LCSC Weekly Snapshot"
       },
       "splitkb": {
         "partKey": "switch:spdt-slide",
